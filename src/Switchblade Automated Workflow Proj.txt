@@ -1,0 +1,125 @@
+Switchblade Automated Workflow: Project Write-Up
+Summary
+
+This project is a pipeline that takes Jira tickets for Ross Video's broadcast products (the Cheetah switcher and XPression graphics) and moves each one from triage to a reviewed, tested fix. It runs inside Switchblade, Ross's internal desktop hub for developer tooling and plugins.
+
+AI agents do the legwork: they read the ticket, plan, write code, build and test. People make every call that matters. They approve the plan, answer questions, accept the behaviour, sign off on code review and decide what ships. Agents have to back up their claims with evidence. When they can't, the system says so and hands the ticket to a person instead of guessing.
+
+What Was Built
+Automated Workflow plugin
+
+This is the orchestration layer. You paste in Jira keys or an epic, and each ticket becomes a card on a board with its own isolated workspace.
+
+Stages:
+intake → triage → (planning) → clarifying → implementing → building → testing → functional review → AI review → dev review → Review Board → ship → done
+
+Tickets that need a person go to parked.
+
+Who does what:
+
+Conductor: Each ticket gets one. It triages the ticket, decides if planning is needed, writes instructions, raises questions and routes the ticket.
+Stage agents: Implementing, building and testing each have their own. They can only report a verdict. The pipeline moves the card based on it.
+Epic triage agent: For an epic, a separate agent orders the child tickets. Foundations, Jira blockers and risky items go first, and a child can be held until a sibling it depends on has shipped.
+
+Parallel work and the conflict queue: Tickets run side by side in separate workspaces. Each Conductor can see the rest of the board and declares which tickets it must not run alongside. A conflicting ticket waits before implementing until the other one leaves implementing, building and testing.
+
+Supporting pieces:
+
+A question system that tags each question as blocking, assumed or self-resolved
+Caps on failed builds, failed tests and returns to implementing
+Timers for wall time, agent time and waiting time
+Per-ticket agent logs
+Automatic agent resume after restarts
+Switchblade Autofix plugin
+
+Autofix handles a single ticket on its own. It claims the ticket, diagnoses it, fixes it, builds, tests, and reports back to Jira. The report is a markdown file attached to the ticket, along with the patch files, an outcome label and a status change.
+
+Besides "fixed", Autofix has three honest endings:
+
+Needs input: it has a question.
+Needs verification: a fix exists, but nothing on this machine can prove it works.
+Unfixable here: the fault isn't in any source code it has.
+Verification tooling
+
+Agents check their work with tools that observe real behaviour. A passing build doesn't count.
+
+Area	Tooling
+Cheetah switcher	OGP parameter reads and writes, a simulator with restart and logs, RossTalk command sending and validation
+DashBoard	A harness that drives the DashBoard control app
+XPression output	NDI Output Probe: snapshots, pixel region sampling, comparison against saved golden images, clip recording
+Tally	A TSL UMD tally receiver
+Remote execution
+
+Agents run on whichever machine owns the ticket's workspace, such as a Linux build host under WSL. A small runner gets copied to that host and is driven through the remote-agents plugin.
+
+How Responsible AI Practices Were Followed
+
+1. People control every consequential decision.
+
+Clarifying, functional review, dev review and Review Board all stop until a person approves. The Conductor can't leave those stages, and it can't route straight to ship or Review Board.
+Stage agents can't route at all. Routing needs a per-ticket token that only appears in that ticket's Conductor brief, so no other agent or chat can move a ticket.
+Only a person can take a ticket out of parked. Answering a question doesn't release it either. A person still has to approve.
+
+2. Evidence over assertion.
+A successful build is never treated as proof. A switcher command returning OK only means the message was accepted, so anything visible on air gets checked at the pixel level with the Output Probe. Test agents record what they observed, and reviewers see it.
+
+3. Honesty about limits.
+The autofix rules split two cases apart:
+
+Untestable: the thing that would prove the fix doesn't exist on this machine (a licence server, a third-party device, a physical touch panel).
+Failed: the agent didn't manage it. The simulator wouldn't start, or a tool errored.
+
+Only the first can be reported as untestable. Unfixable works the same way. It covers faults in machine images, vendor code or hardware, and it is never a way out of a hard ticket. Both endings hand off to a person with what was verified, exactly which resource is missing, and how to verify by hand. Untestable fixes never get labelled as passed. A fix marked tested that nobody ran is worse than one marked unverified.
+
+4. No change just to show something.
+A run that changes nothing and explains why counts as a good outcome. A plausible but unrelated edit is treated as worse than no edit.
+
+5. Bounded autonomy.
+
+Caps on build failures and returns to implementing stop an agent from looping on a fix that never converges.
+After a restart, an agent that stopped without reporting waits for a person to press Retry. It isn't restarted forever.
+Agents only run commands for a ticket inside that ticket's workspace.
+
+6. Agents don't write to Jira.
+A guard hook blocks agents from commenting on, transitioning or editing tickets. Every Jira write goes through the plugin, in a known format, at a known point. Questions are asked and answered in the panel.
+
+7. Traceability.
+
+Every ticket keeps a full history, mirrored as workflow.json in its workspace.
+Every decision made in clarifying goes into each later agent's brief and into clarifications.md.
+Each Conductor-declared conflict records its reason and which Conductor declared it.
+Each report states the outcome, the reason, tokens and agent time spent, the diagnosis and the test result.
+
+8. Care with credentials and data.
+
+Secrets stay on the hub. API tokens never leave the plugin process, and the panel only shows whether a secret is set.
+When a test report had to be posted using the plugin's Jira token, the upload ran on the hub so the token never showed up in any output. A temporary file holding the token was briefly left behind. It was deleted right away and the leak was reported.
+The sample report used obvious placeholder text so nobody would mistake it for a real result on a live ticket.
+
+9. Asking before risky actions.
+Killing processes, restarting the desktop app and choosing between fixes were put to the user first. When a cleanup step got blocked as too destructive, a non-destructive route was found instead of overriding the block.
+
+Key Design Choices
+Choice	Why
+One Conductor per ticket, plus separate stage agents	Each agent has a narrow job and a short brief. Splitting "decide where it goes" from "do the work" means a worker can't push its own work forward.
+Agents report verdicts, the pipeline moves the card	State changes are deterministic and auditable. Nobody has to trust an agent's judgement on routing.
+Resume the existing chat when a ticket returns to a stage	The agent keeps what it learned. A fresh one would repeat the investigation and burn the budget again.
+One workspace per ticket	Tickets run in parallel without colliding on builds, branches or simulator ports.
+The Conductor declares conflicts, and only a running ticket can make another wait	The agent that read the ticket is best placed to judge overlap. Since a ticket only waits on one that is running, two tickets can never wait on each other. Releases go longest-waiting first, so nothing starves.
+Hold a ticket after clarifying approval, release it once the other leaves implementing, building and testing	Waiting happens before work starts, so nothing is left half-done. Releasing early avoids blocking on a review that could take days.
+Questions tagged blocking, assumed or self-resolved	Only blocking questions stop the ticket. Assumptions are still recorded so a reviewer can challenge them.
+Reports as markdown attachments, not comments	They read better and don't clutter the discussion. Each run used to read earlier reports from comments, so the next run now downloads the earlier report files and slots them into date order among the comments. Otherwise a person's answer would show up without the question it answers.
+Retry a launch only when the host isn't reachable yet	Startup races clear up within seconds or minutes. Real errors should fail immediately so they stay visible.
+A lock file per agent in the runner	It separates a run left behind by a crashed runner from one that's still live, so cleanup never cancels real work.
+
+What Was Learnt
+Infrastructure caused more trouble than the AI did. The hardest bugs had nothing to do with model behaviour.
+Duplicate plugin processes: The hub's install and restart path sometimes started two copies of the plugin. One could see the other plugins and the other timed out without them. Killing the wrong one made the hub restart the plugin. This was traced and documented, but the cause sits in Switchblade Desktop, outside this project's code.
+Runs that never finished: A runner killed mid-run left that run marked "active" in the SDK's local database, which blocked every later resume.
+Startup races: Agents failed when the remote host hadn't connected yet.
+Check from the outside. Several fixes looked right in the logs and only held up after inspecting the processes, lock files and Jira itself. An install returning "starting" proved nothing until the process list and logs agreed.
+Moving where data lives breaks readers you can't see. Switching comments to attachments looked like a formatting change. It would have quietly cut the next run off from its own earlier questions. Asking what reads the data matters as much as asking what writes it.
+Fail loudly instead of retrying quietly. Retries were limited to failures that clear on their own and capped at about six minutes. Retrying real errors would have hidden them and made them look like slowness.
+Honesty rules for agents need a concrete test. Telling an agent "be honest" doesn't do much. This test did: could a colleague at this machine, with unlimited time and no extra hardware, verify it? That drew the line between untestable and failed in a way agents could apply.
+Platform limits show up late. They only appeared at ship time: the hub's roughly 1 MB upload limit, Windows short paths breaking temp-file cleanup, and a Node build with no npm. Each needed a workaround, and each is now documented.
+Some limits remain. Physical panels, licensing and third-party devices still can't be verified from a development machine. In those cases the system's job is a clean handoff, and it doesn't pretend otherwise.
