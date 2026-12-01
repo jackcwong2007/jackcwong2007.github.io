@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import heroImage from './assets/hero.png'
 import ResumePage from './ResumePage.jsx'
+import WorkflowPage from './WorkflowPage.jsx'
 
 function Home({ experience, projects }) {
   const [activeSection, setActiveSection] = useState('home')
@@ -339,6 +340,7 @@ function App() {
         element={<Home experience={experience} projects={projects} />}
       />
       <Route path="/view-pdf" element={<ResumePage />} />
+      <Route path="/workflow" element={<WorkflowPage />} />
     </Routes>
   )
 }
