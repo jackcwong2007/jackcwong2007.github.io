@@ -132,7 +132,11 @@ function Home({ experience, projects }) {
 
             <figure className="hero-media">
               <div className="hero-frame">
-                <Slideshow label="Photo slideshow" onIndexChange={setSlideIndex} />
+                <Slideshow
+                  label="Photo slideshow"
+                  captions={slideshowCaptions}
+                  onIndexChange={setSlideIndex}
+                />
               </div>
               <figcaption className="hero-caption" aria-live="polite">
                 {slideshowCaptions[slideIndex] ?? ''}

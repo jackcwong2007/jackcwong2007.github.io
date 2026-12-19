@@ -1,0 +1,250 @@
+/* ───────────── Tilt + glare (driven by useTilt) ───────────── */
+.fx-tilt {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --glare-x: 50%;
+  --glare-y: 50%;
+  transform: perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+  will-change: transform;
+}
+
+.fx-tilt.is-tilting {
+  transition: transform 0.08s linear;
+}
+
+.fx-glare {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle at var(--glare-x) var(--glare-y),
+    rgba(245, 242, 235, 0.16) 0%,
+    rgba(217, 38, 38, 0.06) 35%,
+    transparent 65%
+  );
+  mix-blend-mode: screen;
+  transition: opacity 0.35s ease;
+  z-index: 3;
+}
+
+.fx-tilt:hover .fx-glare,
+.fx-tilt.is-tilting .fx-glare {
+  opacity: 1;
+}
+
+/* ───────────── Ken Burns ───────────── */
+.fx-kenburns {
+  transform: scale(1) translate3d(0, 0, 0);
+  transform-origin: 50% 50%;
+  transition: transform 0.6s ease;
+}
+
+.is-active .fx-kenburns,
+.is-active > .fx-kenburns {
+  animation: fx-kenburns-a 9s ease-out forwards;
+}
+
+.is-active:nth-child(even) .fx-kenburns {
+  animation-name: fx-kenburns-b;
+}
+
+@keyframes fx-kenburns-a {
+  from { transform: scale(1) translate3d(0, 0, 0); }
+  to   { transform: scale(1.08) translate3d(-2%, -1.5%, 0); }
+}
+
+@keyframes fx-kenburns-b {
+  from { transform: scale(1) translate3d(0, 0, 0); }
+  to   { transform: scale(1.08) translate3d(2%, 1.5%, 0); }
+}
+
+/* ───────────── Glitch flash ─────────────
+   Parent adds .is-glitching (or remounts with key={index}) to replay. */
+.fx-glitch {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 4;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(10, 10, 10, 0.55) 0 2px,
+      transparent 2px 4px
+    );
+}
+
+.fx-glitch::before,
+.fx-glitch::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: screen;
+}
+
+.fx-glitch::before {
+  background: linear-gradient(90deg, rgba(217, 38, 38, 0.55), transparent 60%);
+}
+
+.fx-glitch::after {
+  background: linear-gradient(270deg, rgba(0, 220, 255, 0.18), transparent 55%);
+}
+
+.fx-glitch.is-glitching {
+  animation: fx-glitch-flash 350ms steps(1, end) forwards;
+}
+
+.fx-glitch.is-glitching::before {
+  animation: fx-glitch-shift-r 350ms steps(1, end) forwards;
+}
+
+.fx-glitch.is-glitching::after {
+  animation: fx-glitch-shift-c 350ms steps(1, end) forwards;
+}
+
+@keyframes fx-glitch-flash {
+  0%   { opacity: 0.9; clip-path: inset(10% 0 62% 0); transform: translateX(-4px); }
+  20%  { opacity: 0.8; clip-path: inset(55% 0 18% 0); transform: translateX(5px); }
+  40%  { opacity: 0.7; clip-path: inset(30% 0 40% 0); transform: translateX(-2px); }
+  60%  { opacity: 0.5; clip-path: inset(75% 0 5% 0);  transform: translateX(3px); }
+  80%  { opacity: 0.3; clip-path: inset(0 0 85% 0);   transform: translateX(-1px); }
+  100% { opacity: 0;   clip-path: inset(0);           transform: none; }
+}
+
+@keyframes fx-glitch-shift-r {
+  0%   { transform: translateX(-6px); }
+  33%  { transform: translateX(4px); }
+  66%  { transform: translateX(-2px); }
+  100% { transform: none; }
+}
+
+@keyframes fx-glitch-shift-c {
+  0%   { transform: translateX(6px); }
+  33%  { transform: translateX(-4px); }
+  66%  { transform: translateX(2px); }
+  100% { transform: none; }
+}
+
+/* ───────────── HUD overlay ───────────── */
+.hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  font-family: ui-monospace, 'IBM Plex Mono', monospace;
+  font-size: 0.62rem;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.hud-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: var(--accent-red);
+  border-style: solid;
+  border-width: 0;
+  opacity: 0.9;
+}
+
+.hud-corner-tl { top: 8px;    left: 8px;  border-top-width: 2px;    border-left-width: 2px; }
+.hud-corner-tr { top: 8px;    right: 8px; border-top-width: 2px;    border-right-width: 2px; }
+.hud-corner-bl { bottom: 8px; left: 8px;  border-bottom-width: 2px; border-left-width: 2px; }
+.hud-corner-br { bottom: 8px; right: 8px; border-bottom-width: 2px; border-right-width: 2px; }
+
+.hud-scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(10, 10, 10, 0.18) 0 1px,
+    transparent 1px 3px
+  );
+  opacity: 0.55;
+}
+
+.hud-tag {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.35em 0.55em;
+  background-color: rgba(10, 10, 10, 0.55);
+  border: 1px solid rgba(58, 56, 53, 0.7);
+  backdrop-filter: blur(2px);
+  white-space: nowrap;
+}
+
+.hud-tl { top: 14px;    left: 28px; }
+.hud-tr { top: 14px;    right: 28px; }
+.hud-bl { bottom: 14px; left: 28px; }
+
+.hud-accent {
+  color: var(--accent-red);
+}
+
+.hud-label {
+  color: var(--ink-primary);
+  padding-left: 0.55em;
+  border-left: 1px solid var(--border-strong);
+}
+
+.hud-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  color: var(--ink-primary);
+}
+
+.hud-live-dot {
+  color: var(--accent-red);
+  animation: hud-blink 1.2s steps(2, start) infinite;
+}
+
+.hud-clock {
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes hud-blink {
+  to { visibility: hidden; }
+}
+
+@media (max-width: 480px) {
+  .hud { font-size: 0.55rem; }
+  .hud-label,
+  .hud-bl { display: none; }
+}
+
+/* ───────────── Reduced motion ───────────── */
+@media (prefers-reduced-motion: reduce) {
+  .fx-tilt,
+  .fx-tilt.is-tilting {
+    transform: none;
+    transition: none;
+  }
+
+  .fx-glare { display: none; }
+
+  .is-active .fx-kenburns,
+  .is-active > .fx-kenburns,
+  .fx-kenburns {
+    animation: none;
+    transform: none;
+  }
+
+  .fx-glitch,
+  .fx-glitch.is-glitching,
+  .fx-glitch.is-glitching::before,
+  .fx-glitch.is-glitching::after {
+    animation: none;
+    opacity: 0;
+  }
+
+  .hud-live-dot { animation: none; }
+}
