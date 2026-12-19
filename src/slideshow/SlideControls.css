@@ -1,0 +1,100 @@
+.sc-bar {
+  position: absolute;
+  left: 0.7rem;
+  right: 0.7rem;
+  bottom: 0.7rem;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  pointer-events: none;
+}
+
+.sc-bar > * {
+  pointer-events: auto;
+}
+
+.sc-segments {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+
+.sc-segment {
+  position: relative;
+  flex: 1;
+  height: 14px; /* generous hit area; the visible track is 3px */
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.sc-segment::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  transform: translateY(-50%);
+  background-color: rgba(245, 242, 235, 0.35);
+  transition: background-color 0.2s ease;
+}
+
+.sc-segment:hover::before {
+  background-color: rgba(245, 242, 235, 0.55);
+}
+
+.sc-fill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  background-color: var(--accent-red);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.sc-segment:focus-visible {
+  outline: 2px solid var(--accent-red);
+  outline-offset: 1px;
+}
+
+.sc-icon {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: var(--ink-primary);
+  background-color: rgba(10, 10, 10, 0.6);
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.sc-icon svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.sc-icon svg[fill='none'] {
+  fill: none;
+}
+
+.sc-icon:hover {
+  background-color: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.sc-icon:focus-visible {
+  outline: 2px solid var(--accent-red);
+  outline-offset: 2px;
+}

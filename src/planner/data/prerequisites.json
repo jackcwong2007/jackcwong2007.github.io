@@ -1,0 +1,4180 @@
+{
+ "BIOL 1010": {
+  "title": "Biotechnology and Society",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "BIOL 1103": {
+  "title": "Foundations of Biology I",
+  "credits": 0.5,
+  "prerequisites": "Ontario 4U/M in Biology (or equivalent), or Ontario 4U/M in Chemistry (or equivalent).",
+  "mentions": []
+ },
+ "BIOL 1104": {
+  "title": "Foundations of Biology II",
+  "credits": 0.5,
+  "prerequisites": "Ontario 4U/M in Biology (or equivalent) or BIOL 1103.",
+  "mentions": [
+   "BIOL 1103"
+  ]
+ },
+ "BIOL 1105": {
+  "title": "Introduction to Biological Data",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "BIOL 1902": {
+  "title": "Natural History",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "BIOL 2001": {
+  "title": "Animals: Form and Function",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and BIOL 1104.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 2002": {
+  "title": "Plants: Form and Function",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and BIOL 1104.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 2005": {
+  "title": "Human Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103, CHEM 1001, and CHEM 1002. Students in Biology and Biochemistry programs may only take this course as a free elective.",
+  "mentions": [
+   "BIOL 1103",
+   "CHEM 1001",
+   "CHEM 1002"
+  ]
+ },
+ "BIOL 2104": {
+  "title": "Introductory Genetics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and BIOL 1104.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 2107": {
+  "title": "Fundamentals of Genetics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and BIOL 1104.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 2200": {
+  "title": "Cellular Biochemistry",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103, BIOL 1104, CHEM 1001, and CHEM 1002.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104",
+   "CHEM 1001",
+   "CHEM 1002"
+  ]
+ },
+ "BIOL 2201": {
+  "title": "Cell Biology and Biochemistry",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and CHEM 1002.",
+  "mentions": [
+   "BIOL 1103",
+   "CHEM 1002"
+  ]
+ },
+ "BIOL 2301": {
+  "title": "Biotechnology I",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and BIOL 1104.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 2303": {
+  "title": "Microbiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103.",
+  "mentions": [
+   "BIOL 1103"
+  ]
+ },
+ "BIOL 2600": {
+  "title": "Ecology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103 and BIOL 1104.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 2903": {
+  "title": "Natural History and Ecology of Ontario",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1104 or BIOL 1902.",
+  "mentions": [
+   "BIOL 1104",
+   "BIOL 1902"
+  ]
+ },
+ "BIOL 3004": {
+  "title": "Insect Diversity",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001.",
+  "mentions": [
+   "BIOL 2001"
+  ]
+ },
+ "BIOL 3008": {
+  "title": "Bioinformatics",
+  "credits": 0.5,
+  "prerequisites": "BIOC 2200 or BIOL 2200, or BIOL 2201, or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2200",
+   "BIOL 2201"
+  ]
+ },
+ "BIOL 3102": {
+  "title": "Mycology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 or BIOL 2107.",
+  "mentions": [
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 3104": {
+  "title": "Molecular Genetics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 or BIOL 2107 or permission of the Department.",
+  "mentions": [
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 3110": {
+  "title": "Origin of Life",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2200 or BIOL 2201.",
+  "mentions": [
+   "BIOL 2200",
+   "BIOL 2201"
+  ]
+ },
+ "BIOL 3111": {
+  "title": "Vertebrate Evolution: Mammals, Reptiles, and Birds",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 or permission of the Department.",
+  "mentions": [
+   "BIOL 2001"
+  ]
+ },
+ "BIOL 3112": {
+  "title": "Vertebrate Evolution: Fish and Amphibians",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 or permission of the Department.",
+  "mentions": [
+   "BIOL 2001"
+  ]
+ },
+ "BIOL 3201": {
+  "title": "Cell Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 and BIOL 2200/BIOC 2200, or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2104",
+   "BIOL 2200"
+  ]
+ },
+ "BIOL 3202": {
+  "title": "Principles of Developmental Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 or BIOL 2107 and one of BIOL 2001 or BIOL 2002, or permission of the Department.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2002",
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 3205": {
+  "title": "Plant Biochemistry and Physiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2002 and BIOL 2200/BIOC 2200, or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2002",
+   "BIOL 2200"
+  ]
+ },
+ "BIOL 3301": {
+  "title": "Biotechnology II",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2301, BIOL 2104 or BIOL 2107, and BIOL 2200/BIOC 2200 or BIOL 2201, or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2104",
+   "BIOL 2107",
+   "BIOL 2200",
+   "BIOL 2201",
+   "BIOL 2301"
+  ]
+ },
+ "BIOL 3303": {
+  "title": "Experimental Microbiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104, BIOL 2200/BIOC 2200 and BIOL 2303, or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2104",
+   "BIOL 2200",
+   "BIOL 2303"
+  ]
+ },
+ "BIOL 3305": {
+  "title": "Human and Comparative Physiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2200/BIOC 2200 and BIOL 2001.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2001",
+   "BIOL 2200"
+  ]
+ },
+ "BIOL 3306": {
+  "title": "Human Anatomy and Physiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103, BIOL 1104, CHEM 1001, CHEM 1002, and third-year standing.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104",
+   "CHEM 1001",
+   "CHEM 1002"
+  ]
+ },
+ "BIOL 3307": {
+  "title": "Advanced Human Anatomy and Physiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3305 or BIOL 3306.",
+  "mentions": [
+   "BIOL 3305",
+   "BIOL 3306"
+  ]
+ },
+ "BIOL 3501": {
+  "title": "Biomechanics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1103, BIOL 1104, and third-year standing.",
+  "mentions": [
+   "BIOL 1103",
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 3601": {
+  "title": "Ecosystems and Environmental Change",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 3602": {
+  "title": "Conservation Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 or permission of the Department.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 3604": {
+  "title": "Statistics for Biologists",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1105 or STAT 2507.",
+  "mentions": [
+   "BIOL 1105",
+   "STAT 2507"
+  ]
+ },
+ "BIOL 3605": {
+  "title": "Field Course I",
+  "credits": 0.5,
+  "prerequisites": "at least one course in BIOL beyond the 1000-level and written permission of the Department. Students may take both BIOL 3605 and BIOL 3606 for credit, but neither may be used to repeat a particular module.",
+  "mentions": [
+   "BIOL 3605",
+   "BIOL 3606"
+  ]
+ },
+ "BIOL 3606": {
+  "title": "Field Course II",
+  "credits": 0.5,
+  "prerequisites": "at least one course in BIOL beyond the 1000-level and written permission of the Department. Students may take both BIOL 3605 and BIOL 3606 for credit, but neither can be used to repeat a particular module.",
+  "mentions": [
+   "BIOL 3605",
+   "BIOL 3606"
+  ]
+ },
+ "BIOL 3608": {
+  "title": "Principles of Biogeography",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 or GEOG 1010 or permission of the Department.",
+  "mentions": [
+   "BIOL 2600",
+   "GEOG 1010"
+  ]
+ },
+ "BIOL 3609": {
+  "title": "Evolutionary Concepts",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 or BIOL 2107 or permission of the instructor.",
+  "mentions": [
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 3611": {
+  "title": "Evolutionary Ecology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 3612": {
+  "title": "Computational Methods in Ecology and Evolution",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 or permission of the Department.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 3801": {
+  "title": "Plants and Herbivores",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 and BIOL 2002.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2002"
+  ]
+ },
+ "BIOL 3802": {
+  "title": "Animal Behaviour",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 or BIOL 2600 or permission of the Department.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 3804": {
+  "title": "Social Evolution",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600, or permission of the Department.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 3901": {
+  "title": "Research Proposal",
+  "credits": 0.5,
+  "prerequisites": "third year standing in an Honours Biology program and permission of the Department.",
+  "mentions": []
+ },
+ "BIOL 3902": {
+  "title": "Special Topics in Biology I",
+  "credits": 0.5,
+  "prerequisites": "third-year standing in a Biology program or permission of the Department.",
+  "mentions": []
+ },
+ "BIOL 3999": {
+  "title": "Co-operative Work Term Report",
+  "credits": 0.0,
+  "prerequisites": "registration in the Biology Co-operative Option and permission of the Department.",
+  "mentions": []
+ },
+ "BIOL 4007": {
+  "title": "Evolutionary Developmental Paleobiology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2312 or BIOL 2001, and BIOL 2104.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2104",
+   "ERTH 2312"
+  ]
+ },
+ "BIOL 4008": {
+  "title": "Molecular Plant Development",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2002 or permission of the Department.",
+  "mentions": [
+   "BIOL 2002"
+  ]
+ },
+ "BIOL 4102": {
+  "title": "Molecular Ecology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 and (BIOL 2104 or BIOL 2107) or permission of the Department.",
+  "mentions": [
+   "BIOL 2104",
+   "BIOL 2107",
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 4103": {
+  "title": "Population Genetics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 or BIOL 2107 or permission of the Department. A course in statistics is highly recommended.",
+  "mentions": [
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 4104": {
+  "title": "Evolutionary Genetics",
+  "credits": 0.5,
+  "prerequisites": "(BIOL 2001 or BIOL 2002) and (BIOL 2104 or BIOL 2107) or permission of the Department. A course in statistics is recommended.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2002",
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 4106": {
+  "title": "Advances in Molecular Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2303 and (BIOL 3104 or BIOL 3201 or BIOL 3303).",
+  "mentions": [
+   "BIOL 2303",
+   "BIOL 3104",
+   "BIOL 3201",
+   "BIOL 3303"
+  ]
+ },
+ "BIOL 4109": {
+  "title": "Laboratory Techniques in Molecular Genetics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2200/BIOC 2200 and BIOL 2303 and BIOL 3104 or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2200",
+   "BIOL 2303",
+   "BIOL 3104"
+  ]
+ },
+ "BIOL 4200": {
+  "title": "Immunology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3201 or permission of the Department.",
+  "mentions": [
+   "BIOL 3201"
+  ]
+ },
+ "BIOL 4201": {
+  "title": "Advanced Cell Culture and Tissue Engineering",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3201 or permission of the Department.",
+  "mentions": [
+   "BIOL 3201"
+  ]
+ },
+ "BIOL 4202": {
+  "title": "Mutagenesis and DNA Repair",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3104 and BIOL 2200/BIOC 2200 or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2200",
+   "BIOL 3104"
+  ]
+ },
+ "BIOL 4203": {
+  "title": "Evolution of Sex",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2104 or BIOL 2107.",
+  "mentions": [
+   "BIOL 2104",
+   "BIOL 2107"
+  ]
+ },
+ "BIOL 4206": {
+  "title": "Human Genetics",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3104 or permission of the Department.",
+  "mentions": [
+   "BIOL 3104"
+  ]
+ },
+ "BIOL 4207": {
+  "title": "Advanced Embryology & Developmental Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3201 or BIOL 3202 or permission of the Department.",
+  "mentions": [
+   "BIOL 3201",
+   "BIOL 3202"
+  ]
+ },
+ "BIOL 4209": {
+  "title": "Advanced Plant Physiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3205 and CHEM 2203, CHEM 2204 or permission of the Department.",
+  "mentions": [
+   "BIOL 3205",
+   "CHEM 2203",
+   "CHEM 2204"
+  ]
+ },
+ "BIOL 4300": {
+  "title": "Applied Microbiology",
+  "credits": 0.5,
+  "prerequisites": "(BIOL 2200/BIOC 2200 or BIOL 2201), BIOL 2303 and (BIOL 3104 or BIOL 3303)  or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2200",
+   "BIOL 2201",
+   "BIOL 2303",
+   "BIOL 3104",
+   "BIOL 3303"
+  ]
+ },
+ "BIOL 4301": {
+  "title": "Current Topics in Biotechnology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3301 or permission of the Department.",
+  "mentions": [
+   "BIOL 3301"
+  ]
+ },
+ "BIOL 4303": {
+  "title": "Advances in Microbiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2303 and (BIOL 3104 or BIOL 3303 or BIOC 3102) or permission of the Department.",
+  "mentions": [
+   "BIOC 3102",
+   "BIOL 2303",
+   "BIOL 3104",
+   "BIOL 3303"
+  ]
+ },
+ "BIOL 4304": {
+  "title": "Forensic Biology",
+  "credits": 0.5,
+  "prerequisites": "(BIOL 2104 or BIOL 2107) and (BIOL 2200/BIOC 2200 or BIOL 2201) or permission of the Department.",
+  "mentions": [
+   "BIOC 2200",
+   "BIOL 2104",
+   "BIOL 2107",
+   "BIOL 2200",
+   "BIOL 2201"
+  ]
+ },
+ "BIOL 4306": {
+  "title": "Animal Neurophysiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3305 or BIOL 3306, or permission of the Department.",
+  "mentions": [
+   "BIOL 3305",
+   "BIOL 3306"
+  ]
+ },
+ "BIOL 4309": {
+  "title": "Studies in Human Performance",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3307 and fourth-year standing, or permission of the Department.",
+  "mentions": [
+   "BIOL 3307"
+  ]
+ },
+ "BIOL 4317": {
+  "title": "Neuroethology: The Neural Basis of Animal Behaviour",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3305 or BIOL 3306, or permission of the Department.",
+  "mentions": [
+   "BIOL 3305",
+   "BIOL 3306"
+  ]
+ },
+ "BIOL 4318": {
+  "title": "Adaptations to Extreme Environments",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3305, or permission of the Department.",
+  "mentions": [
+   "BIOL 3305"
+  ]
+ },
+ "BIOL 4319": {
+  "title": "Studies in Exercise Physiology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3307 and fourth-year standing, or permission of the Department.",
+  "mentions": [
+   "BIOL 3307"
+  ]
+ },
+ "BIOL 4500": {
+  "title": "The Biology of Birds",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 or permission of the Department.",
+  "mentions": [
+   "BIOL 2001"
+  ]
+ },
+ "BIOL 4501": {
+  "title": "The Taxonomy of Birds",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 or permission of the Department.",
+  "mentions": [
+   "BIOL 2001"
+  ]
+ },
+ "BIOL 4502": {
+  "title": "Herpetology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001.",
+  "mentions": [
+   "BIOL 2001"
+  ]
+ },
+ "BIOL 4503": {
+  "title": "Fish Ecology, Conservation and Management",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 or permission of the Department.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 4504": {
+  "title": "Ecology of Freshwater Invertebrates",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2001 and BIOL 2600.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 4505": {
+  "title": "Coral Reefs",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600.",
+  "mentions": [
+   "BIOL 2600"
+  ]
+ },
+ "BIOL 4506": {
+  "title": "Cactus Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2002.",
+  "mentions": [
+   "BIOL 2002"
+  ]
+ },
+ "BIOL 4507": {
+  "title": "Ecological Parasitology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 and one of the following: BIOL 3601, BIOL 3604, BIOL 3609, BIOL 3611, BIOL 3612, BIOL 3801, BIOL 3802, BIOL 3804.",
+  "mentions": [
+   "BIOL 2600",
+   "BIOL 3601",
+   "BIOL 3604",
+   "BIOL 3609",
+   "BIOL 3611",
+   "BIOL 3612",
+   "BIOL 3801",
+   "BIOL 3802",
+   "BIOL 3804"
+  ]
+ },
+ "BIOL 4602": {
+  "title": "Evolutionary Applications across Disciplines: From Medicine to Conservation",
+  "credits": 0.5,
+  "prerequisites": "BIOL 1104 and third-year standing.",
+  "mentions": [
+   "BIOL 1104"
+  ]
+ },
+ "BIOL 4603": {
+  "title": "Insect Evolution and Biology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3004, or permission of the Department.",
+  "mentions": [
+   "BIOL 3004"
+  ]
+ },
+ "BIOL 4604": {
+  "title": "Landscape Ecology",
+  "credits": 0.5,
+  "prerequisites": "BIOL 2600 and (BIOL 3601 or BIOL 3602 or BIOL 3608) or permission of the Department.",
+  "mentions": [
+   "BIOL 2600",
+   "BIOL 3601",
+   "BIOL 3602",
+   "BIOL 3608"
+  ]
+ },
+ "BIOL 4802": {
+  "title": "Advanced Animal Behaviour",
+  "credits": 0.5,
+  "prerequisites": "BIOL 3802 or BIOL 3804, or permission of the Department.",
+  "mentions": [
+   "BIOL 3802",
+   "BIOL 3804"
+  ]
+ },
+ "BIOL 4810": {
+  "title": "Education Research in Undergraduate Science",
+  "credits": 0.5,
+  "prerequisites": "4th year standing, or permission of the Department This course can only be used by students in programs offered by, or in conjunction with, the Faculty of Science as a free elective.",
+  "mentions": []
+ },
+ "BIOL 4901": {
+  "title": "Directed Special Studies",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department. Students normally may not offer more than 1.0 credit of Directed Special Studies in their program.",
+  "mentions": []
+ },
+ "BIOL 4902": {
+  "title": "Special Topics in Biology II",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in a Biology program or permission of the Department.",
+  "mentions": []
+ },
+ "BIOL 4905": {
+  "title": "Honours Workshop",
+  "credits": 1.0,
+  "prerequisites": "fourth-year standing in an Honours biology program and permission of the Department.",
+  "mentions": []
+ },
+ "BIOL 4907": {
+  "title": "Honours Essay and Research Proposal",
+  "credits": 1.0,
+  "prerequisites": "fourth-year standing in an Honours Biology program and permission of the Department.",
+  "mentions": []
+ },
+ "BIOL 4908": {
+  "title": "Honours Research Thesis",
+  "credits": 1.0,
+  "prerequisites": "fourth-year standing in an Honours biology program with a minimum CGPA of 8.0 in the major or permission of the Department.",
+  "mentions": []
+ },
+ "CCDP 2004": {
+  "title": "Communication Skills for NET",
+  "credits": 0.5,
+  "prerequisites": "restricted to students with second-year standing in the B.I.T. degree program.",
+  "mentions": []
+ },
+ "CCDP 2100": {
+  "title": "Communication Skills for Engineering Students",
+  "credits": 0.5,
+  "prerequisites": "restricted to students with second-year standing in the Bachelor of Engineering program. All ESL requirements must be successfully completed; this course may not be taken concurrently with any ESLA course. Not repeatable for credit when successfully completed with a grade of C or higher.",
+  "mentions": []
+ },
+ "CCDP 3003": {
+  "title": "Communication Skills for IMD",
+  "credits": 0.5,
+  "prerequisites": "restricted to students with second-year standing in the B.I.T. degree program.",
+  "mentions": []
+ },
+ "CCDP 3006": {
+  "title": "Communication Skills for IRM",
+  "credits": 0.5,
+  "prerequisites": "restricted to students with second-year standing in the B.I.T. degree program.",
+  "mentions": []
+ },
+ "CCDP 3008": {
+  "title": "Communication Skills for OSS",
+  "credits": 0.5,
+  "prerequisites": "Restricted to students with second-year standing in the B.I.T. degree program.",
+  "mentions": []
+ },
+ "CHEM 1001": {
+  "title": "General Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "Ontario 4U/M in Chemistry (or equivalent) strongly recommended.",
+  "mentions": []
+ },
+ "CHEM 1002": {
+  "title": "General Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1001.",
+  "mentions": [
+   "CHEM 1001"
+  ]
+ },
+ "CHEM 1003": {
+  "title": "The Chemistry of Food, Health and Drugs",
+  "credits": 0.5,
+  "prerequisites": "a course in Chemistry (e.g. Ontario Grade 11).",
+  "mentions": []
+ },
+ "CHEM 1004": {
+  "title": "Drugs and the Human Body",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "CHEM 1007": {
+  "title": "Chemistry of Art and Artifacts",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "CHEM 1011": {
+  "title": "Enriched General Chemistry 1",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "CHEM 1012": {
+  "title": "Enriched General Chemistry 2",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1011.",
+  "mentions": [
+   "CHEM 1011"
+  ]
+ },
+ "CHEM 1101": {
+  "title": "Chemistry for Engineering Students",
+  "credits": 0.5,
+  "prerequisites": "Ontario 4U/M in Chemistry or equivalent.",
+  "mentions": []
+ },
+ "CHEM 2103": {
+  "title": "Physical Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006 (no longer offered) with a minimum grade of B-,  or CHEM 1002 or CHEM 1012, MATH 1004, MATH 1104 or MATH 1107, (PHYS 1001 and PHYS 1002) or (PHYS 1007 and PHYS 1008) or (PHYS 1003 and PHYS 1004).",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012",
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 1107",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "CHEM 2104": {
+  "title": "Physical Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 or BIOC 2300, and MATH 1005 or MATH 2007.",
+  "mentions": [
+   "BIOC 2300",
+   "CHEM 2103",
+   "MATH 1005",
+   "MATH 2007"
+  ]
+ },
+ "CHEM 2203": {
+  "title": "Organic Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006(no longer offered) with a minimum grade of B-, or CHEM 1002 or CHEM 1012.",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012"
+  ]
+ },
+ "CHEM 2204": {
+  "title": "Organic Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2203.",
+  "mentions": [
+   "CHEM 2203"
+  ]
+ },
+ "CHEM 2207": {
+  "title": "Introduction to Organic Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006 (no longer offered) with a minimum grade of B-, or CHEM 1002 or CHEM 1012.",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012"
+  ]
+ },
+ "CHEM 2208": {
+  "title": "Introduction to Organic Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2207 or CHEM 2203.",
+  "mentions": [
+   "CHEM 2203",
+   "CHEM 2207"
+  ]
+ },
+ "CHEM 2302": {
+  "title": "Analytical Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006 (no longer offered) with a minimum grade of B-, or CHEM 1002 or CHEM 1012 or CHEM 1101 and (MATH 1007 or MATH 1004).",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012",
+   "CHEM 1101",
+   "MATH 1004",
+   "MATH 1007"
+  ]
+ },
+ "CHEM 2303": {
+  "title": "Analytical Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006 (no longer offered) with a minimum grade of B-, or CHEM 1002, or CHEM 1012, or CHEM 1101, and  (MATH 1007 or MATH 1004).",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012",
+   "CHEM 1101",
+   "MATH 1004",
+   "MATH 1007"
+  ]
+ },
+ "CHEM 2400": {
+  "title": "Independent Research I",
+  "credits": 0.5,
+  "prerequisites": "restricted to Honours students having second-year standing in a Chemistry program with an overall CGPA of 10.0 or higher, and approval of the Chair and a Faculty supervisor.",
+  "mentions": []
+ },
+ "CHEM 2501": {
+  "title": "Introduction to Inorganic and Bioinorganic Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006 (no longer offered) with a minimum grade of B-, or CHEM 1002 or CHEM 1012.",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012"
+  ]
+ },
+ "CHEM 2800": {
+  "title": "Foundations for Environmental Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1006 (no longer offered) with a minimum grade of B- or CHEM 1002, or CHEM 1012, or CHEM 1101, (MATH 1007 or MATH 1004).",
+  "mentions": [
+   "CHEM 1002",
+   "CHEM 1006",
+   "CHEM 1012",
+   "CHEM 1101",
+   "MATH 1004",
+   "MATH 1007"
+  ]
+ },
+ "CHEM 3101": {
+  "title": "Quantum Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 and MATH 2008.",
+  "mentions": [
+   "CHEM 2103",
+   "MATH 2008"
+  ]
+ },
+ "CHEM 3102": {
+  "title": "Methods in Computational Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3101 or PHYS 3701.",
+  "mentions": [
+   "CHEM 3101",
+   "PHYS 3701"
+  ]
+ },
+ "CHEM 3107": {
+  "title": "Experimental Methods in Nanoscience",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2104 or CHEM 3100.",
+  "mentions": [
+   "CHEM 2104",
+   "CHEM 3100"
+  ]
+ },
+ "CHEM 3201": {
+  "title": "Structure Elucidation",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2204 or CHEM 2208.",
+  "mentions": [
+   "CHEM 2204",
+   "CHEM 2208"
+  ]
+ },
+ "CHEM 3202": {
+  "title": "Organic Chemistry III",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2204.",
+  "mentions": [
+   "CHEM 2204"
+  ]
+ },
+ "CHEM 3205": {
+  "title": "Experimental Organic Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2204 and CHEM 3201.",
+  "mentions": [
+   "CHEM 2204",
+   "CHEM 3201"
+  ]
+ },
+ "CHEM 3305": {
+  "title": "Advanced Analytical Chemistry Laboratory",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2302 or CHEM 2303.",
+  "mentions": [
+   "CHEM 2302",
+   "CHEM 2303"
+  ]
+ },
+ "CHEM 3400": {
+  "title": "Independent Research II",
+  "credits": 0.5,
+  "prerequisites": "restricted to Honours students having third-year standing in a Chemistry program with an overall CGPA of 10.0 or higher, and approval of the Chair and a Faculty supervisor.",
+  "mentions": []
+ },
+ "CHEM 3503": {
+  "title": "Inorganic Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2501.",
+  "mentions": [
+   "CHEM 2501"
+  ]
+ },
+ "CHEM 3504": {
+  "title": "Inorganic Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3503.",
+  "mentions": [
+   "CHEM 3503"
+  ]
+ },
+ "CHEM 3507": {
+  "title": "General Inorganic Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2501.",
+  "mentions": [
+   "CHEM 2501"
+  ]
+ },
+ "CHEM 3508": {
+  "title": "General Inorganic Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3503 or CHEM 3507.",
+  "mentions": [
+   "CHEM 3503",
+   "CHEM 3507"
+  ]
+ },
+ "CHEM 3600": {
+  "title": "Introduction to Nanotechnology",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2104 or CHEM 3100.",
+  "mentions": [
+   "CHEM 2104",
+   "CHEM 3100"
+  ]
+ },
+ "CHEM 3700": {
+  "title": "Industrial Applications of Chemistry",
+  "credits": 0.5,
+  "prerequisites": "(BIOC 2300 or CHEM 2103) and one of CHEM 2207 or  CHEM 2203.",
+  "mentions": [
+   "BIOC 2300",
+   "CHEM 2103",
+   "CHEM 2203",
+   "CHEM 2207"
+  ]
+ },
+ "CHEM 3701": {
+  "title": "Chemistry in Practice for the 21st Century",
+  "credits": 0.5,
+  "prerequisites": "third-year standing in a BSc or BHSc program.",
+  "mentions": []
+ },
+ "CHEM 3800": {
+  "title": "The Chemistry of Environmental Pollutants",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2207 or CHEM 2203 or CHEM 2800.",
+  "mentions": [
+   "CHEM 2203",
+   "CHEM 2207",
+   "CHEM 2800"
+  ]
+ },
+ "CHEM 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "CHEM 4100": {
+  "title": "Advanced Topics in Physical Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3102.",
+  "mentions": [
+   "CHEM 3102"
+  ]
+ },
+ "CHEM 4101": {
+  "title": "Advanced Topics in Computational Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3102.",
+  "mentions": [
+   "CHEM 3102"
+  ]
+ },
+ "CHEM 4103": {
+  "title": "Surface Chemistry and Nanostructures",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3600 and CHEM 3107.",
+  "mentions": [
+   "CHEM 3107",
+   "CHEM 3600"
+  ]
+ },
+ "CHEM 4104": {
+  "title": "Physical Methods of Nanotechnology",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3600 and CHEM 3107.",
+  "mentions": [
+   "CHEM 3107",
+   "CHEM 3600"
+  ]
+ },
+ "CHEM 4201": {
+  "title": "Macromolecular Nanotechnology",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3600 or permission of the department.",
+  "mentions": [
+   "CHEM 3600"
+  ]
+ },
+ "CHEM 4202": {
+  "title": "Advanced Topics in Organic Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3201.",
+  "mentions": [
+   "CHEM 3201"
+  ]
+ },
+ "CHEM 4203": {
+  "title": "Synthetic Organic Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3201 and CHEM 3202.",
+  "mentions": [
+   "CHEM 3201",
+   "CHEM 3202"
+  ]
+ },
+ "CHEM 4204": {
+  "title": "Organic Polymer Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3201 or equivalent.",
+  "mentions": [
+   "CHEM 3201"
+  ]
+ },
+ "CHEM 4205": {
+  "title": "Reactivity and Mechanism in Organic Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3202 and CHEM 3503 (may be taken concurrently).",
+  "mentions": [
+   "CHEM 3202",
+   "CHEM 3503"
+  ]
+ },
+ "CHEM 4206": {
+  "title": "Natural Products Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3201 and CHEM 3202,.",
+  "mentions": [
+   "CHEM 3201",
+   "CHEM 3202"
+  ]
+ },
+ "CHEM 4207": {
+  "title": "Bio-Organic Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3201 or permission of the department.",
+  "mentions": [
+   "CHEM 3201"
+  ]
+ },
+ "CHEM 4301": {
+  "title": "Advanced Topics in Analytical Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 and one of CHEM 2302 or CHEM 2303.",
+  "mentions": [
+   "CHEM 2103",
+   "CHEM 2302",
+   "CHEM 2303"
+  ]
+ },
+ "CHEM 4302": {
+  "title": "Advanced Topics in Analytical Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 and one of CHEM 2302 or CHEM 2303.",
+  "mentions": [
+   "CHEM 2103",
+   "CHEM 2302",
+   "CHEM 2303"
+  ]
+ },
+ "CHEM 4304": {
+  "title": "Advanced Applications In Mass Spectrometry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 or BIOC 2300, and one of CHEM 2302 or CHEM 2303.",
+  "mentions": [
+   "BIOC 2300",
+   "CHEM 2103",
+   "CHEM 2302",
+   "CHEM 2303"
+  ]
+ },
+ "CHEM 4305": {
+  "title": "Environmental Chemistry and Toxicology",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2203 or CHEM 2207, and CHEM 2800 or CHEM 2103, or BIOC 3101 or permission of the department.",
+  "mentions": [
+   "BIOC 3101",
+   "CHEM 2103",
+   "CHEM 2203",
+   "CHEM 2207",
+   "CHEM 2800"
+  ]
+ },
+ "CHEM 4401": {
+  "title": "Physical Aspects of Biochemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 and CHEM 2204.",
+  "mentions": [
+   "CHEM 2103",
+   "CHEM 2204"
+  ]
+ },
+ "CHEM 4406": {
+  "title": "Pharmaceutical Drug Design",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 and (CHEM 2203 or CHEM 2207),  BIOC 3101 and (BIOC 3102 or BIOC  3008).",
+  "mentions": [
+   "BIOC 3101",
+   "BIOC 3102",
+   "CHEM 2103",
+   "CHEM 2203",
+   "CHEM 2207"
+  ]
+ },
+ "CHEM 4407": {
+  "title": "Polymer Modeling",
+  "credits": 0.5,
+  "prerequisites": "MATH 1107 and CHEM 2204 or permission of the department.",
+  "mentions": [
+   "CHEM 2204",
+   "MATH 1107"
+  ]
+ },
+ "CHEM 4502": {
+  "title": "Radiochemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2302, CHEM 2303, and CHEM 3100, or permission of the Department.",
+  "mentions": [
+   "CHEM 2302",
+   "CHEM 2303",
+   "CHEM 3100"
+  ]
+ },
+ "CHEM 4503": {
+  "title": "Advanced Topics in Inorganic Chemistry I",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3504 and CHEM 3101.",
+  "mentions": [
+   "CHEM 3101",
+   "CHEM 3504"
+  ]
+ },
+ "CHEM 4504": {
+  "title": "Advanced Topics in Inorganic Chemistry II",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3504 or equivalent.",
+  "mentions": [
+   "CHEM 3504"
+  ]
+ },
+ "CHEM 4505": {
+  "title": "Application of Physical Methods to Electron Transfer Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 3504.",
+  "mentions": [
+   "CHEM 3504"
+  ]
+ },
+ "CHEM 4700": {
+  "title": "Special Topics in Chemistry",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department.",
+  "mentions": []
+ },
+ "CHEM 4800": {
+  "title": "Atmospheric Chemistry",
+  "credits": 0.5,
+  "prerequisites": "CHEM 2103 or CHEM 2800.",
+  "mentions": [
+   "CHEM 2103",
+   "CHEM 2800"
+  ]
+ },
+ "CHEM 4907": {
+  "title": "Honours Essay and Research Proposal",
+  "credits": 1.0,
+  "prerequisites": "fourth year standing in an Honours Chemistry program and permission of the department.",
+  "mentions": []
+ },
+ "CHEM 4908": {
+  "title": "Research Project and Seminar",
+  "credits": 1.0,
+  "prerequisites": "any two of CHEM 3107, CHEM 3205, CHEM 3305 and CHEM 3504, or permission of the department.",
+  "mentions": [
+   "CHEM 3107",
+   "CHEM 3205",
+   "CHEM 3305",
+   "CHEM 3504"
+  ]
+ },
+ "ECOR 1031": {
+  "title": "Programming and Data Management",
+  "credits": 0.5,
+  "prerequisites": "This course may not be taken concurrently with ESLA 1300 or ESLA 1500.",
+  "mentions": [
+   "ESLA 1300",
+   "ESLA 1500"
+  ]
+ },
+ "ECOR 1032": {
+  "title": "Circuits and Mechatronics",
+  "credits": 0.5,
+  "prerequisites": "This course may not be taken concurrently with ESLA 1300 or ESLA 1500.",
+  "mentions": [
+   "ESLA 1300",
+   "ESLA 1500"
+  ]
+ },
+ "ECOR 1033": {
+  "title": "Statics",
+  "credits": 0.5,
+  "prerequisites": "This course may not be taken concurrently with ESLA 1300 or ESLA 1500.",
+  "mentions": [
+   "ESLA 1300",
+   "ESLA 1500"
+  ]
+ },
+ "ECOR 1034": {
+  "title": "Dynamics",
+  "credits": 0.5,
+  "prerequisites": "This course may not be taken concurrently with ESLA 1300 or ESLA 1500.",
+  "mentions": [
+   "ESLA 1300",
+   "ESLA 1500"
+  ]
+ },
+ "ECOR 1055": {
+  "title": "Introduction to Engineering Disciplines I",
+  "credits": 0.0,
+  "prerequisites": "This course may not be taken concurrently with ESLA 1300 or ESLA 1500.",
+  "mentions": [
+   "ESLA 1300",
+   "ESLA 1500"
+  ]
+ },
+ "ECOR 1056": {
+  "title": "Introduction to Engineering Disciplines II",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ECOR 1057": {
+  "title": "Engineering Profession",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ECOR 2050": {
+  "title": "Design and Analysis of Engineering Experiments",
+  "credits": 0.5,
+  "prerequisites": "MATH 1004.",
+  "mentions": [
+   "MATH 1004"
+  ]
+ },
+ "ECOR 2606": {
+  "title": "Numerical Methods",
+  "credits": 0.5,
+  "prerequisites": "MATH 1005 and (ECOR 1606 or SYSC 1005) and (ECOR 1010 or ELEC 1908).",
+  "mentions": [
+   "ECOR 1010",
+   "ECOR 1606",
+   "ELEC 1908",
+   "MATH 1005",
+   "SYSC 1005"
+  ]
+ },
+ "ECOR 2995": {
+  "title": "Engineering Portfolio",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ECOR 3800": {
+  "title": "Engineering Economics",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031, ECOR 1032, ECOR 1033, ECOR 1034, ECOR 1055, ECOR 1056, ECOR 1057 and third-year standing in Engineering.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 1032",
+   "ECOR 1033",
+   "ECOR 1034",
+   "ECOR 1055",
+   "ECOR 1056",
+   "ECOR 1057"
+  ]
+ },
+ "ECOR 4907": {
+  "title": "Multidisciplinary Engineering Project",
+  "credits": 1.0,
+  "prerequisites": "(ECOR 3800 or SYSC 4106), fourth-year standing in Engineering and permission of the faculty.",
+  "mentions": [
+   "ECOR 3800",
+   "SYSC 4106"
+  ]
+ },
+ "ECOR 4995": {
+  "title": "Professional Practice",
+  "credits": 0.5,
+  "prerequisites": "ECOR 2995 (allowed concurrently) and fourth-year standing in Engineering.",
+  "mentions": [
+   "ECOR 2995"
+  ]
+ },
+ "ELEC 2501": {
+  "title": "Circuits and Signals",
+  "credits": 0.5,
+  "prerequisites": "MATH 1005 (may be taken concurrently) and (PHYS 1004 or PHYS 1002), and ECOR 1032.",
+  "mentions": [
+   "ECOR 1032",
+   "MATH 1005",
+   "PHYS 1002",
+   "PHYS 1004"
+  ]
+ },
+ "ELEC 2507": {
+  "title": "Electronics I",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2501 and MATH 1005.",
+  "mentions": [
+   "ELEC 2501",
+   "MATH 1005"
+  ]
+ },
+ "ELEC 2602": {
+  "title": "Electric Machines and Power",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2501 and PHYS 1004.",
+  "mentions": [
+   "ELEC 2501",
+   "PHYS 1004"
+  ]
+ },
+ "ELEC 2607": {
+  "title": "Switching Circuits",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1032, and (PHYS 1004 or PHYS 1002).",
+  "mentions": [
+   "ECOR 1032",
+   "PHYS 1002",
+   "PHYS 1004"
+  ]
+ },
+ "ELEC 3105": {
+  "title": "Electromagnetic Fields",
+  "credits": 0.5,
+  "prerequisites": "MATH 1005, MATH 2004, and (PHYS 1002 or PHYS 1004).",
+  "mentions": [
+   "MATH 1005",
+   "MATH 2004",
+   "PHYS 1002",
+   "PHYS 1004"
+  ]
+ },
+ "ELEC 3500": {
+  "title": "Digital Electronics",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507 and ELEC 2607.",
+  "mentions": [
+   "ELEC 2507",
+   "ELEC 2607"
+  ]
+ },
+ "ELEC 3508": {
+  "title": "Power Electronics",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507 and ELEC 2602.",
+  "mentions": [
+   "ELEC 2507",
+   "ELEC 2602"
+  ]
+ },
+ "ELEC 3509": {
+  "title": "Electronics II",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507.",
+  "mentions": [
+   "ELEC 2507"
+  ]
+ },
+ "ELEC 3602": {
+  "title": "Electrical Power Systems",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2602.",
+  "mentions": [
+   "ELEC 2602"
+  ]
+ },
+ "ELEC 3605": {
+  "title": "Electrical Engineering",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1032, MATH 1005, and (PHYS 1004 or  PHYS 1002).",
+  "mentions": [
+   "ECOR 1032",
+   "MATH 1005",
+   "PHYS 1002",
+   "PHYS 1004"
+  ]
+ },
+ "ELEC 3907": {
+  "title": "Engineering Project",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507, ELEC 2607, and enrolment in the Electrical Engineering or Engineering Physics program.",
+  "mentions": [
+   "ELEC 2507",
+   "ELEC 2607"
+  ]
+ },
+ "ELEC 3908": {
+  "title": "Physical Electronics",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507.",
+  "mentions": [
+   "ELEC 2507"
+  ]
+ },
+ "ELEC 3909": {
+  "title": "Electromagnetic Waves",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3105 or permission of the Department.",
+  "mentions": [
+   "ELEC 3105"
+  ]
+ },
+ "ELEC 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ELEC 4502": {
+  "title": "Microwave Circuits",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3909.",
+  "mentions": [
+   "ELEC 3909"
+  ]
+ },
+ "ELEC 4503": {
+  "title": "Radio Frequency Lines and Antennas",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3909.",
+  "mentions": [
+   "ELEC 3909"
+  ]
+ },
+ "ELEC 4505": {
+  "title": "Telecommunication Circuits",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3509 and (SYSC 3501 or SYSC 3503).",
+  "mentions": [
+   "ELEC 3509",
+   "SYSC 3501",
+   "SYSC 3503"
+  ]
+ },
+ "ELEC 4506": {
+  "title": "Computer-Aided Design of Circuits and Systems",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in Engineering.",
+  "mentions": []
+ },
+ "ELEC 4509": {
+  "title": "Communication Links",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in Engineering or permission of the Department.",
+  "mentions": []
+ },
+ "ELEC 4600": {
+  "title": "Radar and Navigation",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in Engineering or permission of the Department.",
+  "mentions": []
+ },
+ "ELEC 4601": {
+  "title": "Microprocessor Systems",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2607 and (SYSC 2320 or SYSC 3006), or permission of the Department.",
+  "mentions": [
+   "ELEC 2607",
+   "SYSC 2320",
+   "SYSC 3006"
+  ]
+ },
+ "ELEC 4602": {
+  "title": "Electrical Power Systems",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2602.",
+  "mentions": [
+   "ELEC 2602"
+  ]
+ },
+ "ELEC 4609": {
+  "title": "Integrated Circuit Design and Fabrication",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3500 or ELEC 3908.",
+  "mentions": [
+   "ELEC 3500",
+   "ELEC 3908"
+  ]
+ },
+ "ELEC 4700": {
+  "title": "The Physics and Modeling of Advanced Devices and Technologies",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3908.",
+  "mentions": [
+   "ELEC 3908"
+  ]
+ },
+ "ELEC 4702": {
+  "title": "Fiber Optic Communications",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3908 and ELEC 3909.",
+  "mentions": [
+   "ELEC 3908",
+   "ELEC 3909"
+  ]
+ },
+ "ELEC 4703": {
+  "title": "Solar Cells",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2501 and ELEC 2507 and fourth-year standing in Sustainable and Renewable Energy Engineering, or ELEC 2501 and ELEC 2507 and fourth-year standing in Engineering with permission of the instructor.",
+  "mentions": [
+   "ELEC 2501",
+   "ELEC 2507"
+  ]
+ },
+ "ELEC 4704": {
+  "title": "Nanoscale Technology and Devices",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3908, ELEC 3909.",
+  "mentions": [
+   "ELEC 3908",
+   "ELEC 3909"
+  ]
+ },
+ "ELEC 4705": {
+  "title": "Electronic Materials, Devices and Transmission Media",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3908.",
+  "mentions": [
+   "ELEC 3908"
+  ]
+ },
+ "ELEC 4706": {
+  "title": "High-Speed Electronics: Circuits and Systems",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3500.",
+  "mentions": [
+   "ELEC 3500"
+  ]
+ },
+ "ELEC 4707": {
+  "title": "Analog Integrated Electronics",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3509.",
+  "mentions": [
+   "ELEC 3509"
+  ]
+ },
+ "ELEC 4708": {
+  "title": "Advanced Digital Integrated Circuit Design",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3500 or permission of the Department.",
+  "mentions": [
+   "ELEC 3500"
+  ]
+ },
+ "ELEC 4709": {
+  "title": "Integrated Sensors",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507 and fourth-year standing in Engineering.",
+  "mentions": [
+   "ELEC 2507"
+  ]
+ },
+ "ELEC 4906": {
+  "title": "Special Topics",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in Engineering.",
+  "mentions": []
+ },
+ "ELEC 4907": {
+  "title": "Engineering Project",
+  "credits": 1.0,
+  "prerequisites": "ECOR 3800 and (ELEC 3907 or SYSC 3010).",
+  "mentions": [
+   "ECOR 3800",
+   "ELEC 3907",
+   "SYSC 3010"
+  ]
+ },
+ "ELEC 4908": {
+  "title": "Engineering Physics Project",
+  "credits": 1.0,
+  "prerequisites": "ECOR 3800. Certain projects may have additional prerequisites or corequisites.",
+  "mentions": [
+   "ECOR 3800"
+  ]
+ },
+ "MATH 0005": {
+  "title": "Precalculus: Functions and Graphs",
+  "credits": 0.5,
+  "prerequisites": "Grade 11 Functions (University/College Preparation), or equivalent.",
+  "mentions": []
+ },
+ "MATH 0006": {
+  "title": "Precalculus: Trigonometric Functions and Complex Numbers",
+  "credits": 0.5,
+  "prerequisites": "Grade 11 Functions (University/College Preparation), or MATH 0005, or equivalent.",
+  "mentions": [
+   "MATH 0005"
+  ]
+ },
+ "MATH 0009": {
+  "title": "Calculus and Vectors",
+  "credits": 0.5,
+  "prerequisites": "Grade 12 Mathematics (Advanced Functions); or both MATH 0005 and MATH 0006; or permission of the School.",
+  "mentions": [
+   "MATH 0005",
+   "MATH 0006"
+  ]
+ },
+ "MATH 0107": {
+  "title": "Algebra and Geometry",
+  "credits": 0.5,
+  "prerequisites": "Grade 11 Functions (University/College Preparation) or equivalent.",
+  "mentions": []
+ },
+ "MATH 1004": {
+  "title": "Calculus for Engineering or Physics",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics: Advanced Functions, or MATH 0005 and MATH 0006, or equivalent. Restricted to students in the Faculty of Engineering, or in certain B.Sc. and B.A.S. programs where specified.",
+  "mentions": [
+   "MATH 0005",
+   "MATH 0006"
+  ]
+ },
+ "MATH 1005": {
+  "title": "Differential Equations and Infinite Series for Engineering or Physics",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 1004; and ii) MATH 1104 (or MATH 1107), either previously or concurrently; or equivalents; or permission of the School. Restricted to students in the Faculty of Engineering, or in certain B.Sc. programs where specified.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 1107"
+  ]
+ },
+ "MATH 1007": {
+  "title": "Elementary Calculus I",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics: Advanced Functions; or MATH 0005 and MATH 0006; or equivalent.",
+  "mentions": [
+   "MATH 0005",
+   "MATH 0006"
+  ]
+ },
+ "MATH 1009": {
+  "title": "Mathematics for Business",
+  "credits": 0.5,
+  "prerequisites": "Restricted to B.Com. and B.I.B students.",
+  "mentions": []
+ },
+ "MATH 1052": {
+  "title": "Calculus and Introductory Analysis I",
+  "credits": 0.5,
+  "prerequisites": "i) Grade 12 Mathematics: Advanced Functions, and Grade 12 Mathematics: Calculus and Vectors, with grades of at least 75% in each; or MATH 0005 and MATH 0006 with grades of at least B in each; or equivalents; and ii) MATH 1800 (may be taken concurrently); or permission of the School of Mathematics and Statistics.",
+  "mentions": [
+   "MATH 0005",
+   "MATH 0006",
+   "MATH 1800"
+  ]
+ },
+ "MATH 1104": {
+  "title": "Linear Algebra for Engineering or Science",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics: Advanced Functions, or MATH 0005, or equivalent, or permission of the School. Restricted to students in the Faculty of Engineering, the School of Computer Science, or in certain B.Sc. and B.A.S. programs where specified.",
+  "mentions": [
+   "MATH 0005"
+  ]
+ },
+ "MATH 1107": {
+  "title": "Linear Algebra I",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics: Advanced Functions, or MATH 0005, or equivalent, or permission of the School.",
+  "mentions": [
+   "MATH 0005"
+  ]
+ },
+ "MATH 1119": {
+  "title": "Linear Algebra: with Applications to Business",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics of Data Management; or Ontario Grade 12 Mathematics:  Advanced Functions, or MATH 0005, or equivalent, or permission of the School.",
+  "mentions": [
+   "MATH 0005"
+  ]
+ },
+ "MATH 1152": {
+  "title": "Introductory Algebra I",
+  "credits": 0.5,
+  "prerequisites": "i) Grade 12 Mathematics: Advanced Functions, and Grade 12 Mathematics: Calculus and Vectors, with grades of at least 75% in each; or MATH 0005, MATH 0006, and MATH 0107 with grades of at least B in each; or equivalents; and ii) MATH 1800 (may be taken concurrently); or permission of the School of Mathematics and Statistics.",
+  "mentions": [
+   "MATH 0005",
+   "MATH 0006",
+   "MATH 0107",
+   "MATH 1800"
+  ]
+ },
+ "MATH 1401": {
+  "title": "Elementary Mathematics for Economics I",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 U Advanced Functions, or MATH 0005, or equivalent; and ECON 1000 or FYSM 1003, which may be taken concurrently with MATH 1401/ECON 1401.",
+  "mentions": [
+   "ECON 1000",
+   "ECON 1401",
+   "FYSM 1003",
+   "MATH 0005",
+   "MATH 1401"
+  ]
+ },
+ "MATH 1402": {
+  "title": "Elementary Mathematics for Economics II",
+  "credits": 0.5,
+  "prerequisites": "ECON 1000 or FYSM 1003 with a grade of C- or higher, and ECON 1401/MATH 1401 with a grade of C- or higher.",
+  "mentions": [
+   "ECON 1000",
+   "ECON 1401",
+   "FYSM 1003",
+   "MATH 1401"
+  ]
+ },
+ "MATH 1800": {
+  "title": "Introduction to Mathematical Reasoning",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics:  Advanced Functions, or MATH 0005, or equivalent.",
+  "mentions": [
+   "MATH 0005"
+  ]
+ },
+ "MATH 2001": {
+  "title": "Multivariable Calculus and Fundamentals of Analysis I",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 2052 with a grade of C+ or higher, or (MATH 2007 or MATH 1005 with a grade of B+ or higher and permission of the School); and ii) MATH 2152 with a grade of C+ or higher, or MATH 1107 or MATH 1104 with a grade of B+ or higher; and iii) MATH 1800 with a grade of C+ or higher; or permission of the School.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1800",
+   "MATH 2007",
+   "MATH 2052",
+   "MATH 2152"
+  ]
+ },
+ "MATH 2002": {
+  "title": "Multivariable Calculus and Fundamentals of Analysis II",
+  "credits": 0.5,
+  "prerequisites": "MATH 2001 with a grade of C- or higher; or permission of the School.",
+  "mentions": [
+   "MATH 2001"
+  ]
+ },
+ "MATH 2004": {
+  "title": "Multivariable Calculus for Engineering or Physics",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 1005 or MATH 2007; and ii) MATH 1104 or MATH 1107; or permission of the School. Restricted to students in the Faculty of Engineering, or in certain B.Sc. programs where specified.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 2007"
+  ]
+ },
+ "MATH 2007": {
+  "title": "Elementary Calculus II",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 1004, or a grade of C- or higher in MATH 1007; or MATH 1052 and permission of the School.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1007",
+   "MATH 1052"
+  ]
+ },
+ "MATH 2008": {
+  "title": "Intermediate Calculus",
+  "credits": 0.5,
+  "prerequisites": "one of MATH 1005, MATH 2052, or MATH 2007, and one of MATH 1104, MATH 1107, or MATH 1152.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1152",
+   "MATH 2007",
+   "MATH 2052"
+  ]
+ },
+ "MATH 2052": {
+  "title": "Calculus and Introductory Analysis II",
+  "credits": 0.5,
+  "prerequisites": "(i) MATH1052 with a grade of C- or higher or (MATH1007 or MATH1004 with a grade of B+ or higher and permission of the School), and (ii) MATH1800 with a grade of C+ or higher; or permission of the School.",
+  "mentions": []
+ },
+ "MATH 2100": {
+  "title": "Algebra",
+  "credits": 1.0,
+  "prerequisites": "i) MATH 2152 with a grade of C+ or higher, or (MATH 2107 with a grade of B+ or higher and permission of the School); and ii) MATH 1800 with a grade of C+ or higher; or permission of the School.",
+  "mentions": [
+   "MATH 1800",
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 2107": {
+  "title": "Linear Algebra II",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 1104, or a grade of C- or higher in MATH 1107 or MATH 1109; and ii) a grade of C- or higher in MATH 1007 or equivalent; or MATH 1152 and permission of the School. Note: in item i), MATH 1119 is NOT acceptable as a substitute for MATH 1109.",
+  "mentions": [
+   "MATH 1007",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1109",
+   "MATH 1119",
+   "MATH 1152"
+  ]
+ },
+ "MATH 2108": {
+  "title": "Abstract Algebra I",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 2152 or MATH 2107; and ii) MATH 1800 (MATH 1800 may be taken concurrently, with permission of the School); or COMP 1805; or permission of the School.",
+  "mentions": [
+   "COMP 1805",
+   "MATH 1800",
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 2152": {
+  "title": "Introductory Algebra II",
+  "credits": 0.5,
+  "prerequisites": "(i) MATH1152 with a grade of C- or higher or (MATH1107 or MATH1104 with a grade of B+ or higher and permission of the School), and (ii) MATH1800 with a grade of C+ or higher; or permission of the School.",
+  "mentions": []
+ },
+ "MATH 2210": {
+  "title": "Introduction to Geometry",
+  "credits": 0.5,
+  "prerequisites": "Grade 12 Mathematics and second-year standing.",
+  "mentions": []
+ },
+ "MATH 2404": {
+  "title": "Ordinary Differential Equations I",
+  "credits": 0.5,
+  "prerequisites": "MATH 2052 and MATH 1152 (or MATH 1107 and MATH 2007).",
+  "mentions": [
+   "MATH 1107",
+   "MATH 1152",
+   "MATH 2007",
+   "MATH 2052"
+  ]
+ },
+ "MATH 2454": {
+  "title": "Ordinary Differential Equations (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2052 or MATH 2007 or MATH 1005 with a grade of C+ or higher, and MATH 2152 or MATH 2107 with a grade of C+ or higher.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 2007",
+   "MATH 2052",
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 2800": {
+  "title": "Discrete Mathematics and Algorithms",
+  "credits": 0.5,
+  "prerequisites": "COMP 1006 and at least one of MATH 1007, MATH 1107, or STAT 2507.",
+  "mentions": [
+   "COMP 1006",
+   "MATH 1007",
+   "MATH 1107",
+   "STAT 2507"
+  ]
+ },
+ "MATH 2907": {
+  "title": "Directed Studies (Honours)",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "MATH 3001": {
+  "title": "Real Analysis I (Honours)",
+  "credits": 0.5,
+  "prerequisites": "(MATH 2001 and MATH 2002) with a grade of C- or higher; or (MATH 3009 and MATH 1800) each with a grade of B or higher, and permission of the instructor; or permission of the School.",
+  "mentions": [
+   "MATH 1800",
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 3009"
+  ]
+ },
+ "MATH 3002": {
+  "title": "Real Analysis II (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3001 with a grade of C- or higher, or permission of the School.",
+  "mentions": [
+   "MATH 3001"
+  ]
+ },
+ "MATH 3003": {
+  "title": "Advanced Differential Calculus (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3001 with a grade of C- or higher, or permission of the School.",
+  "mentions": [
+   "MATH 3001"
+  ]
+ },
+ "MATH 3007": {
+  "title": "Functions of a Complex Variable",
+  "credits": 0.5,
+  "prerequisites": "one of MATH 2004, MATH 2008 or MATH 2009, or permission of the School.",
+  "mentions": [
+   "MATH 2004",
+   "MATH 2008",
+   "MATH 2009"
+  ]
+ },
+ "MATH 3008": {
+  "title": "Ordinary Differential Equations (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) (MATH 2001 and MATH 2002) with a grade of C- or higher, or (MATH 3009 with a grade of B or higher, and permission of the instructor); and ii) MATH 2454 with a grade of C- or higher, or (MATH 2404 with a grade of B or higher, and permission of the instructor).",
+  "mentions": [
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2404",
+   "MATH 2454",
+   "MATH 3009"
+  ]
+ },
+ "MATH 3009": {
+  "title": "Introductory Analysis",
+  "credits": 0.5,
+  "prerequisites": "one of MATH 2004, MATH 2008, MATH 2009, or permission of the School.",
+  "mentions": [
+   "MATH 2004",
+   "MATH 2008",
+   "MATH 2009"
+  ]
+ },
+ "MATH 3057": {
+  "title": "Functions of a Complex Variable (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2001 and MATH 2002 with a grade of C- or higher; or permission of the School.",
+  "mentions": [
+   "MATH 2001",
+   "MATH 2002"
+  ]
+ },
+ "MATH 3101": {
+  "title": "Algebraic Structures with Computer Applications",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 2107 or MATH 2152; and ii) either COMP 1805 or MATH 1800 (MATH 1800 may be taken concurrently, with permission of the School); or permission of the School.",
+  "mentions": [
+   "COMP 1805",
+   "MATH 1800",
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 3106": {
+  "title": "Introduction to Group Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 with a grade of C- or higher; or (MATH 2108 or MATH 3101 with a grade of B or higher; and MATH 1800 with a grade of B or higher; and permission of the instructor); or permission of the School.",
+  "mentions": [
+   "MATH 1800",
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3107": {
+  "title": "Linear Algebra III",
+  "credits": 0.5,
+  "prerequisites": "i) a grade of C- or higher in MATH 2152 or MATH 2107; and ii) credit in MATH 2052 or MATH 2007; or permission of the School.",
+  "mentions": [
+   "MATH 2007",
+   "MATH 2052",
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 3108": {
+  "title": "Abstract Algebra II",
+  "credits": 0.5,
+  "prerequisites": "MATH 2108, or permission of the School.",
+  "mentions": [
+   "MATH 2108"
+  ]
+ },
+ "MATH 3158": {
+  "title": "Rings and Fields (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 with a grade of C- or higher, or (MATH 2108 or MATH 3101 with a grade of B or higher and MATH 1800 with a grade of B or higher and permission of the instructor), or permission of the School.",
+  "mentions": [
+   "MATH 1800",
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3206": {
+  "title": "Plane Projective Geometry",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 or MATH 2108 or MATH  3101.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108"
+  ]
+ },
+ "MATH 3210": {
+  "title": "Euclidean and Non-Euclidean Geometry",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 or MATH 2108 or MATH  3101.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108"
+  ]
+ },
+ "MATH 3306": {
+  "title": "Elements of Set Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 with a grade of C- or higher; or (MATH 2108 or MATH 3101 with a grade of B or higher; and MATH 1800 with a grade of B or higher; and permission of the instructor); or permission of the School.",
+  "mentions": [
+   "MATH 1800",
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3355": {
+  "title": "Number Theory and Applications (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 with a grade of C- or higher; or (MATH 2108 or MATH 3101 with a grade of B- or higher;  and permission of the instructor); or permission of the School.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3404": {
+  "title": "Ordinary Differential Equations II",
+  "credits": 0.5,
+  "prerequisites": "MATH 2404, MATH 2008; and MATH 2152 or MATH 2107.",
+  "mentions": [
+   "MATH 2008",
+   "MATH 2107",
+   "MATH 2152",
+   "MATH 2404"
+  ]
+ },
+ "MATH 3702": {
+  "title": "Mathematical Modelling (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2404 or MATH 2454, MATH 2000 or MATH 2004 or MATH 2008.",
+  "mentions": [
+   "MATH 2000",
+   "MATH 2004",
+   "MATH 2008",
+   "MATH 2404",
+   "MATH 2454"
+  ]
+ },
+ "MATH 3705": {
+  "title": "Mathematical Methods I",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 1005 or MATH 2404, and ii) MATH 2002 or MATH 2004 or MATH 2008 or MATH 3009; or permission of the School.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 2002",
+   "MATH 2004",
+   "MATH 2008",
+   "MATH 2404",
+   "MATH 3009"
+  ]
+ },
+ "MATH 3800": {
+  "title": "Mathematical Modeling and Computational Methods",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 1107 or MATH 1104; ii) MATH 1005 or MATH 2007; and iii) knowledge of a computer language.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 2007"
+  ]
+ },
+ "MATH 3801": {
+  "title": "Linear Programming",
+  "credits": 0.5,
+  "prerequisites": "MATH 2152 or MATH 2107, or permission of the School.",
+  "mentions": [
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 3802": {
+  "title": "Combinatorial Optimization",
+  "credits": 0.5,
+  "prerequisites": "MATH  3801 or permission of the School.",
+  "mentions": []
+ },
+ "MATH 3804": {
+  "title": "Design and Analysis of Algorithms I",
+  "credits": 0.5,
+  "prerequisites": "i) one of COMP 2402 or SYSC 2100; and ii) one of COMP 2804 or MATH 3855 or MATH 3825 or COMP 3805.",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2804",
+   "COMP 3805",
+   "MATH 3825",
+   "MATH 3855",
+   "SYSC 2100"
+  ]
+ },
+ "MATH 3806": {
+  "title": "Scientific Computing I (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) (MATH 2001 and MATH 2002) or MATH 2004 or MATH 2008; and ii) MATH 1152 with a grade of C- or higher, or (MATH 1107 or MATH 1104 with a grade of B or higher and permission of the instructor); and iii) MATH 2454 or MATH 2404 or MATH 1005; and iv) COMP 1405 or COMP 1005 or STAT 1500; or permission of the school.",
+  "mentions": [
+   "COMP 1005",
+   "COMP 1405",
+   "MATH 1005",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1152",
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2004",
+   "MATH 2008",
+   "MATH 2404",
+   "MATH 2454",
+   "STAT 1500"
+  ]
+ },
+ "MATH 3807": {
+  "title": "Mathematical Software  (Honours)",
+  "credits": 0.5,
+  "prerequisites": "A grade of C- or higher in MATH 3806.",
+  "mentions": [
+   "MATH 3806"
+  ]
+ },
+ "MATH 3808": {
+  "title": "Mathematical Analyses of Games of Chance",
+  "credits": 0.5,
+  "prerequisites": "one of STAT 2655, STAT 2605, STAT 2507, STAT 2606, STAT 3502, or MATH 3825 or MATH 3855.",
+  "mentions": [
+   "MATH 3825",
+   "MATH 3855",
+   "STAT 2507",
+   "STAT 2605",
+   "STAT 2606",
+   "STAT 2655",
+   "STAT 3502"
+  ]
+ },
+ "MATH 3809": {
+  "title": "Introduction to Number Theory and Cryptography",
+  "credits": 0.5,
+  "prerequisites": "MATH 2108 or MATH 3101 or MATH 2100; knowledge of a computer language.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3819": {
+  "title": "Modern Computer Algebra",
+  "credits": 0.5,
+  "prerequisites": "MATH 2108 or MATH 3101 or MATH 2100, COMP 1005 or equivalent; or permission of the School.",
+  "mentions": [
+   "COMP 1005",
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3825": {
+  "title": "Discrete Structures and Applications",
+  "credits": 0.5,
+  "prerequisites": "MATH 2108 or MATH 3101.",
+  "mentions": [
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3855": {
+  "title": "Discrete Structures and Applications (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 with a grade of C- or higher; or (MATH 2108 or MATH 3101) with a grade of B or higher.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 3907": {
+  "title": "Directed Studies",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "MATH 3999": {
+  "title": "Co-operative Work Term Report (Honours)",
+  "credits": 0.0,
+  "prerequisites": "registration in the Co-operative Education Option of an Honours program offered by the School of Mathematics and Statistics, and permission of the School.",
+  "mentions": []
+ },
+ "MATH 4002": {
+  "title": "Fourier Analysis (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3001 or permission of the School.",
+  "mentions": [
+   "MATH 3001"
+  ]
+ },
+ "MATH 4003": {
+  "title": "Functional Analysis (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 4007 or permission of the School.",
+  "mentions": [
+   "MATH 4007"
+  ]
+ },
+ "MATH 4007": {
+  "title": "Measure and Integration Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3001 or permission of the School.",
+  "mentions": [
+   "MATH 3001"
+  ]
+ },
+ "MATH 4102": {
+  "title": "Group Representations and Applications (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3106, or a grade of B or higher in MATH 3108.",
+  "mentions": [
+   "MATH 3106",
+   "MATH 3108"
+  ]
+ },
+ "MATH 4105": {
+  "title": "Rings and Modules (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3158 or permission of the School.",
+  "mentions": [
+   "MATH 3158"
+  ]
+ },
+ "MATH 4106": {
+  "title": "Group Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3106 or permission of the School.",
+  "mentions": [
+   "MATH 3106"
+  ]
+ },
+ "MATH 4107": {
+  "title": "Commutative Algebra (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3158 or permission of the School.",
+  "mentions": [
+   "MATH 3158"
+  ]
+ },
+ "MATH 4108": {
+  "title": "Homological Algebra and Category Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3158 or permission of the School.",
+  "mentions": [
+   "MATH 3158"
+  ]
+ },
+ "MATH 4109": {
+  "title": "Fields and Coding Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100, or MATH 3101 or MATH 2108 or equivalent; or permission of the School.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "MATH 4205": {
+  "title": "Introduction to General Topology (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3001 or permission of the School.",
+  "mentions": [
+   "MATH 3001"
+  ]
+ },
+ "MATH 4206": {
+  "title": "Introduction to Algebraic Topology (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3106 and MATH 4205; or permission of the School.",
+  "mentions": [
+   "MATH 3106",
+   "MATH 4205"
+  ]
+ },
+ "MATH 4207": {
+  "title": "Foundations of Geometry (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3106 (may be taken concurrently) or permission of the School.",
+  "mentions": [
+   "MATH 3106"
+  ]
+ },
+ "MATH 4208": {
+  "title": "Introduction to Differentiable Manifolds (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3002 or permission of the School.",
+  "mentions": [
+   "MATH 3002"
+  ]
+ },
+ "MATH 4305": {
+  "title": "Analytic Number Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3057 or permission of the School.",
+  "mentions": [
+   "MATH 3057"
+  ]
+ },
+ "MATH 4306": {
+  "title": "Algebraic Number Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3158 (may be taken concurrently) or permission of the School.",
+  "mentions": [
+   "MATH 3158"
+  ]
+ },
+ "MATH 4600": {
+  "title": "Case Studies in Operations Research (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 2509 (or STAT 2559) and MATH 3801; or permission of the School.",
+  "mentions": [
+   "MATH 3801",
+   "STAT 2509",
+   "STAT 2559"
+  ]
+ },
+ "MATH 4700": {
+  "title": "Partial Differential Equations (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3057 and one of MATH 2454 or MATH 3705, or permission of the School.",
+  "mentions": [
+   "MATH 2454",
+   "MATH 3057",
+   "MATH 3705"
+  ]
+ },
+ "MATH 4701": {
+  "title": "Topics in Differential Equations (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 2454; and ii) one of MATH 3001 or MATH 3057; or permission of the School.",
+  "mentions": [
+   "MATH 2454",
+   "MATH 3001",
+   "MATH 3057"
+  ]
+ },
+ "MATH 4702": {
+  "title": "Industrial Mathematics (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3702, or permission of the school.",
+  "mentions": [
+   "MATH 3702"
+  ]
+ },
+ "MATH 4703": {
+  "title": "Dynamical Systems (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3001 and MATH 3008 or permission of the School.",
+  "mentions": [
+   "MATH 3001",
+   "MATH 3008"
+  ]
+ },
+ "MATH 4708": {
+  "title": "Asymptotic Methods of Applied Mathematics (Honours)",
+  "credits": 0.5,
+  "prerequisites": "(MATH 3057 or MATH 3007) and (MATH 2454 or MATH 3705), or permission of the School.",
+  "mentions": [
+   "MATH 2454",
+   "MATH 3007",
+   "MATH 3057",
+   "MATH 3705"
+  ]
+ },
+ "MATH 4801": {
+  "title": "Topics in Combinatorics (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 and MATH 3855 or permission of the School.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 3855"
+  ]
+ },
+ "MATH 4802": {
+  "title": "Introduction to Mathematical Logic (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 or permission of the School.",
+  "mentions": [
+   "MATH 2100"
+  ]
+ },
+ "MATH 4803": {
+  "title": "Computable Functions (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 or MATH 3855 or permission of the School.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 3855"
+  ]
+ },
+ "MATH 4805": {
+  "title": "Theory of Automata (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3106 or MATH 3158 or MATH 3855 or permission of the School.",
+  "mentions": [
+   "MATH 3106",
+   "MATH 3158",
+   "MATH 3855"
+  ]
+ },
+ "MATH 4806": {
+  "title": "Scientific Computing II (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 3806; and ii) MATH 2152 or MATH 2107 with a grade of C- or higher, or permission of the school.",
+  "mentions": [
+   "MATH 2107",
+   "MATH 2152",
+   "MATH 3806"
+  ]
+ },
+ "MATH 4807": {
+  "title": "Game Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3801 or permission of the School.",
+  "mentions": [
+   "MATH 3801"
+  ]
+ },
+ "MATH 4808": {
+  "title": "Graph Theory and Algorithms (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3106 or MATH 3158 or MATH 3855 or permission of the School.",
+  "mentions": [
+   "MATH 3106",
+   "MATH 3158",
+   "MATH 3855"
+  ]
+ },
+ "MATH 4809": {
+  "title": "Mathematical Cryptography (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3158, or permission of the School.",
+  "mentions": [
+   "MATH 3158"
+  ]
+ },
+ "MATH 4811": {
+  "title": "Combinatorial Design Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 3855, or permission of the School.",
+  "mentions": [
+   "MATH 3855"
+  ]
+ },
+ "MATH 4816": {
+  "title": "Numerical Analysis for Differential Equations (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2454 and MATH 3806, or permission of the School.",
+  "mentions": [
+   "MATH 2454",
+   "MATH 3806"
+  ]
+ },
+ "MATH 4821": {
+  "title": "Quantum Computing (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2152 (or MATH 2107) with a grade of C+ or better, and permission of the School.",
+  "mentions": [
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 4822": {
+  "title": "Wavelets and Digital Signal Processing (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2152 (or MATH 2107) with a grade of C+ or better, and permission of the School.",
+  "mentions": [
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "MATH 4905": {
+  "title": "Honours Project (Honours)",
+  "credits": 0.5,
+  "prerequisites": "B.Math.(Honours) students only.",
+  "mentions": []
+ },
+ "MATH 4907": {
+  "title": "Directed Studies (Honours)",
+  "credits": 0.5,
+  "prerequisites": "B.Math.(Honours) students only.",
+  "mentions": []
+ },
+ "MECH 2600": {
+  "title": "Introduction to Biomedical Engineering",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "MECH 3002": {
+  "title": "Machine Design and Practice",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2001 and MAAE 3202.",
+  "mentions": [
+   "MAAE 2001",
+   "MAAE 3202"
+  ]
+ },
+ "MECH 3310": {
+  "title": "Biofluid Mechanics",
+  "credits": 0.5,
+  "prerequisites": "MATH 2004 and MAAE 2300.",
+  "mentions": [
+   "MAAE 2300",
+   "MATH 2004"
+  ]
+ },
+ "MECH 3700": {
+  "title": "Principles of Manufacturing",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2700.",
+  "mentions": [
+   "MAAE 2700"
+  ]
+ },
+ "MECH 3710": {
+  "title": "Biomaterials",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2700 and MECH 2600.",
+  "mentions": [
+   "MAAE 2700",
+   "MECH 2600"
+  ]
+ },
+ "MECH 4003": {
+  "title": "Mechanical Systems Design",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705 and MECH 3002.",
+  "mentions": [
+   "MATH 3705",
+   "MECH 3002"
+  ]
+ },
+ "MECH 4006": {
+  "title": "Vehicle Engineering I",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3004 and MATH 3705.",
+  "mentions": [
+   "MAAE 3004",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4007": {
+  "title": "Vehicle Engineering II",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3004 and MATH 3705.",
+  "mentions": [
+   "MAAE 3004",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4013": {
+  "title": "Biomedical Device Design",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3202, MATH 3705, MECH 3710 and MECH 4210.",
+  "mentions": [
+   "MAAE 3202",
+   "MATH 3705",
+   "MECH 3710",
+   "MECH 4210"
+  ]
+ },
+ "MECH 4101": {
+  "title": "Mechanics of Deformable Solids",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3202 and MATH 3705.",
+  "mentions": [
+   "MAAE 3202",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4102": {
+  "title": "Corrosion and Corrosion Control",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECH 4103": {
+  "title": "Fatigue and Fracture Analysis",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3202 and MATH 3705.",
+  "mentions": [
+   "MAAE 3202",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4104": {
+  "title": "Vibration Analysis",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3004 and MATH 3705.",
+  "mentions": [
+   "MAAE 3004",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4105": {
+  "title": "Introduction to Nuclear Engineering",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECH 4106": {
+  "title": "Nuclear Power Plant Design",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECH 4107": {
+  "title": "Internal Combustion Engines",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECH 4210": {
+  "title": "Biomechanics",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2101 and MATH 3705.",
+  "mentions": [
+   "MAAE 2101",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4305": {
+  "title": "Fluid Machinery",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3300 or MECH 3310) and MATH 3705.",
+  "mentions": [
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "MECH 4401": {
+  "title": "Power Plant Analysis",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2400 and MATH 3705.",
+  "mentions": [
+   "MAAE 2400",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4403": {
+  "title": "Power Generation Systems",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2300, MAAE 2400 and MATH 3705.",
+  "mentions": [
+   "MAAE 2300",
+   "MAAE 2400",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4406": {
+  "title": "Heat Transfer",
+  "credits": 0.5,
+  "prerequisites": "(ENVE 2001 or MAAE 2400) and (MAAE 3300, MECH 3310, or ENVE 3001) and MATH 3705.",
+  "mentions": [
+   "ENVE 2001",
+   "ENVE 3001",
+   "MAAE 2400",
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "MECH 4407": {
+  "title": "Heating and Air Conditioning",
+  "credits": 0.5,
+  "prerequisites": "(ACSE 3209 or MAAE 2400) and MATH 3705.",
+  "mentions": [
+   "ACSE 3209",
+   "MAAE 2400",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4408": {
+  "title": "Thermofluids and Energy Systems Design",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3400 and MATH 3705.",
+  "mentions": [
+   "MAAE 3400",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4501": {
+  "title": "State Space Modeling and Control",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3500 or SYSC 4505) and MATH 3705.",
+  "mentions": [
+   "MAAE 3500",
+   "MATH 3705",
+   "SYSC 4505"
+  ]
+ },
+ "MECH 4503": {
+  "title": "An Introduction to Robotics",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3500 or SYSC 4505) and MATH 3705.",
+  "mentions": [
+   "MAAE 3500",
+   "MATH 3705",
+   "SYSC 4505"
+  ]
+ },
+ "MECH 4604": {
+  "title": "Finite Element Methods",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3202 and MATH 3705.",
+  "mentions": [
+   "MAAE 3202",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4704": {
+  "title": "Integrated Manufacturing - CIMS",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECH 4705": {
+  "title": "CAD/CAM",
+  "credits": 0.5,
+  "prerequisites": "(AERO 2001 or MAAE 2001) and MATH 3705.",
+  "mentions": [
+   "AERO 2001",
+   "MAAE 2001",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4805": {
+  "title": "Measurement and Data Systems",
+  "credits": 0.5,
+  "prerequisites": "ECOR 2050 and MATH 3705.",
+  "mentions": [
+   "ECOR 2050",
+   "MATH 3705"
+  ]
+ },
+ "MECH 4806": {
+  "title": "Mechatronics",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3500 or SYSC 4505) and MATH 3705.",
+  "mentions": [
+   "MAAE 3500",
+   "MATH 3705",
+   "SYSC 4505"
+  ]
+ },
+ "PHYS 1001": {
+  "title": "Foundations of Physics I",
+  "credits": 0.5,
+  "prerequisites": "Grade 12 Mathematics: Advanced Functions and Grade 12 Mathematics: Calculus and Vectors or equivalent, plus one of MATH 1004 or MATH 1052 (the MATH course may be taken concurrently); or permission of the Physics Department. Grade 12 Physics is strongly recommended.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1052"
+  ]
+ },
+ "PHYS 1002": {
+  "title": "Foundations of Physics II",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001, or PHYS 1003, or PHYS 1007 with a grade of B-; MATH 1004 or MATH 2052 (may be taken concurrently); or permission of the Department.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 2052",
+   "PHYS 1001",
+   "PHYS 1003",
+   "PHYS 1007"
+  ]
+ },
+ "PHYS 1003": {
+  "title": "Introductory Mechanics and Thermodynamics",
+  "credits": 0.5,
+  "prerequisites": "Grade 12 Physics or equivalent, plus Grade 12 Mathematics: Advanced Functions or equivalent, plus one of MATH 1004 or MATH 1052 (the MATH course may be taken concurrently). Note that Grade 12 Mathematics: Calculus and Vectors is strongly recommended.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1052"
+  ]
+ },
+ "PHYS 1004": {
+  "title": "Introductory Electromagnetism and Wave Motion",
+  "credits": 0.5,
+  "prerequisites": "MATH 1004, (ECOR 1033 and ECOR 1034)(the ECOR courses may be taken concurrently) or PHYS 1001 or PHYS 1003 or PHYS 1007 (a grade of at least B- is required for PHYS 1007), or permission of the Department.",
+  "mentions": [
+   "ECOR 1033",
+   "ECOR 1034",
+   "MATH 1004",
+   "PHYS 1001",
+   "PHYS 1003",
+   "PHYS 1007"
+  ]
+ },
+ "PHYS 1007": {
+  "title": "Elementary University Physics I",
+  "credits": 0.5,
+  "prerequisites": "(i) Grade 12 Mathematics: Advanced Functions or equivalent, or MATH 0107 (may be taken concurrently); or (ii) Grade 12 Mathematics: Calculus and Vectors or equivalent, or MATH 1007 (may be taken concurrently; or (iii) permission of the Physics Department.",
+  "mentions": [
+   "MATH 0107",
+   "MATH 1007"
+  ]
+ },
+ "PHYS 1008": {
+  "title": "Elementary University Physics II",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 or PHYS 1003 or PHYS 1007.",
+  "mentions": [
+   "PHYS 1001",
+   "PHYS 1003",
+   "PHYS 1007"
+  ]
+ },
+ "PHYS 1107": {
+  "title": "Introductory University Physics I",
+  "credits": 0.5,
+  "prerequisites": "(i) Grade 12 Mathematics: Advanced Functions or equivalent, or MATH 0107 (may be taken concurrently); or (ii) Grade 12 Mathematics: Calculus and Vectors or equivalent, or MATH 1007(may be taken concurrently; or (iii) permission of the Physics Department.",
+  "mentions": [
+   "MATH 0107",
+   "MATH 1007"
+  ]
+ },
+ "PHYS 1108": {
+  "title": "Introductory University Physics II",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 or PHYS 1003 or PHYS 1007 or PHYS 1107.",
+  "mentions": [
+   "PHYS 1001",
+   "PHYS 1003",
+   "PHYS 1007",
+   "PHYS 1107"
+  ]
+ },
+ "PHYS 1901": {
+  "title": "Planetary Astronomy",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "PHYS 1902": {
+  "title": "From our Star to the Cosmos",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "PHYS 1905": {
+  "title": "Physics Behind Everyday Life",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "PHYS 2004": {
+  "title": "Modern Physics for Engineers",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1002 or PHYS 1004 or PHYS 1008 with a grade of B- or better, plus MATH 1004 and MATH 1104 or equivalent.  Restricted to B.Eng. students not in the Engineering Physics program.  Students in programs other than B.Eng. must obtain permission of the Department.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "PHYS 1002",
+   "PHYS 1004",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2007": {
+  "title": "Second Year Physics Laboratory: Selected Experiments and Seminars",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1002, or PHYS 1004 (PHYS 1008 is also acceptable provided a minimum average grade of B- is presented).",
+  "mentions": [
+   "PHYS 1002",
+   "PHYS 1004",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2101": {
+  "title": "Mechanics and Properties of Matter",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 and PHYS 1002, or PHYS 1003 and PHYS 1004, alternatively PHYS 1007 and PHYS 1008 with an overall average of B- or better or MATH 1004 and MATH 1104.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2202": {
+  "title": "Wave Motion and Optics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 and PHYS 1002, or PHYS 1003 and PHYS 1004 (PHYS 1007 and PHYS 1008 are also acceptable provided a minimum average grade of B- is presented); plus MATH 1104 or MATH 2152, and MATH 2004 or MATH 2001 and MATH 2002 (MATH 2002 may be taken concurrently).",
+  "mentions": [
+   "MATH 1104",
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2004",
+   "MATH 2152",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2203": {
+  "title": "Astronomy",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1002 or PHYS 1004 or permission of the department. PHYS 1008 with a grade of B- or better may also be used if MATH 1004 or MATH 1007 or MATH 2052 have been successfully completed.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1007",
+   "MATH 2052",
+   "PHYS 1002",
+   "PHYS 1004",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2212": {
+  "title": "Wave Mechanics and Thermodynamics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 and PHYS 1002, or PHYS 1003 and PHYS 1004 (PHYS 1007 and PHYS 1008 are also acceptable provided a minimum average grade of B- is presented); plus MATH 1004 and MATH 1104 or MATH 2152, and MATH 2004 or MATH 2001 (MATH 2001 or MATH 2004 may be taken concurrently).",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 2001",
+   "MATH 2004",
+   "MATH 2152",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2305": {
+  "title": "Electricity and Magnetism",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001, PHYS 1002, or PHYS 1003 and PHYS 1004, alternatively PHYS 1007 and PHYS 1008 with an overall grade of B- or higher; MATH 2004, or MATH 2001 and MATH 2002 (MATH 2002 may be taken concurrently).",
+  "mentions": [
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2004",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2306": {
+  "title": "Physics of Electrical and Electronic Measurements I",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001, PHYS 1002 or PHYS 1003 and PHYS 1004, alternatively PHYS 1007 and PHYS 1008 with an overall grade of B- or better.",
+  "mentions": [
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2401": {
+  "title": "Thermal Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 and PHYS 1002, or PHYS 1003 and PHYS 1004, (PHYS 1007 and PHYS 1008 are also acceptable provided  a minimum average grade of B-) ; plus MATH 1004 and MATH 1104 or MATH 2052 and MATH 2152.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 2052",
+   "MATH 2152",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2604": {
+  "title": "Modern Physics I",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 and PHYS 1002, or PHYS 1003 and PHYS 1004 (PHYS 1007 and PHYS 1008 are also acceptable provided a minimum average grade of B- is presented); plus MATH 1004 and MATH 1104, or MATH 2052 and MATH 2152.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 2052",
+   "MATH 2152",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2605": {
+  "title": "Modern Physics I",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 and PHYS 1002, or PHYS 1003 and PHYS 1004 (PHYS 1007 and PHYS 1008 are also acceptable provided a minimum average grade of B- is presented); plus MATH 1004 and MATH 1104, or MATH 2052 and MATH 2152.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 2052",
+   "MATH 2152",
+   "PHYS 1001",
+   "PHYS 1002",
+   "PHYS 1003",
+   "PHYS 1004",
+   "PHYS 1007",
+   "PHYS 1008"
+  ]
+ },
+ "PHYS 2801": {
+  "title": "Computational Methods in Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1001 or PHYS 1003 or PHYS 1007, and COMP 1005.",
+  "mentions": [
+   "COMP 1005",
+   "PHYS 1001",
+   "PHYS 1003",
+   "PHYS 1007"
+  ]
+ },
+ "PHYS 2903": {
+  "title": "Physics Towards the Future",
+  "credits": 0.5,
+  "prerequisites": "second-year standing.",
+  "mentions": []
+ },
+ "PHYS 3007": {
+  "title": "Third Year Physics Laboratory: Selected Experiments and Seminars",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2007 or (PHYS 2202 and PHYS 2604) or permission of the Department.",
+  "mentions": [
+   "PHYS 2007",
+   "PHYS 2202",
+   "PHYS 2604"
+  ]
+ },
+ "PHYS 3008": {
+  "title": "Third Year Physics Laboratory: Selected Experiments and Workshop",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2007 or (PHYS 2202 and PHYS 2604) or permission of the department.",
+  "mentions": [
+   "PHYS 2007",
+   "PHYS 2202",
+   "PHYS 2604"
+  ]
+ },
+ "PHYS 3009": {
+  "title": "Third Year Physics Laboratory: Selected Experiments and Seminars with Observational Astronomy",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2007 or (PHYS 2202 and PHYS 2604), and PHYS 2203, or permission of the Department.",
+  "mentions": [
+   "PHYS 2007",
+   "PHYS 2202",
+   "PHYS 2203",
+   "PHYS 2604"
+  ]
+ },
+ "PHYS 3207": {
+  "title": "Topics in Biophysics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2212 or PHYS 2604, or permission of the Department.",
+  "mentions": [
+   "PHYS 2212",
+   "PHYS 2604"
+  ]
+ },
+ "PHYS 3308": {
+  "title": "Electromagnetism",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2305 and MATH 3705, or permission of the Department.",
+  "mentions": [
+   "MATH 3705",
+   "PHYS 2305"
+  ]
+ },
+ "PHYS 3402": {
+  "title": "Heat and Thermodynamics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2101 and PHYS 2305, MATH 2007, MATH 2008, MATH 2107 and MATH 2401 or permission of the Department.",
+  "mentions": [
+   "MATH 2007",
+   "MATH 2008",
+   "MATH 2107",
+   "MATH 2401",
+   "PHYS 2101",
+   "PHYS 2305"
+  ]
+ },
+ "PHYS 3606": {
+  "title": "Modern Physics II",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2007 and PHYS 2605, or PHYS 2604, and PHYS 3701, or permission of the Department.",
+  "mentions": [
+   "PHYS 2007",
+   "PHYS 2604",
+   "PHYS 2605",
+   "PHYS 3701"
+  ]
+ },
+ "PHYS 3608": {
+  "title": "Modern Applied Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2007 and PHYS 2605, or PHYS 2604, and PHYS 3701, or permission of the Department.",
+  "mentions": [
+   "PHYS 2007",
+   "PHYS 2604",
+   "PHYS 2605",
+   "PHYS 3701"
+  ]
+ },
+ "PHYS 3701": {
+  "title": "Elements of Quantum Mechanics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2605 or PHYS 2604, MATH 2002 or MATH 2004 and MATH 3705 (may be taken concurrently), or permission of the Department.",
+  "mentions": [
+   "MATH 2002",
+   "MATH 2004",
+   "MATH 3705",
+   "PHYS 2604",
+   "PHYS 2605"
+  ]
+ },
+ "PHYS 3705": {
+  "title": "Introduction to Quantum Systems",
+  "credits": 0.5,
+  "prerequisites": "(MATH 1004 or MATH 1007) and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1007",
+   "MATH 1104",
+   "MATH 1107"
+  ]
+ },
+ "PHYS 3801": {
+  "title": "Classical Mechanics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2101, PHYS 2202, PHYS 2305, MATH 2007, MATH 2008, MATH 2107, MATH 2401 or permission of the Department.",
+  "mentions": [
+   "MATH 2007",
+   "MATH 2008",
+   "MATH 2107",
+   "MATH 2401",
+   "PHYS 2101",
+   "PHYS 2202",
+   "PHYS 2305"
+  ]
+ },
+ "PHYS 3802": {
+  "title": "Advanced Dynamics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2305, (MATH 2001 and MATH 2002) or MATH 2004, or permission of the Department.",
+  "mentions": [
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2004",
+   "PHYS 2305"
+  ]
+ },
+ "PHYS 3807": {
+  "title": "Mathematical Physics I",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2501 or PHYS 2305, MATH 2004, MATH 3705 or permission of the Department.",
+  "mentions": [
+   "ELEC 2501",
+   "MATH 2004",
+   "MATH 3705",
+   "PHYS 2305"
+  ]
+ },
+ "PHYS 3808": {
+  "title": "Mathematical Physics II",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3807 or MATH 3007 or permission of the Department.",
+  "mentions": [
+   "MATH 3007",
+   "PHYS 3807"
+  ]
+ },
+ "PHYS 3999": {
+  "title": "Co-operative Work Term Report",
+  "credits": 0.0,
+  "prerequisites": "registration in the Physics Co-operative education option and permission of the Department.",
+  "mentions": []
+ },
+ "PHYS 4007": {
+  "title": "Fourth-Year Physics Laboratory: Selected Experiments and Seminars",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3606 (or PHYS 3608) and registration in the Engineering Physics program.",
+  "mentions": [
+   "PHYS 3606",
+   "PHYS 3608"
+  ]
+ },
+ "PHYS 4008": {
+  "title": "Fourth-Year Physics Laboratory: Selected Experiments and Workshop",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3007.",
+  "mentions": [
+   "PHYS 3007"
+  ]
+ },
+ "PHYS 4201": {
+  "title": "Astrophysics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3701, PHYS 3606 or PHYS 3608, and PHYS 2401 or PHYS 4409, or permission of the Department. (PHYS 3606 or PHYS 3608 and PHYS 4409 may be taken concurrently).",
+  "mentions": [
+   "PHYS 2401",
+   "PHYS 3606",
+   "PHYS 3608",
+   "PHYS 3701",
+   "PHYS 4409"
+  ]
+ },
+ "PHYS 4202": {
+  "title": "Cosmology",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3701, PHYS 3606 or PHYS 3608, and PHYS 2401 or PHYS 4409, or permission of the Department. (PHYS 3606 or PHYS 3608 and PHYS 4409 may be taken concurrently).",
+  "mentions": [
+   "PHYS 2401",
+   "PHYS 3606",
+   "PHYS 3608",
+   "PHYS 3701",
+   "PHYS 4409"
+  ]
+ },
+ "PHYS 4203": {
+  "title": "Physical Applications of Fourier Analysis",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705, or permission of the Department.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "PHYS 4208": {
+  "title": "Modern Optics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 2212 or PHYS 2202, PHYS 3606 (or PHYS 3608), and PHYS 3308 or permission of the Department.",
+  "mentions": [
+   "PHYS 2202",
+   "PHYS 2212",
+   "PHYS 3308",
+   "PHYS 3606",
+   "PHYS 3608"
+  ]
+ },
+ "PHYS 4307": {
+  "title": "Electromagnetic Radiation",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3308, PHYS 3801, PHYS 3807 and PHYS 3808 (except for Mathematics and Physics Double Honours students), or permission of the Department.",
+  "mentions": [
+   "PHYS 3308",
+   "PHYS 3801",
+   "PHYS 3807",
+   "PHYS 3808"
+  ]
+ },
+ "PHYS 4407": {
+  "title": "Statistical Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3402, PHYS 2602 or PHYS 3601, PHYS 3701 or PHYS 3602, PHYS 4707 (may be taken concurrently); or permission of the Department.",
+  "mentions": [
+   "PHYS 2602",
+   "PHYS 3402",
+   "PHYS 3601",
+   "PHYS 3602",
+   "PHYS 3701",
+   "PHYS 4707"
+  ]
+ },
+ "PHYS 4409": {
+  "title": "Thermodynamics and Statistical Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3701 (may be taken concurrently), (MATH 2001 and MATH 2002) or MATH 2004, and MATH 3705, or permission of the Department.",
+  "mentions": [
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2004",
+   "MATH 3705",
+   "PHYS 3701"
+  ]
+ },
+ "PHYS 4508": {
+  "title": "Solid State Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3606 or PHYS 3608, and PHYS 3701, or permission of the Department.",
+  "mentions": [
+   "PHYS 3606",
+   "PHYS 3608",
+   "PHYS 3701"
+  ]
+ },
+ "PHYS 4602": {
+  "title": "Physics of Elementary Particles",
+  "credits": 0.5,
+  "prerequisites": "PHYS 4707 or permission of the Department.",
+  "mentions": [
+   "PHYS 4707"
+  ]
+ },
+ "PHYS 4608": {
+  "title": "Nuclear Physics",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3606 or PHYS 3608 or permission of the Department.",
+  "mentions": [
+   "PHYS 3606",
+   "PHYS 3608"
+  ]
+ },
+ "PHYS 4705": {
+  "title": "Introduction to Quantum Phenomena",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "PHYS 4707": {
+  "title": "Introduction to Quantum Mechanics I",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3701 and PHYS 3807 or equivalent, or permission of the Department.",
+  "mentions": [
+   "PHYS 3701",
+   "PHYS 3807"
+  ]
+ },
+ "PHYS 4708": {
+  "title": "Introduction to Quantum Mechanics II",
+  "credits": 0.5,
+  "prerequisites": "PHYS 4707 or permission of the Department.",
+  "mentions": [
+   "PHYS 4707"
+  ]
+ },
+ "PHYS 4804": {
+  "title": "Introduction to General Relativity",
+  "credits": 0.5,
+  "prerequisites": "PHYS 3802 or equivalent, or permission of the Department.",
+  "mentions": [
+   "PHYS 3802"
+  ]
+ },
+ "PHYS 4807": {
+  "title": "Statistical Data Analysis Techniques for Physics",
+  "credits": 0.5,
+  "prerequisites": "third year standing in a physics program and an ability to program in Python, Java, C or C++, and permission of the Department.",
+  "mentions": []
+ },
+ "PHYS 4901": {
+  "title": "Special Topics in Physics",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department.",
+  "mentions": []
+ },
+ "PHYS 4907": {
+  "title": "Fourth-Year Project",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in an Honours Physics program or equivalent, and permission of the Department.",
+  "mentions": []
+ },
+ "PHYS 4908": {
+  "title": "Fourth-Year Project",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in an Honours Physics program or equivalent, and permission of the Department.",
+  "mentions": []
+ },
+ "PHYS 4909": {
+  "title": "Fourth-Year Project",
+  "credits": 1.0,
+  "prerequisites": "fourth-year standing in an Honours Physics program or equivalent, and permission of the Department.",
+  "mentions": []
+ },
+ "SYSC 1006": {
+  "title": "Foundations of Imperative Programming",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031 or (ECOR 1041 and ECOR 1042), all with a minimum grade of C-.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 1041",
+   "ECOR 1042"
+  ]
+ },
+ "SYSC 2004": {
+  "title": "Object-Oriented Software Development",
+  "credits": 0.5,
+  "prerequisites": "SYSC 1006 or SYSC 2006.",
+  "mentions": [
+   "SYSC 1006",
+   "SYSC 2006"
+  ]
+ },
+ "SYSC 2006": {
+  "title": "Foundations of Imperative Programming",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031 or (ECOR 1041 and ECOR 1042), all with a minimum grade of C-.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 1041",
+   "ECOR 1042"
+  ]
+ },
+ "SYSC 2010": {
+  "title": "Programming Project",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031 with a minimum grade of C-, and enrolment in Biomedical and Electrical Engineering or Communications Engineering.",
+  "mentions": [
+   "ECOR 1031"
+  ]
+ },
+ "SYSC 2100": {
+  "title": "Algorithms and Data Structures",
+  "credits": 0.5,
+  "prerequisites": "SYSC 1006 or SYSC 2006.",
+  "mentions": [
+   "SYSC 1006",
+   "SYSC 2006"
+  ]
+ },
+ "SYSC 2310": {
+  "title": "Introduction to Digital Systems",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031, ECOR 1032, MATH 1104, PHYS 1004 and enrolment in Computer Systems Engineering, Communications Engineering, or Software Engineering.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 1032",
+   "MATH 1104",
+   "PHYS 1004"
+  ]
+ },
+ "SYSC 2320": {
+  "title": "Introduction to Computer Organization and Architecture",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2607 or SYSC 2310.",
+  "mentions": [
+   "ELEC 2607",
+   "SYSC 2310"
+  ]
+ },
+ "SYSC 2510": {
+  "title": "Probability, Statistics and Random Processes for Engineers",
+  "credits": 0.5,
+  "prerequisites": "MATH 1004 and MATH 1104.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104"
+  ]
+ },
+ "SYSC 3006": {
+  "title": "Computer Organization",
+  "credits": 0.5,
+  "prerequisites": "(SYSC 1006 or SYSC 2006) and (SYSC 2310 or ELEC 2607).",
+  "mentions": [
+   "ELEC 2607",
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 2310"
+  ]
+ },
+ "SYSC 3010": {
+  "title": "Computer Systems Development Project",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2100 and SYSC 3310 (may be taken concurrently), and enrolment in Computer Systems Engineering.",
+  "mentions": [
+   "SYSC 2100",
+   "SYSC 3310"
+  ]
+ },
+ "SYSC 3020": {
+  "title": "Introduction to Software Engineering",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2004.",
+  "mentions": [
+   "SYSC 2004"
+  ]
+ },
+ "SYSC 3101": {
+  "title": "Programming Languages",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2004.",
+  "mentions": [
+   "SYSC 2004"
+  ]
+ },
+ "SYSC 3110": {
+  "title": "Software Development Project",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2004 and SYSC 2100, and enrolment in Software Engineering.",
+  "mentions": [
+   "SYSC 2004",
+   "SYSC 2100"
+  ]
+ },
+ "SYSC 3120": {
+  "title": "Software Requirements Engineering",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2004 and enrolment in Software Engineering.",
+  "mentions": [
+   "SYSC 2004"
+  ]
+ },
+ "SYSC 3200": {
+  "title": "Industrial Engineering",
+  "credits": 0.5,
+  "prerequisites": "MATH 1004 and MATH 1104.",
+  "mentions": [
+   "MATH 1004",
+   "MATH 1104"
+  ]
+ },
+ "SYSC 3203": {
+  "title": "Bioelectrical Systems",
+  "credits": 0.5,
+  "prerequisites": "MATH 1005 and (ELEC 2507 or ELEC 3605) and enrolment in Biomedical and Electrical Engineering or Biomedical and Mechanical Engineering.",
+  "mentions": [
+   "ELEC 2507",
+   "ELEC 3605",
+   "MATH 1005"
+  ]
+ },
+ "SYSC 3303": {
+  "title": "Real-Time Concurrent Systems",
+  "credits": 0.5,
+  "prerequisites": "For students in the Faculty of Engineering and Design: SYSC 2100, and SYSC 4001, and enrolment in Software Engineering, or permission of the Department. For students in Computer Science: COMP 2401, COMP 2402, and COMP 3000.",
+  "mentions": [
+   "COMP 2401",
+   "COMP 2402",
+   "COMP 3000",
+   "SYSC 2100",
+   "SYSC 4001"
+  ]
+ },
+ "SYSC 3310": {
+  "title": "Introduction to Real-Time Systems",
+  "credits": 0.5,
+  "prerequisites": "(SYSC 1006 or SYSC 2006) with a minimum grade of C- and (SYSC 2320 or SYSC 3006).",
+  "mentions": [
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 2320",
+   "SYSC 3006"
+  ]
+ },
+ "SYSC 3313": {
+  "title": "Real-Time Embedded Systems",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2100 and SYSC 4001 and enrolment in Computer Systems Engineering, or permission of the Department.",
+  "mentions": [
+   "SYSC 2100",
+   "SYSC 4001"
+  ]
+ },
+ "SYSC 3320": {
+  "title": "Computer Systems Design",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3310 and enrolment in Computer Systems Engineering.",
+  "mentions": [
+   "SYSC 3310"
+  ]
+ },
+ "SYSC 3500": {
+  "title": "Signals and Systems",
+  "credits": 0.5,
+  "prerequisites": "MATH 1005 and enrolment in Communications Engineering.",
+  "mentions": [
+   "MATH 1005"
+  ]
+ },
+ "SYSC 3501": {
+  "title": "Communication Theory",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3600 or SYSC 3610.",
+  "mentions": [
+   "SYSC 3600",
+   "SYSC 3610"
+  ]
+ },
+ "SYSC 3503": {
+  "title": "Communication Theory II",
+  "credits": 0.5,
+  "prerequisites": "(SYSC 3500 or SYSC 3600) and SYSC 2510, and enrolment in Communications Engineering.",
+  "mentions": [
+   "SYSC 2510",
+   "SYSC 3500",
+   "SYSC 3600"
+  ]
+ },
+ "SYSC 3512": {
+  "title": "Computer Communications",
+  "credits": 0.5,
+  "prerequisites": "ECOR 2050 or SYSC 2510 (may be taken concurrently), and enrolment in Biomedical and Electrical, Electrical, Communications, Computer Systems, Software, or Sustainable and Renewable Energy Engineering.",
+  "mentions": [
+   "ECOR 2050",
+   "SYSC 2510"
+  ]
+ },
+ "SYSC 3522": {
+  "title": "Communications Software Laboratory",
+  "credits": 0.5,
+  "prerequisites": "(SYSC 1006 or SYSC 2006) with a minimum grade of C-, and (SYSC 3512 or SYSC 4602).",
+  "mentions": [
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 3512",
+   "SYSC 4602"
+  ]
+ },
+ "SYSC 3600": {
+  "title": "Systems and Simulation",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031, ECOR 1032, ECOR 1033, ECOR 1034, MATH 1005.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 1032",
+   "ECOR 1033",
+   "ECOR 1034",
+   "MATH 1005"
+  ]
+ },
+ "SYSC 3610": {
+  "title": "Biomedical Systems, Modeling, and Control",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031, ECOR 1032, ECOR 1033, ECOR 1034, MATH 1005, and enrolment in Biomedical and Electrical Engineering or Biomedical and Mechanical Engineering.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 1032",
+   "ECOR 1033",
+   "ECOR 1034",
+   "MATH 1005"
+  ]
+ },
+ "SYSC 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "SYSC 4001": {
+  "title": "Operating Systems",
+  "credits": 0.5,
+  "prerequisites": "(SYSC 1006 or SYSC 2006) with a minimum grade of C-, and (SYSC 2320 or SYSC 3006).",
+  "mentions": [
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 2320",
+   "SYSC 3006"
+  ]
+ },
+ "SYSC 4005": {
+  "title": "Discrete Simulation/Modeling",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031 and (ECOR 2050 or SYSC 2510 or STAT 2605 or STAT 3502), or permission of the Department.",
+  "mentions": [
+   "ECOR 1031",
+   "ECOR 2050",
+   "STAT 2605",
+   "STAT 3502",
+   "SYSC 2510"
+  ]
+ },
+ "SYSC 4006": {
+  "title": "Introduction to Systems Programming",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031 with a minimum grade of C- or enrolment in in the M.Eng. Program in Electrical & Computer Engineering.",
+  "mentions": [
+   "ECOR 1031"
+  ]
+ },
+ "SYSC 4101": {
+  "title": "Software Validation",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3120 or SYSC 3020.",
+  "mentions": [
+   "SYSC 3020",
+   "SYSC 3120"
+  ]
+ },
+ "SYSC 4102": {
+  "title": "Performance Engineering",
+  "credits": 0.5,
+  "prerequisites": "(ECOR 2050 or STAT 3502) and SYSC 4001.",
+  "mentions": [
+   "ECOR 2050",
+   "STAT 3502",
+   "SYSC 4001"
+  ]
+ },
+ "SYSC 4106": {
+  "title": "The Software Economy and Project Management",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1031, ECOR 1032, ECOR 1033, ECOR 1034, ECOR 1055, ECOR 1056, and ECOR 1057; and SYSC 3120 (may be taken concurrently), enrolment in Software Engineering; or COMP 3004 and enrolment in the Bachelor of Computer Science.",
+  "mentions": [
+   "COMP 3004",
+   "ECOR 1031",
+   "ECOR 1032",
+   "ECOR 1033",
+   "ECOR 1034",
+   "ECOR 1055",
+   "ECOR 1056",
+   "ECOR 1057",
+   "SYSC 3120"
+  ]
+ },
+ "SYSC 4111": {
+  "title": "Formal Methods in Software Engineering",
+  "credits": 0.5,
+  "prerequisites": "COMP 1805, SYSC 3120, and SYSC 4001.",
+  "mentions": [
+   "COMP 1805",
+   "SYSC 3120",
+   "SYSC 4001"
+  ]
+ },
+ "SYSC 4120": {
+  "title": "Software Architecture and Design",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3120.",
+  "mentions": [
+   "SYSC 3120"
+  ]
+ },
+ "SYSC 4130": {
+  "title": "Human Computer Interaction\u200b",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3020 or SYSC 3120.",
+  "mentions": [
+   "SYSC 3020",
+   "SYSC 3120"
+  ]
+ },
+ "SYSC 4201": {
+  "title": "Ethics, Research Methods and Standards for Biomedical Engineering",
+  "credits": 0.5,
+  "prerequisites": "ECOR 2050 and third year standing in Biomedical and Electrical Engineering or Biomedical and Mechanical Engineering.",
+  "mentions": [
+   "ECOR 2050"
+  ]
+ },
+ "SYSC 4202": {
+  "title": "Clinical Engineering",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in Biomedical and Electrical Engineering or Biomedical and Mechanical Engineering.",
+  "mentions": []
+ },
+ "SYSC 4203": {
+  "title": "Bioinstrumentation and Signals",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3610 and (ELEC 3605 or SYSC 3203) and enrolment in Biomedical and Electrical Engineering or  Biomedical and Mechanical Engineering.",
+  "mentions": [
+   "ELEC 3605",
+   "SYSC 3203",
+   "SYSC 3610"
+  ]
+ },
+ "SYSC 4205": {
+  "title": "Image Processing for Medical Applications",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3600 or SYSC 3610.",
+  "mentions": [
+   "SYSC 3600",
+   "SYSC 3610"
+  ]
+ },
+ "SYSC 4206": {
+  "title": "Surgical Robotics",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3600 or SYSC 3610.",
+  "mentions": [
+   "SYSC 3600",
+   "SYSC 3610"
+  ]
+ },
+ "SYSC 4310": {
+  "title": "Computer Systems Architecture",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3320, and enrolment in Computer Systems Engineering.",
+  "mentions": [
+   "SYSC 3320"
+  ]
+ },
+ "SYSC 4320": {
+  "title": "Case Studies in Computer Systems",
+  "credits": 0.5,
+  "prerequisites": "SYSC 4310, and enrolment in Computer Systems Engineering.",
+  "mentions": [
+   "SYSC 4310"
+  ]
+ },
+ "SYSC 4405": {
+  "title": "Digital Signal Processing",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3500 or SYSC 3600 or SYSC 3610.",
+  "mentions": [
+   "SYSC 3500",
+   "SYSC 3600",
+   "SYSC 3610"
+  ]
+ },
+ "SYSC 4415": {
+  "title": "Introduction to Machine Learning",
+  "credits": 0.5,
+  "prerequisites": "(ECOR 2050 or STAT 3502 or STAT 2605 or SYSC 2510), (SYSC 1006 or SYSC 2006) and third year standing.",
+  "mentions": [
+   "ECOR 2050",
+   "STAT 2605",
+   "STAT 3502",
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 2510"
+  ]
+ },
+ "SYSC 4416": {
+  "title": "Artificial Intelligence in Engineering",
+  "credits": 0.5,
+  "prerequisites": "(ECOR 2050 or STAT 2605 or STAT 3502 or SYSC 2510), (SYSC 1006 or SYSC 2006) and third year standing.",
+  "mentions": [
+   "ECOR 2050",
+   "STAT 2605",
+   "STAT 3502",
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 2510"
+  ]
+ },
+ "SYSC 4502": {
+  "title": "Communications Software",
+  "credits": 0.5,
+  "prerequisites": "(SYSC 1006 or SYSC 2006) with a minimum grade of C-, and SYSC 4602.",
+  "mentions": [
+   "SYSC 1006",
+   "SYSC 2006",
+   "SYSC 4602"
+  ]
+ },
+ "SYSC 4504": {
+  "title": "Fundamentals of Web Development",
+  "credits": 0.5,
+  "prerequisites": "SYSC 2004. Additional recommended background: SYSC 4602 or SYSC 3303.",
+  "mentions": [
+   "SYSC 2004",
+   "SYSC 3303",
+   "SYSC 4602"
+  ]
+ },
+ "SYSC 4505": {
+  "title": "Automatic Control Systems I",
+  "credits": 0.5,
+  "prerequisites": "MATH 2004 and (SYSC 3500 or SYSC 3600 or SYSC 3610).",
+  "mentions": [
+   "MATH 2004",
+   "SYSC 3500",
+   "SYSC 3600",
+   "SYSC 3610"
+  ]
+ },
+ "SYSC 4511": {
+  "title": "Digital Wireless Communication",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3501 and ECOR 2050.",
+  "mentions": [
+   "ECOR 2050",
+   "SYSC 3501"
+  ]
+ },
+ "SYSC 4600": {
+  "title": "Digital Communications",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3501 and ECOR 2050.",
+  "mentions": [
+   "ECOR 2050",
+   "SYSC 3501"
+  ]
+ },
+ "SYSC 4602": {
+  "title": "Computer Communications",
+  "credits": 0.5,
+  "prerequisites": "ECOR 2050 or SYSC 2510 or STAT 2605 or STAT 3502 (may be taken concurrently), and third year standing in Biomedical and Electrical, Electrical, Communications, Computer Systems, Software, or Sustainable and Renewable Energy Engineering.",
+  "mentions": [
+   "ECOR 2050",
+   "STAT 2605",
+   "STAT 3502",
+   "SYSC 2510"
+  ]
+ },
+ "SYSC 4604": {
+  "title": "Digital Communication Theory",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3503.",
+  "mentions": [
+   "SYSC 3503"
+  ]
+ },
+ "SYSC 4607": {
+  "title": "Wireless Communications",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3501 or SYSC 3503.",
+  "mentions": [
+   "SYSC 3501",
+   "SYSC 3503"
+  ]
+ },
+ "SYSC 4700": {
+  "title": "Topics in Communications Networks",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3501 or SYSC 3503.",
+  "mentions": [
+   "SYSC 3501",
+   "SYSC 3503"
+  ]
+ },
+ "SYSC 4701": {
+  "title": "Communications Systems Lab",
+  "credits": 0.5,
+  "prerequisites": "SYSC 4602 and enrolment in Communications Engineering or permission of the department.",
+  "mentions": [
+   "SYSC 4602"
+  ]
+ },
+ "SYSC 4709": {
+  "title": "Industrial Automation",
+  "credits": 0.5,
+  "prerequisites": "third-year standing.",
+  "mentions": []
+ },
+ "SYSC 4805": {
+  "title": "Computer Systems Design Lab",
+  "credits": 0.5,
+  "prerequisites": "SYSC 3310 and enrolment in Computer Systems Engineering.",
+  "mentions": [
+   "SYSC 3310"
+  ]
+ },
+ "SYSC 4806": {
+  "title": "Software Engineering Lab",
+  "credits": 0.5,
+  "prerequisites": "COMP 3005, SYSC 3110, and enrolment in Software Engineering, or permission of the department.",
+  "mentions": [
+   "COMP 3005",
+   "SYSC 3110"
+  ]
+ },
+ "SYSC 4810": {
+  "title": "Introduction to Network and Software Security",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in Communications, Computer Systems, or Software Engineering.",
+  "mentions": []
+ },
+ "SYSC 4906": {
+  "title": "Special Topics",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department.",
+  "mentions": []
+ },
+ "SYSC 4907": {
+  "title": "Engineering Project",
+  "credits": 1.0,
+  "prerequisites": "(ECOR 3800 or SYSC 4106), and ECOR 4995 (may be taken concurrently), and fourth-year standing.  Certain projects may have additional prerequisites.",
+  "mentions": [
+   "ECOR 3800",
+   "ECOR 4995",
+   "SYSC 4106"
+  ]
+ },
+ "SYSC 4918": {
+  "title": "Undergraduate Directed Study",
+  "credits": 0.5,
+  "prerequisites": "Permission of the department and completion of, or concurrent registration in, one of SYSC 4907, ELEC 4907, or ECOR 4907.",
+  "mentions": [
+   "ECOR 4907",
+   "ELEC 4907",
+   "SYSC 4907"
+  ]
+ }
+}
