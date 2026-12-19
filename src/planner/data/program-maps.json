@@ -136,7 +136,9 @@
      ],
      [
       {
-       "code": "ACSE 4918"
+       "code": "ACSE 4918",
+       "label": "ACSE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses, to enroll in ACSE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ARCH 4200"
@@ -304,7 +306,9 @@
      ],
      [
       {
-       "code": "ACSE 4918"
+       "code": "ACSE 4918",
+       "label": "ACSE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses, to enroll in ACSE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ARCH 4200"
@@ -460,7 +464,9 @@
      ],
      [
       {
-       "code": "ACSE 4918"
+       "code": "ACSE 4918",
+       "label": "ACSE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses, to enroll in ACSE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ARCH 4200"
@@ -616,7 +622,8 @@
      ],
      [
       {
-       "code": "ACSE 4918"
+       "code": "ACSE 4918",
+       "label": "ACSE 4918 / ECOR 4907"
       },
       {
        "code": "ARCH 3331"
@@ -774,7 +781,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -927,7 +936,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "AERO 4003"
@@ -1092,7 +1102,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -1257,7 +1269,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -1415,7 +1429,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -1568,7 +1584,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "AERO 4003"
@@ -1730,7 +1747,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -1895,7 +1914,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -2053,7 +2074,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -2203,7 +2226,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "AERO 4003"
@@ -2368,7 +2392,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -2530,7 +2556,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4003"
@@ -2685,7 +2713,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4842"
@@ -2835,7 +2865,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "AERO 4842"
@@ -3000,7 +3031,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4842"
@@ -3162,7 +3195,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "AERO 4842"
@@ -3320,7 +3355,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "ELEC 4601"
@@ -3467,7 +3503,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "ELEC 4601"
@@ -3626,7 +3663,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "ELEC 4601"
@@ -3791,7 +3829,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "ELEC 4601"
@@ -3949,7 +3988,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Engineering Design Project)."
       },
       {
        "code": "MECH 4210"
@@ -4105,7 +4146,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "MECH 4210"
@@ -4273,7 +4315,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Engineering Design Project)."
       },
       {
        "code": "MECH 4210"
@@ -4441,7 +4485,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Engineering Design Project)."
       },
       {
        "code": "MECH 4210"
@@ -4611,7 +4657,9 @@
      ],
      [
       {
-       "code": "CIVE 4918"
+       "code": "CIVE 4918",
+       "label": "CIVE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in CIVE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ECOR 4995"
@@ -4761,7 +4809,9 @@
      ],
      [
       {
-       "code": "CIVE 4918"
+       "code": "CIVE 4918",
+       "label": "CIVE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in CIVE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ECOR 4995"
@@ -4914,7 +4964,8 @@
      ],
      [
       {
-       "code": "CIVE 4918"
+       "code": "CIVE 4918",
+       "label": "CIVE 4918 / ECOR 4907"
       },
       {
        "code": "ECOR 4995"
@@ -5073,7 +5124,9 @@
      ],
      [
       {
-       "code": "CIVE 4918"
+       "code": "CIVE 4918",
+       "label": "CIVE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in CIVE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ECOR 4995"
@@ -5228,7 +5281,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4405"
@@ -5384,7 +5438,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907 / ELEC 4907"
       },
       {
        "code": "SYSC 4405"
@@ -5549,7 +5604,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4405"
@@ -5720,7 +5776,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4405"
@@ -5887,7 +5944,9 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ELEC 4907 / ECOR 4907",
+       "note": "Register in SYSC 4907 if your project supervisor is in SCE; register in ELEC 4907 if your project supervisor is in DOE."
       },
       {
        "code": "SYSC 4310"
@@ -6043,7 +6102,9 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ELEC 4907 / ECOR 4907",
+       "note": "Register in SYSC 4907 if your project supervisor is in SCE; register in ELEC 4907 if your project supervisor is in DOE."
       },
       {
        "code": "SYSC 4310"
@@ -6208,7 +6269,9 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ELEC 4907 / ECOR 4907",
+       "note": "Register in SYSC 4907 if your project supervisor is in SCE; register in ELEC 4907 if your project supervisor is in DOE."
       },
       {
        "code": "SYSC 4310"
@@ -6370,7 +6433,9 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ELEC 4907 / ECOR 4907",
+       "note": "Register in SYSC 4907 if your project supervisor is in SCE; register in ELEC 4907 if your project supervisor is in DOE."
       },
       {
        "code": "SYSC 4310"
@@ -6525,7 +6590,9 @@
      ],
      [
       {
-       "code": "ELEC 4907"
+       "code": "ELEC 4907",
+       "label": "ELEC 4907 / SYSC 4907 / ECOR 4907",
+       "note": "Register in ELEC 4907 if your project supervisor is in DOE. Register in SYSC 4907 if your project supervisor is in SCE. Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in Engineering Project."
       },
       {
        "code": "ELEC 4601"
@@ -6672,7 +6739,8 @@
      ],
      [
       {
-       "code": "ELEC 4907"
+       "code": "ELEC 4907",
+       "label": "ELEC 4907 / SYSC 4907 / ECOR 4907"
       },
       {
        "code": "ELEC 4601"
@@ -6840,7 +6908,9 @@
      ],
      [
       {
-       "code": "ELEC 4907"
+       "code": "ELEC 4907",
+       "label": "ELEC 4907 / SYSC 4907 / ECOR 4907",
+       "note": "Register in ELEC 4907 if your project supervisor is in DOE. Register in SYSC 4907 if your project supervisor is in SCE. Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in Engineering Project."
       },
       {
        "code": "ELEC 4601"
@@ -7002,7 +7072,9 @@
      ],
      [
       {
-       "code": "ELEC 4907"
+       "code": "ELEC 4907",
+       "label": "ELEC 4907 / SYSC 4907 / ECOR 4907",
+       "note": "Register in ELEC 4907 if your project supervisor is in DOE. Register in SYSC 4907 if your project supervisor is in SCE. Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in Engineering Project."
       },
       {
        "code": "ELEC 4601"
@@ -7172,7 +7244,9 @@
      ],
      [
       {
-       "code": "ELEC 4908"
+       "code": "ELEC 4908",
+       "label": "ELEC 4908 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in ELEC 4908 or ECOR 4907 (Engineering Physics Project)."
       },
       {
        "code": "ELEC 3509"
@@ -7328,7 +7402,9 @@
      ],
      [
       {
-       "code": "ELEC 4908"
+       "code": "ELEC 4908",
+       "label": "ELEC 4908 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in ELEC 4908 or ECOR 4907 (Engineering Physics Project)."
       },
       {
        "code": "ELEC 3509"
@@ -7481,7 +7557,8 @@
      ],
      [
       {
-       "code": "ELEC 4908"
+       "code": "ELEC 4908",
+       "label": "ELEC 4908 / ECOR 4907"
       },
       {
        "code": "ELEC 3500"
@@ -7649,7 +7726,9 @@
      ],
      [
       {
-       "code": "ELEC 4908"
+       "code": "ELEC 4908",
+       "label": "ELEC 4908 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in ELEC 4908 or ECOR 4907 (Engineering Physics Project)."
       },
       {
        "code": "ELEC 3509"
@@ -7819,7 +7898,9 @@
      ],
      [
       {
-       "code": "ENVE 4918"
+       "code": "ENVE 4918",
+       "label": "ENVE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in ENVE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ENVE 4101"
@@ -7981,7 +8062,9 @@
      ],
      [
       {
-       "code": "ENVE 4918"
+       "code": "ENVE 4918",
+       "label": "ENVE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in ENVE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ENVE 4005"
@@ -8131,7 +8214,9 @@
      ],
      [
       {
-       "code": "ENVE 4918"
+       "code": "ENVE 4918",
+       "label": "ENVE 4918 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in ENVE 4918 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ENVE 4005"
@@ -8281,7 +8366,8 @@
      ],
      [
       {
-       "code": "ENVE 4918"
+       "code": "ENVE 4918",
+       "label": "ENVE 4918 / ECOR 4907"
       },
       {
        "code": "ENVE 4005"
@@ -8439,7 +8525,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Design Project)."
       },
       {
        "code": "MECH 4003"
@@ -8589,7 +8677,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "MECH 4003"
@@ -8751,7 +8840,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Design Project)."
       },
       {
        "code": "MECH 4003"
@@ -8910,7 +9001,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Design Project)."
       },
       {
        "code": "MECH 4003"
@@ -8944,14 +9037,14 @@
   "name": "MECHATRONICS ENGINEERING",
   "years": {
    "202530": {
-    "source": "MECT-202530-May-2026.pdf",
+    "source": "copy of 202630",
     "columns": [
      [
       {
        "code": "MATH 1004"
       },
       {
-       "code": "CHEM 1101"
+       "code": "MATH 1104"
       },
       {
        "elective": "Basic Science"
@@ -8971,7 +9064,7 @@
      ],
      [
       {
-       "code": "MATH 1104"
+       "code": "CHEM 1101"
       },
       {
        "code": "PHYS 1004"
@@ -8994,13 +9087,16 @@
        "code": "MATH 1005"
       },
       {
+       "code": "MATH 2004"
+      },
+      {
        "code": "ELEC 2501"
       },
       {
        "code": "SYSC 2310"
       },
       {
-       "code": "MAAE 2203"
+       "code": "SYSC 1006"
       },
       {
        "code": "MAAE 2001"
@@ -9008,7 +9104,7 @@
      ],
      [
       {
-       "code": "MATH 2004"
+       "code": "MATH 3705"
       },
       {
        "code": "ELEC 2507"
@@ -9028,39 +9124,36 @@
      ],
      [
       {
+       "code": "MECT 3300"
+      },
+      {
+       "code": "MECT 3201"
+      },
+      {
+       "code": "MECT 3200"
+      },
+      {
        "code": "ELEC 3508"
       },
       {
-       "code": "ELEC 4709"
-      },
-      {
        "code": "SYSC 3310"
+      }
+     ],
+     [
+      {
+       "code": "MECT 3510"
       },
       {
-       "code": "SYSC 3600"
+       "code": "MECT 3500"
       },
       {
        "code": "MECH 3002"
       },
       {
-       "code": "ECOR 3800"
-      }
-     ],
-     [
-      {
-       "code": "MAAE 3505"
-      },
-      {
        "code": "MAAE 3004"
       },
       {
-       "code": "SYSC 2006"
-      },
-      {
-       "code": "MAAE 2401"
-      },
-      {
-       "code": "MAAE 2300"
+       "code": "ECOR 3800"
       },
       {
        "code": "ECOR 2050"
@@ -9071,16 +9164,16 @@
        "code": "MECT 4907"
       },
       {
-       "code": "MAAE 4706"
+       "code": "MECT 4510"
       },
       {
-       "code": "SYSC 4505"
+       "code": "MECT 4500"
+      },
+      {
+       "code": "MECT 4400"
       },
       {
        "elective": "Engineering"
-      },
-      {
-       "code": "ECOR 4995"
       },
       {
        "code": "ECOR 2995"
@@ -9088,16 +9181,13 @@
      ],
      [
       {
-       "code": "MECH 4503"
-      },
-      {
-       "code": "SYSC 3320"
-      },
-      {
-       "code": "SYSC 4709"
-      },
-      {
        "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
       }
      ]
     ]
@@ -9388,7 +9478,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4101"
@@ -9541,7 +9632,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4101"
@@ -9703,7 +9795,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4101"
@@ -9871,7 +9964,8 @@
      ],
      [
       {
-       "code": "SYSC 4907"
+       "code": "SYSC 4907",
+       "label": "SYSC 4907 / ECOR 4907"
       },
       {
        "code": "SYSC 4101"
@@ -10023,7 +10117,9 @@
      ],
      [
       {
-       "code": "SREE 4907"
+       "code": "SREE 4907",
+       "label": "SREE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in SREE 4907 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ELEC 4601"
@@ -10173,7 +10269,8 @@
      ],
      [
       {
-       "code": "SREE 4907"
+       "code": "SREE 4907",
+       "label": "SREE 4907 / ECOR 4907"
       },
       {
        "code": "ELEC 4601"
@@ -10338,7 +10435,9 @@
      ],
      [
       {
-       "code": "SREE 4907"
+       "code": "SREE 4907",
+       "label": "SREE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in SREE 4907 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ELEC 4601"
@@ -10503,7 +10602,9 @@
      ],
      [
       {
-       "code": "SREE 4907"
+       "code": "SREE 4907",
+       "label": "SREE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in SREE 4907 or ECOR 4907 (Design Project)."
       },
       {
        "code": "ELEC 4601"
@@ -10664,7 +10765,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "MECH 4406"
@@ -10820,7 +10923,8 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907"
       },
       {
        "code": "MECH 4406"
@@ -10985,7 +11089,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "MECH 4406"
@@ -11153,7 +11259,9 @@
      ],
      [
       {
-       "code": "MAAE 4907"
+       "code": "MAAE 4907",
+       "label": "MAAE 4907 / ECOR 4907",
+       "note": "Students must complete all first and second year courses, as well as 3.5 credits of third year courses (with the exception of Complementary Studies Elective) to enroll in MAAE 4907 or ECOR 4907 (Eng. Design Project)."
       },
       {
        "code": "MECH 4406"

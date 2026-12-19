@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { ALL_PROGRAMS, PROGRAMS } from '../../src/planner/data/programs.js'
 import {
   buildTerms,
+  canPlaceIn,
   creditsOf,
   defaultColumns,
   fmtCredits,
@@ -213,6 +214,45 @@ describe('placementProblem', () => {
     const slot = cse.courses.find((c) => c.pick === 'CSE_ENG')
     expect(placementProblem(slot, summer, {})).toBeNull()
     expect(placementProblem(slot, fall, { [slot.id]: 'SYSC 3010' })).toMatch(/Not offered in Fall/)
+  })
+  it('only lets a capstone sit in a Fall term, in every program and year', () => {
+    for (const prog of ALL_PROGRAMS) {
+      const cap = prog.courses.find((c) => c.fallOnly)
+      expect(canPlaceIn(cap, fall), prog.id).toBe(true)
+      expect(canPlaceIn(cap, { season: 'W' }), prog.id).toBe(false)
+      expect(canPlaceIn(cap, summer), prog.id).toBe(false)
+      expect(placementProblem(cap, { season: 'W' }, {}), prog.id).toMatch(/Fall term/)
+      expect(placementProblem(cap, fall, {}), prog.id).toBeNull()
+    }
+    expect(canPlaceIn(cse.byId['MATH 1004'], { season: 'W' })).toBe(true)
+  })
+  it('capstone boxes carry the cross-listing and note from their PDF', () => {
+    const at = (id, year) => ALL_PROGRAMS.find((p) => p.id === id && p.year === year)
+    const cap = (id, year) => at(id, year).courses.find((c) => c.fallOnly)
+    expect(cap('cse', '202530').code).toBe('SYSC 4907 / ELEC 4907 / ECOR 4907')
+    expect(cap('cse', '202530').note).toMatch(/Register in SYSC 4907 .* SCE; register in ELEC 4907 .* DOE/)
+    expect(cap('soft', '202530').code).toBe('SYSC 4907 / ECOR 4907')
+    expect(cap('comm', '202630').code).toBe('SYSC 4907 / ECOR 4907 / ELEC 4907')
+    expect(cap('elec', '202530').code).toBe('ELEC 4907 / SYSC 4907 / ECOR 4907')
+    expect(cap('cive', '202530').code).toBe('CIVE 4918 / ECOR 4907')
+    expect(cap('cive', '202530').note).toMatch(/3\.5 credits of third year courses/)
+    expect(cap('eng-phys', '202630').code).toBe('ELEC 4908 / ECOR 4907')
+    expect(cap('mect', '202630').code).toBeUndefined()
+    // ACSE 2026-27 points its box at a note about CIVE electives: that note is not attached.
+    expect(cap('acse', '202630').note).toBeUndefined()
+  })
+  it('every default layout puts the capstone in a Fall term', () => {
+    for (const prog of ALL_PROGRAMS) {
+      for (const coop of [false, true]) {
+        for (const pattern of Object.keys(prog.coop)) {
+          const terms = buildTerms({ coop, pattern, extraYears: 0 }, prog)
+          const cols = defaultColumns(terms, prog)
+          const cap = prog.courses.find((c) => c.fallOnly).id
+          const term = terms.find((t) => cols[t.id].includes(cap))
+          expect(term.season, `${prog.id} ${prog.year} ${coop} ${pattern}`).toBe('F')
+        }
+      }
+    }
   })
 })
 

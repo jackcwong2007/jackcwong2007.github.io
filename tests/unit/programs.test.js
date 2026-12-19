@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import calendar from '../../src/planner/data/prerequisites.json'
 import offerings from '../../src/planner/data/offerings.json'
 import lists from '../../src/planner/data/elective-lists.json'
-import { ALL_PROGRAMS, DEFAULT_PROGRAM, DEPTS, PROGRAMS, courseSeasons, electiveOptions, scheduleCode } from '../../src/planner/data/programs.js'
+import { ALL_PROGRAMS, DEFAULT_PROGRAM, DEPTS, PROGRAMS, courseSeasons, electiveOptions, isCapstone, scheduleCode } from '../../src/planner/data/programs.js'
 
 describe('program data integrity', () => {
   it('has a valid default program', () => {
@@ -15,6 +15,23 @@ describe('program data integrity', () => {
         expect(prog.columns).toHaveLength(8)
         const ids = prog.courses.map((c) => c.id)
         expect(new Set(ids).size).toBe(ids.length)
+      })
+
+      it('has one Fall + Winter capstone, 1.0 credit, coloured by its department, in 4th-year Fall', () => {
+        const caps = prog.courses.filter((c) => c.fallOnly)
+        expect(caps.map((c) => c.id)).toHaveLength(1)
+        const [cap] = caps
+        expect(isCapstone(cap.id)).toBe(true)
+        expect(cap).toMatchObject({ title: 'Engineering Design Project (Fall + Winter)', credits: 1, wide: true, standing: 4, col: 6 })
+        const prefix = cap.id.split(' ')[0]
+        const dept = { MAAE: 'MAE', AERO: 'MAE', MECH: 'MAE' }[prefix] ?? prefix
+        expect(cap.dept).toBe(dept)
+        expect(prog.courses.filter((c) => isCapstone(c.id)).map((c) => c.id)).toEqual([cap.id])
+        // The box shows the cross-listing printed on the PDF, starting with its own code.
+        const box = prog.columns[6].find((e) => e.code === cap.id)
+        expect(cap.code ?? cap.id).toBe(box.label ?? box.code)
+        expect((cap.code ?? cap.id).startsWith(cap.id)).toBe(true)
+        if (box.note) expect(cap.note).toBe(box.note)
       })
 
       it('every course has a known department colour and a title', () => {
@@ -57,7 +74,6 @@ describe('program data integrity', () => {
           'AERO 3303', 'AERO 3504', 'ARCC 2202', 'ARCH 1000', 'ARCH 3221', 'ARCH 3331', 'CIVE 3307',
           'ENVE 2100', 'ENVE 2300', 'ENVE 3100', 'ENVE 3104', 'ENVE 3105', 'MECH 2600', 'SREE 2100',
           'SREE 3100', 'SREE 3200', 'SREE 3300', 'SREE 4100', 'SYSC 2006', 'SYSC 3512', 'SYSC 3522', 'SYSC 4511',
-          'MAAE 2203', 'MAAE 2401', 'MAAE 3505', 'MAAE 4706', 'SYSC 4709', // Mechatronics 2025 map only
         ])
         const missing = prog.courses
           .filter((c) => !c.elective && !courseSeasons(c.id) && !notYetScheduled.test(c.id) && !notInCurrentTerms.has(c.id))

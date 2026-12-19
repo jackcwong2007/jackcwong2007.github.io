@@ -152,6 +152,16 @@ test.describe('dragging courses', () => {
     expect(ids).toContain('SYSC 3600')
   })
 
+  test('the capstone can only be dropped into a Fall term', async ({ page }) => {
+    for (const term of ['3-W', '4-W', '2-W']) {
+      await drag(page, card(page, 'SYSC 4907'), column(page, term).locator('.pl-col-foot'))
+      expect(await idsIn(page, '4-F'), `dropped on ${term}`).toContain('SYSC 4907')
+      expect(await idsIn(page, term)).not.toContain('SYSC 4907')
+    }
+    await drag(page, card(page, 'SYSC 4907'), column(page, '2-F').locator('.pl-col-foot'))
+    expect((await idsIn(page, '2-F'))[0]).toBe('SYSC 4907')
+  })
+
   test('every course is still on the board exactly once after many drags', async ({ page }) => {
     const all0 = await page.locator('.pl-board [data-card]').evaluateAll((els) => els.map((e) => e.dataset.card).sort())
     const moves = [

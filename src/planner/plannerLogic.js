@@ -109,7 +109,11 @@ export function offeredSeasons(c, picks) {
   return courseSeasons(code)
 }
 
+// The capstone starts in Fall and carries on into Winter, so it can only be placed in a Fall term.
+export const canPlaceIn = (c, term) => !c.fallOnly || term.season === 'F'
+
 export function placementProblem(c, term, picks) {
+  if (!canPlaceIn(c, term)) return 'Must start in a Fall term (runs Fall + Winter)'
   if (c.offerExempt) return null
   const seasons = offeredSeasons(c, picks)
   if (seasons && !seasons.includes(term.season)) {

@@ -7,7 +7,7 @@ import calendar from './data/prerequisites.json'
 import { DEFAULT_PROGRAM, DEFAULT_YEARS, DEPTS, PROGRAMS, PROGRAM_YEARS, courseTitle, electiveHint, electiveOptions, programFor, scheduleCode } from './data/programs.js'
 import {
   PROGRAM_KEY, SEASONS, SEASON_NAME, YEAR_NAME, buildTerms, creditsOf, defaultColumns, fmtCredits,
-  initialState, moveInColumns, offeredSeasons, placementProblem, prereqProblems, remapColumns, storageKey,
+  canPlaceIn, initialState, moveInColumns, offeredSeasons, placementProblem, prereqProblems, remapColumns, storageKey,
 } from './plannerLogic.js'
 
 
@@ -267,6 +267,8 @@ function Planner({ prog, coopOn, onCoopChange, onProgramChange, onYearChange }) 
       const col = el.closest('[data-term]')
       if (!col) return null
       const termId = col.dataset.term
+      // The capstone only goes in a Fall term.
+      if (!canPlaceIn(prog.byId[dragId], termById[termId])) return null
       const cards = [...col.querySelectorAll('[data-card]')].filter((n) => n.dataset.card !== dragId)
       let index = cards.length
       for (let i = 0; i < cards.length; i++) {
@@ -283,7 +285,7 @@ function Planner({ prog, coopOn, onCoopChange, onProgramChange, onYearChange }) 
       const real = beforeId === undefined ? list.length : list.indexOf(beforeId)
       return { term: termId, index: real, visual: index }
     },
-    [columns]
+    [columns, prog, termById]
   )
 
   const onCardPointerDown = (e, id, keyboard = false) => {
@@ -757,6 +759,15 @@ function Planner({ prog, coopOn, onCoopChange, onProgramChange, onYearChange }) 
       ) : null}
     </div>
   )
+}
+
+// One-time: the old Mechatronics plan was saved under the key that now belongs to the 2025-26 tree.
+// Clear it once so both Mechatronics years start from the default layout.
+const MECT_RESET_FLAG = 'planner-reset-mect-2025'
+if (typeof localStorage !== 'undefined' && !localStorage.getItem(MECT_RESET_FLAG)) {
+  localStorage.removeItem('planner-v1-mect')
+  localStorage.removeItem('planner-v1-mect-coop')
+  localStorage.setItem(MECT_RESET_FLAG, '1')
 }
 
 export default function PlannerPage() {

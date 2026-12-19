@@ -88,10 +88,7 @@ const CATALOG = {
   'SYSC 4805': { title: 'Computer Systems Design Lab', dept: 'SYSC', pre: [['SYSC 3310']] },
   'SYSC 4806': { title: 'Software Engineering Lab', dept: 'SYSC', pre: [['COMP 3005'], ['SYSC 3110']] },
   'SYSC 4810': { title: 'Introduction to Network & Software Security', dept: 'SYSC', standing: 4 },
-  'SYSC 4907': {
-    code: 'SYSC 4907 / ELEC 4907 / ECOR 4907', title: 'Engineering Project (Fall + Winter)', dept: 'SYSC',
-    standing: 4, credits: 1, wide: true, pre: [['ECOR 3800', 'SYSC 4106']], co: [['ECOR 4995']],
-  },
+  'SYSC 4907': { pre: [['ECOR 3800', 'SYSC 4106']], co: [['ECOR 4995']] },
 
   // ---- COMP (yellow on the Software map)
   'COMP 1805': { title: 'Discrete Structures I', dept: 'SCI', note: 'C- or better required for degree progression' },
@@ -106,6 +103,8 @@ const CATALOG = {
   'ELEC 3605': { title: 'Electrical Engineering', dept: 'ELEC', standing: 2, pre: [['ECOR 1032'], ['MATH 1005'], ['PHYS 1004']] },
   'ELEC 3909': { title: 'Electromagnetic Waves', dept: 'ELEC' },
   'ELEC 4509': { title: 'Communications Links', dept: 'ELEC', standing: 4 },
+  'ELEC 4907': { pre: [['ECOR 3800'], ['ELEC 3907', 'SYSC 3010']] },
+  'ELEC 4908': { pre: [['ECOR 3800']] },
 
   // ---- MAAE / AERO / MECH (red on the map)
   'MAAE 2001': { title: 'Engineering Graphical Design', dept: 'MAE', standing: 2 },
@@ -121,11 +120,7 @@ const CATALOG = {
   'MAAE 3400': { title: 'Applied Thermodynamics', dept: 'MAE', pre: [['MATH 1005'], ['MAAE 2400']] },
   'MAAE 3500': { title: 'Feedback Control Systems', dept: 'MAE', pre: [['MATH 3705'], ['SYSC 3600']] },
   'MAAE 4102': { title: 'Materials: Strength & Fracture', dept: 'MAE', standing: 4, pre: [['MAAE 2202'], ['MAAE 2700'], ['MATH 3705']] },
-  'MAAE 4907': {
-    code: 'MAAE 4907 / ECOR 4907', title: 'Engineering Design Project (Fall + Winter)', dept: 'MAE',
-    standing: 4, credits: 1, wide: true, pre: [['ECOR 3800'], ['MATH 3705']], co: [['AERO 4003', 'AERO 4842', 'MECH 4003']],
-    note: 'Requires all 1st/2nd-year courses and 3.5 credits of 3rd-year courses',
-  },
+  'MAAE 4907': { pre: [['ECOR 3800'], ['MATH 3705']], co: [['AERO 4003', 'AERO 4842', 'MECH 4003', 'SREE 4001']] },
   'AERO 3002': { title: 'Aerospace Design & Practice', dept: 'MAE', standing: 3, pre: [['AERO 2001']] },
   'AERO 3240': { title: 'Orbital Mechanics', dept: 'MAE', pre: [['MAAE 2101']] },
   'AERO 3700': { title: 'Aerospace Materials', dept: 'MAE', pre: [['MAAE 2700']] },
@@ -152,7 +147,7 @@ const CATALOG = {
   'MECT 4400': { title: 'Thermo-Fluid', dept: 'MECT', pre: [['CHEM 1101'], ['MATH 1005']] },
   'MECT 4500': { title: 'Robotics', dept: 'MECT', pre: [['MECT 3500']] },
   'MECT 4510': { title: 'Mechatronics Design II', dept: 'MECT', pre: [['MECT 3510'], ['MECT 3500']] },
-  'MECT 4907': { title: 'Engineering Design Project (Fall + Winter)', dept: 'MECT', standing: 4, credits: 1, wide: true, pre: [['ECOR 3800']] },
+  'MECT 4907': { pre: [['ECOR 3800']] },
 }
 
 // ---- elective rules
@@ -245,6 +240,20 @@ const DEPT_OF_PREFIX = {
 }
 const deptOf = (id) => DEPT_OF_PREFIX[id.split(' ')[0]] ?? 'ENG'
 
+// The 4th-year capstone: one 1.0-credit project that starts in Fall and runs through Winter.
+// Most programs number it XXXX 4907; these maps use a different number for the same box.
+// Its cross-listed codes ("ACSE 4918 / ECOR 4907") and note come from that year's PDF.
+const CAPSTONE_ALIASES = new Set(['ACSE 4918', 'CIVE 4918', 'ENVE 4918', 'ELEC 4908'])
+export const isCapstone = (id) => / 4907$/.test(id) || CAPSTONE_ALIASES.has(id)
+const capstone = (id) => ({
+  title: 'Engineering Design Project (Fall + Winter)',
+  dept: deptOf(id),
+  standing: 4,
+  credits: 1,
+  wide: true,
+  fallOnly: true,
+})
+
 // Electives on the PDF maps are labelled by kind; each label maps to a planner rule.
 const electiveToken = (def) => ({
   'Complementary Studies': 'CS',
@@ -277,6 +286,11 @@ function buildProgram(def, year) {
   if (!map) throw new Error(`No ${year} map for ${def.id}`)
   const token = electiveToken(def)
   const columns = map.columns.map((col) => col.map((e) => e.code ?? E[token[e.elective] ?? 'CS']))
+  // What the PDF prints on a box beyond its code: the cross-listing and the note it points to.
+  const fromPdf = Object.fromEntries(
+    map.columns.flat().filter((e) => e.label || e.note)
+      .map((e) => [e.code, { ...(e.label && { code: e.label }), ...(e.note && { note: e.note }) }]),
+  )
   const courses = []
   const counts = {}
   columns.forEach((col, ci) => {
@@ -297,13 +311,19 @@ function buildProgram(def, year) {
         })
         continue
       }
-      const base = CATALOG[entry] ?? { title: calendar[entry]?.title ?? entry, dept: deptOf(entry) }
-      courses.push({ id: entry, ...base, ...COURSE_OVERRIDES[def.id]?.[entry], offerExempt: !!OFFERING_EXCEPTIONS[def.id]?.includes(entry), col: ci })
+      const base = {
+        title: calendar[entry]?.title ?? entry,
+        dept: deptOf(entry),
+        ...(isCapstone(entry) && capstone(entry)),
+        ...CATALOG[entry],
+      }
+      courses.push({ id: entry, ...base, ...fromPdf[entry], ...COURSE_OVERRIDES[def.id]?.[entry], offerExempt: !!OFFERING_EXCEPTIONS[def.id]?.includes(entry), col: ci })
     }
   })
   const byId = Object.fromEntries(courses.map((c) => [c.id, c]))
   const required = new Set(courses.map((c) => c.id))
-  if (byId['SYSC 4907'] || byId['MAAE 4907'] || byId['MECT 4907']) ['ELEC 4907', 'ECOR 4907'].forEach((c) => required.add(c))
+  // Another department's capstone is never an elective choice.
+  if (courses.some((c) => c.fallOnly)) Object.keys(calendar).filter(isCapstone).forEach((c) => required.add(c))
   return { ...def, year, catalog: year, columns: map.columns, courses, byId, required }
 }
 

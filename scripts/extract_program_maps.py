@@ -46,8 +46,16 @@ def split_name(stem):
 
 
 CODE_RE = re.compile(r"(?<![A-Za-z])([A-Z]{4}) (\d{4})(?!\d)")
+# The 4th-year project box: XXXX 4907, or ELEC 4908 / XXXX 4918 in a few programs.
+CAPSTONE_RE = re.compile(r"[A-Z]{4} 49(?:07|08|18)$")
+# Its code line lists the cross-listed codes: "ACSE 4918 / ECOR 4907".
+CROSS_RE = re.compile(r"[A-Z]{4} \d{4}(?: / [A-Z]{4} \d{4})+")
+NOTE_REF_RE = re.compile(r"\(\s*note\s*([a-z])\s*\)")
 HEADER_RE = re.compile(r"\b(FALL|WINTER)\b")
 OUT = pathlib.Path(__file__).resolve().parent.parent / "src" / "planner" / "data" / "program-maps.json"
+
+# (program, year to copy from, year to write) for trees that are defined as a copy of another.
+CLONES = [('mect', '202630', '202530')]
 
 # Words that name an elective box; checked in this order.
 ELECTIVE_WORDS = [
@@ -70,6 +78,32 @@ def layout_text(pdf):
     return out.stdout.decode("utf-8", errors="replace")
 
 
+def notes_panel(lines, cutoff):
+    """{letter: text} for the lettered notes in the panel right of the grid."""
+    panel = " ".join(l[cutoff:].strip() for l in lines)
+    # Year-standing markers ("4th") from the last grid column bleed into the panel text.
+    panel = re.sub(r"(?<!\S)\d?(?:st|nd|rd|th)(?!\S)", " ", panel)
+    parts = re.split(r"(?:^|\s)\(([a-z])\)\s", panel)
+    return {parts[k]: " ".join(parts[k + 1].split()) for k in range(1, len(parts) - 1, 2)}
+
+
+def capstone_info(lines, i, s, c, offs, notes):
+    """Cross-listing and note for the project box whose code starts at lines[i][s]."""
+    info = {}
+    m = CROSS_RE.match(lines[i][s:])
+    if m:
+        info["label"] = m.group(0)
+    end = offs[c + 2] if c < 6 else None
+    box = " ".join(l[max(0, offs[c] - 6):end] for l in lines[i:i + 4])
+    ref = NOTE_REF_RE.search(box)
+    codes = info.get("label", lines[i][s:s + 9]).split(" / ")
+    # Only keep a note that names one of the box's codes (one map points its box at an unrelated note).
+    text = notes.get(ref.group(1), "") if ref else ""
+    if any(c in text for c in codes):
+        info["note"] = text
+    return info
+
+
 def parse(text):
     lines = text.split("\n")
     hdr = next(
@@ -88,6 +122,7 @@ def parse(text):
         end = offs[c + 1] - 2 if c < 7 else None
         return slice(max(0, offs[c] - 2), end)
 
+    notes = notes_panel(lines, cutoff)
     cells = {c: [] for c in range(8)}
     seen = set()
     last_elective = {}
@@ -102,7 +137,10 @@ def parse(text):
             if code in seen:
                 continue
             seen.add(code)
-            cells[column(s)].append({"code": code})
+            box = {"code": code}
+            if CAPSTONE_RE.match(code):
+                box.update(capstone_info(lines, i, s, column(s), offs, notes))
+            cells[column(s)].append(box)
         for m in re.finditer(r"\bElective\b", line):
             s = m.start()
             if s > cutoff:
@@ -143,6 +181,10 @@ def main():
         entry["years"][year] = {"source": pdf.name, "columns": columns}
         counts = [len(c) for c in columns]
         print(f"{pdf.name}: {sum(counts)} boxes, per column {counts}", file=sys.stderr)
+    # The 2025-26 Mechatronics tree is the 2026-27 tree (the 2025 PDF is not used).
+    for pid, src, dst in CLONES:
+        if src in result.get(pid, {}).get("years", {}):
+            result[pid]["years"][dst] = {**result[pid]["years"][src], "source": f"copy of {src}"}
     OUT.write_text(json.dumps(dict(sorted(result.items())), indent=1) + "\n", encoding="utf-8")
     print(f"wrote {OUT}", file=sys.stderr)
 
