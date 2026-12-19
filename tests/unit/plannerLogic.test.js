@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { PROGRAMS } from '../../src/planner/data/programs.js'
+import { ALL_PROGRAMS, PROGRAMS } from '../../src/planner/data/programs.js'
 import {
   buildTerms,
   creditsOf,
@@ -44,6 +44,11 @@ describe('storageKey', () => {
     expect(storageKey('soft', false)).toBe('planner-v1-soft')
     expect(storageKey('soft', true)).toBe('planner-v1-soft-coop')
   })
+  it('gives each catalog year its own plan, and the default year keeps the old key', () => {
+    expect(storageKey('cse', false, '202530')).toBe('cse-planner-v1')
+    expect(storageKey('cse', false, '202630')).toBe('cse-planner-v1-202630')
+    expect(storageKey('soft', true, '202630')).toBe('planner-v1-soft-coop-202630')
+  })
 })
 
 describe('credits', () => {
@@ -81,7 +86,7 @@ describe('buildTerms', () => {
 })
 
 describe('defaultColumns', () => {
-  for (const prog of Object.values(PROGRAMS)) {
+  for (const prog of ALL_PROGRAMS) {
     for (const coop of [false, true]) {
       for (const pattern of Object.keys(prog.coop)) {
         if (!coop && pattern !== 'A') continue
@@ -220,7 +225,7 @@ describe('prereqProblems', () => {
     for (const c of cse.courses) expect(prereqProblems(c, idx[c.id], idx), c.id).toEqual([])
   })
 
-  for (const prog of Object.values(PROGRAMS)) {
+  for (const prog of ALL_PROGRAMS) {
     it(`${prog.id}: the default map has no prerequisite problems`, () => {
       const t = buildTerms(base, prog)
       const idx = termIndex(t, defaultColumns(t, prog))

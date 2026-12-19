@@ -1,9 +1,12 @@
 // Pure planner logic (no React), shared by PlannerPage and the tests.
-import { courseSeasons, scheduleCode } from './data/programs.js'
+import { DEFAULT_YEARS, courseSeasons, scheduleCode } from './data/programs.js'
 
 // One saved plan per program and per co-op mode; the CSE key predates both.
-export const storageKey = (progId, coop) =>
-  progId === 'cse' && !coop ? 'cse-planner-v1' : `planner-v1-${progId}${coop ? '-coop' : ''}`
+// A plan is kept per program, co-op mode and catalog year; the default year keeps the old key.
+export const storageKey = (progId, coop, year = DEFAULT_YEARS[progId]) => {
+  const base = progId === 'cse' && !coop ? 'cse-planner-v1' : `planner-v1-${progId}${coop ? '-coop' : ''}`
+  return year === DEFAULT_YEARS[progId] ? base : `${base}-${year}`
+}
 export const PROGRAM_KEY = 'planner-program'
 export const SEASONS = ['F', 'W', 'S']
 export const SEASON_NAME = { F: 'Fall', W: 'Winter', S: 'Summer' }
@@ -63,7 +66,7 @@ export function remapColumns(columns, oldTerms, newTerms) {
 
 export function loadState(prog, coop) {
   try {
-    const s = JSON.parse(localStorage.getItem(storageKey(prog.id, coop)))
+    const s = JSON.parse(localStorage.getItem(storageKey(prog.id, coop, prog.year)))
     if (!s || !s.columns) return null
     s.coop = coop
     if (!prog.coop[s.pattern]) s.pattern = 'A'
@@ -107,6 +110,7 @@ export function offeredSeasons(c, picks) {
 }
 
 export function placementProblem(c, term, picks) {
+  if (c.offerExempt) return null
   const seasons = offeredSeasons(c, picks)
   if (seasons && !seasons.includes(term.season)) {
     return `Not offered in ${SEASON_NAME[term.season]} (offered: ${seasons.map((s) => SEASON_NAME[s]).join(', ')})`

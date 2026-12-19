@@ -6,6 +6,7 @@
    "season": "S",
    "scraped": "2026-12-19",
    "courses": [
+    "ACSE 4917",
     "BIOL 1010",
     "BIOL 3605",
     "BIOL 3606",
@@ -14,6 +15,12 @@
     "BIOL 4907",
     "BIOL 4908",
     "CCDP 2100",
+    "CDNS 4800",
+    "CDNS 4801",
+    "CDNS 4802",
+    "CDNS 4905",
+    "CDNS 4906",
+    "CDNS 4907",
     "CHEM 1001",
     "CHEM 1002",
     "CHEM 1101",
@@ -22,6 +29,8 @@
     "CHEM 2400",
     "CHEM 4907",
     "CHEM 4908",
+    "CIVE 2200",
+    "CIVE 4917",
     "COMP 1006",
     "COMP 1406",
     "COMP 1910",
@@ -49,6 +58,7 @@
     "ELEC 2507",
     "ELEC 3509",
     "ELEC 3909",
+    "ENVE 4917",
     "ERTH 2401",
     "MAAE 2300",
     "MAAE 3400",
@@ -90,6 +100,15 @@
    "season": "F",
    "scraped": "2026-12-19",
    "courses": [
+    "ACSE 2001",
+    "ACSE 3105",
+    "ACSE 3207",
+    "ACSE 3209",
+    "ACSE 4101",
+    "ACSE 4107",
+    "ACSE 4907",
+    "ACSE 4917",
+    "ACSE 4918",
     "AERO 2001",
     "AERO 3240",
     "AERO 3700",
@@ -100,6 +119,19 @@
     "AERO 4540",
     "AERO 4608",
     "AERO 4842",
+    "ARCC 2203",
+    "ARCC 3202",
+    "ARCH 1111",
+    "ARCH 1221",
+    "ARCH 1331",
+    "ARCH 1441",
+    "ARCH 2006",
+    "ARCH 2111",
+    "ARCH 2221",
+    "ARCH 2331",
+    "ARCH 3881",
+    "ARCH 4200",
+    "ARCH 4801",
     "BIOL 1010",
     "BIOL 1103",
     "BIOL 1105",
@@ -141,6 +173,14 @@
     "CCDP 2100",
     "CCDP 3003",
     "CCDP 3006",
+    "CDNS 1001",
+    "CDNS 2210",
+    "CDNS 3901",
+    "CDNS 4400",
+    "CDNS 4403",
+    "CDNS 4905",
+    "CDNS 4906",
+    "CDNS 4907",
     "CHEM 1001",
     "CHEM 1003",
     "CHEM 1011",
@@ -162,6 +202,24 @@
     "CHEM 4401",
     "CHEM 4907",
     "CHEM 4908",
+    "CIVE 2004",
+    "CIVE 2101",
+    "CIVE 2200",
+    "CIVE 3202",
+    "CIVE 3203",
+    "CIVE 3204",
+    "CIVE 3208",
+    "CIVE 3210",
+    "CIVE 3304",
+    "CIVE 4200",
+    "CIVE 4201",
+    "CIVE 4205",
+    "CIVE 4302",
+    "CIVE 4400",
+    "CIVE 4403",
+    "CIVE 4907",
+    "CIVE 4917",
+    "CIVE 4918",
     "COMP 1005",
     "COMP 1006",
     "COMP 1008",
@@ -237,6 +295,15 @@
     "ELEC 4709",
     "ELEC 4907",
     "ELEC 4908",
+    "ENVE 3002",
+    "ENVE 3003",
+    "ENVE 4003",
+    "ENVE 4005",
+    "ENVE 4006",
+    "ENVE 4101",
+    "ENVE 4907",
+    "ENVE 4917",
+    "ENVE 4918",
     "ERTH 1002",
     "ERTH 2004",
     "ERTH 2102",
@@ -332,6 +399,9 @@
     "PHYS 4807",
     "PHYS 4907",
     "PHYS 4909",
+    "SREE 3001",
+    "SREE 4001",
+    "SREE 4907",
     "SYSC 1006",
     "SYSC 2004",
     "SYSC 2100",
@@ -365,6 +435,12 @@
    "season": "W",
    "scraped": "2026-12-19",
    "courses": [
+    "ACSE 3201",
+    "ACSE 4106",
+    "ACSE 4601",
+    "ACSE 4907",
+    "ACSE 4917",
+    "ACSE 4918",
     "AERO 2001",
     "AERO 3002",
     "AERO 3101",
@@ -378,6 +454,23 @@
     "AERO 4504",
     "AERO 4602",
     "AERO 4609",
+    "ARCC 4207",
+    "ARCC 4500",
+    "ARCC 4801",
+    "ARCH 1007",
+    "ARCH 1112",
+    "ARCH 1222",
+    "ARCH 1442",
+    "ARCH 2101",
+    "ARCH 2172",
+    "ARCH 2182",
+    "ARCH 2192",
+    "ARCH 2222",
+    "ARCH 2332",
+    "ARCH 3601",
+    "ARCH 4002",
+    "ARCH 4201",
+    "ARCH 4601",
     "BIOL 1104",
     "BIOL 1902",
     "BIOL 2001",
@@ -412,6 +505,15 @@
     "BIOL 4908",
     "CCDP 2100",
     "CCDP 3008",
+    "CDNS 1101",
+    "CDNS 2000",
+    "CDNS 2302",
+    "CDNS 2400",
+    "CDNS 3700",
+    "CDNS 3901",
+    "CDNS 4905",
+    "CDNS 4906",
+    "CDNS 4907",
     "CHEM 1002",
     "CHEM 1004",
     "CHEM 1012",
@@ -434,6 +536,22 @@
     "CHEM 4502",
     "CHEM 4907",
     "CHEM 4908",
+    "CIVE 2700",
+    "CIVE 3205",
+    "CIVE 3206",
+    "CIVE 3210",
+    "CIVE 3305",
+    "CIVE 3407",
+    "CIVE 4202",
+    "CIVE 4204",
+    "CIVE 4301",
+    "CIVE 4303",
+    "CIVE 4307",
+    "CIVE 4308",
+    "CIVE 4614",
+    "CIVE 4907",
+    "CIVE 4917",
+    "CIVE 4918",
     "COMP 1005",
     "COMP 1006",
     "COMP 1405",
@@ -507,6 +625,15 @@
     "ELEC 4906",
     "ELEC 4907",
     "ELEC 4908",
+    "ENVE 2001",
+    "ENVE 3001",
+    "ENVE 3004",
+    "ENVE 4002",
+    "ENVE 4104",
+    "ENVE 4200",
+    "ENVE 4907",
+    "ENVE 4917",
+    "ENVE 4918",
     "ERTH 2106",
     "ERTH 2312",
     "ERTH 2316",
@@ -600,6 +727,10 @@
     "PHYS 4708",
     "PHYS 4908",
     "PHYS 4909",
+    "SREE 3002",
+    "SREE 3003",
+    "SREE 4002",
+    "SREE 4907",
     "SYSC 1006",
     "SYSC 2004",
     "SYSC 2010",
@@ -639,6 +770,94 @@
   }
  },
  "courses": {
+  "ACSE 2001": {
+   "title": "Arch and Env.",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ACSE 3105": {
+   "title": "Green Building Design",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ACSE 3201": {
+   "title": "Intro to BPS",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ACSE 3207": {
+   "title": "Site Recording",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ACSE 3209": {
+   "title": "Building Science",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ACSE 4101": {
+   "title": "Struct. Assmt. of Hist. Bldgs.",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ACSE 4106": {
+   "title": "Indoor Environmental Quality",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ACSE 4107": {
+   "title": "Building Services Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ACSE 4601": {
+   "title": "Building pathology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ACSE 4907": {
+   "title": "Engineering Research Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ACSE 4917": {
+   "title": "Undergraduate Directed Study",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ACSE 4918": {
+   "title": "Design Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
   "AERO 2001": {
    "title": "Aerospace Graphical Design",
    "credits": ".5",
@@ -789,6 +1008,216 @@
   },
   "AERO 4842": {
    "title": "Spacecraft Design II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCC 2203": {
+   "title": "Architectural Technology 3",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCC 3202": {
+   "title": "Architectural Technology 4",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCC 4207": {
+   "title": "Advanced Building Assessment",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCC 4500": {
+   "title": "Design Economics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCC 4801": {
+   "title": "Design & Digital Fabrication",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 1007": {
+   "title": "Intro to Drawing",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 1111": {
+   "title": "Studio 1A: Land",
+   "credits": "1",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 1112": {
+   "title": "Studio 1B: Fundamentals",
+   "credits": "1",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 1221": {
+   "title": "Material Histories",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 1222": {
+   "title": "Design, Climate, Environment",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 1331": {
+   "title": "Introduction to Architecture",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 1441": {
+   "title": "Drawing and Media",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 1442": {
+   "title": "Digital Drawing and Modelling",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 2006": {
+   "title": "Hist. & Theory Industrial Desi",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 2101": {
+   "title": "Industrial Design Analysis",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 2111": {
+   "title": "Studio 2A: Urbanism",
+   "credits": "1",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 2172": {
+   "title": "Studio 2B: Local (Design)",
+   "credits": "1",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 2182": {
+   "title": "Studio 2B: Local (C & S)",
+   "credits": "1",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 2192": {
+   "title": "Studio 2B: Local (Urbanism)",
+   "credits": "1",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 2221": {
+   "title": "Ecological & Regulatory Syst.",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 2222": {
+   "title": "Structures",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 2331": {
+   "title": "Modernism and Global Urbanism",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 2332": {
+   "title": "Architectures in Canada",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 3601": {
+   "title": "Architectural Discourse I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 3881": {
+   "title": "Historic Site Recording",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 4002": {
+   "title": "Canadian Architecture",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 4200": {
+   "title": "Architect Conserv Philos & Ethic",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ARCH 4201": {
+   "title": "History of Modern Housing",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 4601": {
+   "title": "Architectural Discourse II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ARCH 4801": {
+   "title": "Real Estate Development",
    "credits": ".5",
    "seasons": [
     "F"
@@ -1261,6 +1690,125 @@
     "W"
    ]
   },
+  "CDNS 1001": {
+   "title": "Study of Canada",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CDNS 1101": {
+   "title": "Power, Places and Stories",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CDNS 2000": {
+   "title": "Debating Canada",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CDNS 2210": {
+   "title": "Intro to Study of Culture",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CDNS 2302": {
+   "title": "Land, Water, Capitalism",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CDNS 2400": {
+   "title": "Heritage Places and Practices",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CDNS 3700": {
+   "title": "Memory in Canada",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CDNS 3901": {
+   "title": "History of Disability",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "CDNS 4400": {
+   "title": "Cultural Landsc. & Cult. Ident.",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CDNS 4403": {
+   "title": "HCON Sustainability",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CDNS 4800": {
+   "title": "Internship Practicum",
+   "credits": "1",
+   "seasons": [
+    "S"
+   ]
+  },
+  "CDNS 4801": {
+   "title": "Internship/Practicum",
+   "credits": ".5",
+   "seasons": [
+    "S"
+   ]
+  },
+  "CDNS 4802": {
+   "title": "Internship/Practicum",
+   "credits": ".5",
+   "seasons": [
+    "S"
+   ]
+  },
+  "CDNS 4905": {
+   "title": "Directed Studies I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CDNS 4906": {
+   "title": "Directed Studies II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CDNS 4907": {
+   "title": "Directed Studies III",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
   "CHEM 1001": {
    "title": "General Chemistry I",
    "credits": ".5",
@@ -1532,6 +2080,222 @@
     "F",
     "W",
     "S"
+   ]
+  },
+  "CIVE 2004": {
+   "title": "GIS, Surveying, CAD and BIM",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 2101": {
+   "title": "Engineering Mechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 2200": {
+   "title": "Mechanics of Solids I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "CIVE 2700": {
+   "title": "Civil Engineering Materials",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 3202": {
+   "title": "Mechanics of Solids II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 3203": {
+   "title": "Structural Analysis I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 3204": {
+   "title": "Structural Design I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 3205": {
+   "title": "Steel Design I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 3206": {
+   "title": "Reinforced Concrete I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 3208": {
+   "title": "Geotechnical Mechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 3210": {
+   "title": "Geotechnical Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "CIVE 3304": {
+   "title": "Transportation Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 3305": {
+   "title": "Highway Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 3407": {
+   "title": "Municipal Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4200": {
+   "title": "Matrix Analysis of Framed Str.",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 4201": {
+   "title": "Finite Element Methods",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 4202": {
+   "title": "Wood Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4204": {
+   "title": "Pavement Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4205": {
+   "title": "Traffic Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 4301": {
+   "title": "Foundation Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4302": {
+   "title": "Reinforced Concrete II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 4303": {
+   "title": "Urban Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4307": {
+   "title": "Municipal Hydraulics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4308": {
+   "title": "Steel Design II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4400": {
+   "title": "Project Management II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 4403": {
+   "title": "Masonry Design",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CIVE 4614": {
+   "title": "Building Fire Safety",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CIVE 4907": {
+   "title": "Engineering Research Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "CIVE 4917": {
+   "title": "Undergraduate Directed Study",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CIVE 4918": {
+   "title": "Design Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
    ]
   },
   "COMP 1005": {
@@ -2321,6 +3085,115 @@
   },
   "ELEC 4908": {
    "title": "Engineering Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ENVE 2001": {
+   "title": "ENVE ENG Foundations",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ENVE 3001": {
+   "title": "Water Treatment Princ & Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ENVE 3002": {
+   "title": "Systems Modelling",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ENVE 3003": {
+   "title": "Water Resource Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ENVE 3004": {
+   "title": "Contaminant Transport",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ENVE 4002": {
+   "title": "Environmental Geotech Engin",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ENVE 4003": {
+   "title": "Air Pollut & Emissions Control",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ENVE 4005": {
+   "title": "Wastewater Treatment",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ENVE 4006": {
+   "title": "Contaminant Hydrogeology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ENVE 4101": {
+   "title": "Waste Management",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ENVE 4104": {
+   "title": "ENVE Impact Assessment",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ENVE 4200": {
+   "title": "Climate Change and Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ENVE 4907": {
+   "title": "Engineering Research Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ENVE 4917": {
+   "title": "Undergraduate Directed Study",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ENVE 4918": {
+   "title": "Design Project",
    "credits": ".5",
    "seasons": [
     "F",
@@ -3478,6 +4351,49 @@
   },
   "PHYS 4909": {
    "title": "Fourth-Year Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "SREE 3001": {
+   "title": "Sustainable & Renewable Energy",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SREE 3002": {
+   "title": "Elec. Distrib. Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SREE 3003": {
+   "title": "Sust & Renew Elect Gen",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SREE 4001": {
+   "title": "Efficient Energy Conversion",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SREE 4002": {
+   "title": "Energy Econ, Reliability  & Risk",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SREE 4907": {
+   "title": "Energy Engineering Project",
    "credits": ".5",
    "seasons": [
     "F",

@@ -217,7 +217,7 @@ test.describe('co-op', () => {
 })
 
 test.describe('programs', () => {
-  const programs = ['cse', 'soft', 'mech', 'aero-a', 'aero-d', 'mect']
+  const programs = ['cse', 'soft', 'mech', 'aero-a', 'aero-b', 'aero-c', 'aero-d', 'mect', 'acse', 'bio-elec', 'bio-mech', 'cive', 'comm', 'elec', 'eng-phys', 'enve', 'sree-a', 'sree-b']
 
   for (const id of programs) {
     test(`${id}: renders without errors and the default map has no prereq issues`, async ({ page }) => {
@@ -228,6 +228,22 @@ test.describe('programs', () => {
       await expect(progressMeta(page)).not.toContainText('prereq issues')
     })
   }
+
+  test('the year dropdown switches the map, keeps a separate plan per year, and persists', async ({ page }) => {
+    const year = page.locator('.pl-year-field select')
+    await expect(year).toHaveValue('202530')
+    await expect(year.locator('option')).toHaveText(['2026-27', '2025-26', '2024-25', '2023-24'])
+    expect(await idsIn(page, '1-F')).toContain('CHEM 1101')
+    await year.selectOption('202630')
+    await expect(page.locator('.pl-eyebrow')).toContainText('2026-27')
+    expect(await idsIn(page, '1-F')).toContain('MATH 1104')
+    expect(await idsIn(page, '1-F')).not.toContain('CHEM 1101')
+    expect(await idsIn(page, '1-W')).toContain('CHEM 1101')
+    await page.reload()
+    await expect(page.locator('.pl-year-field select')).toHaveValue('202630')
+    await page.locator('.pl-year-field select').selectOption('202530')
+    expect(await idsIn(page, '1-F')).toContain('CHEM 1101')
+  })
 
   test('each program keeps its own plan, and the choice persists', async ({ page }) => {
     await card(page, 'MATH 1004').click()

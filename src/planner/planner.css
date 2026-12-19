@@ -718,7 +718,8 @@
   opacity: 0.8;
 }
 
-.pl-program {
+.pl-program,
+.pl-year-field {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
@@ -727,7 +728,12 @@
   color: var(--ink-muted);
 }
 
-.pl-program select {
+.pl-year-field {
+  margin-left: 1.2rem;
+}
+
+.pl-program select,
+.pl-year-field select {
   background: var(--bg-surface);
   color: var(--ink-primary);
   border: 1px solid var(--border-strong);
@@ -738,6 +744,8 @@
 }
 
 .pl-program select:hover,
-.pl-program select:focus-visible {
+.pl-program select:focus-visible,
+.pl-year-field select:hover,
+.pl-year-field select:focus-visible {
   border-color: var(--accent-red);
 }

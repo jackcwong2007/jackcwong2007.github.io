@@ -4,7 +4,7 @@ import '../App.css'
 import './planner.css'
 import offerings from './data/offerings.json'
 import calendar from './data/prerequisites.json'
-import { DEFAULT_PROGRAM, DEPTS, PROGRAMS, courseTitle, electiveHint, electiveOptions, scheduleCode } from './data/programs.js'
+import { DEFAULT_PROGRAM, DEFAULT_YEARS, DEPTS, PROGRAMS, PROGRAM_YEARS, courseTitle, electiveHint, electiveOptions, programFor, scheduleCode } from './data/programs.js'
 import {
   PROGRAM_KEY, SEASONS, SEASON_NAME, YEAR_NAME, buildTerms, creditsOf, defaultColumns, fmtCredits,
   initialState, moveInColumns, offeredSeasons, placementProblem, prereqProblems, remapColumns, storageKey,
@@ -146,7 +146,7 @@ function ElectivePicker({ prog, slot, x, y, current, taken, onChoose, onClose })
 }
 
 // ---------- page ----------
-function Planner({ prog, coopOn, onCoopChange, onProgramChange }) {
+function Planner({ prog, coopOn, onCoopChange, onProgramChange, onYearChange }) {
   const [state, setState] = useState(() => initialState(prog, coopOn))
   const [hover, setHover] = useState(null)
   const [drag, setDrag] = useState(null) // { id, x, y, ox, oy, w }
@@ -165,8 +165,8 @@ function Planner({ prog, coopOn, onCoopChange, onProgramChange }) {
   const termById = useMemo(() => Object.fromEntries(terms.map((t) => [t.id, t])), [terms])
 
   useEffect(() => {
-    localStorage.setItem(storageKey(prog.id, state.coop), JSON.stringify(state))
-  }, [state, prog.id])
+    localStorage.setItem(storageKey(prog.id, state.coop, prog.year), JSON.stringify(state))
+  }, [state, prog.id, prog.year])
 
   const termIndexOf = useMemo(() => {
     const m = {}
@@ -557,6 +557,16 @@ function Planner({ prog, coopOn, onCoopChange, onProgramChange }) {
                   ))}
                 </select>
               </label>
+              <label className="pl-year-field">
+                <span>Year</span>
+                <select value={prog.year} onChange={(e) => onYearChange(e.target.value)}>
+                  {PROGRAM_YEARS[prog.id].map((y) => (
+                    <option key={y} value={y}>
+                      {y.slice(0, 4)}-{+y.slice(2, 4) + 1}
+                    </option>
+                  ))}
+                </select>
+              </label>
               <p className="pl-sub">
                 Click a course to mark it finished. Drag to move it between terms. A red box means the course isn't
                 offered that term. Open a summer with the ▼ in the gap after each Winter.
@@ -761,14 +771,28 @@ export default function PlannerPage() {
     localStorage.setItem(`${PROGRAM_KEY}-coop`, coop ? '1' : '0')
   }, [progId, coop])
 
-  // Each program + co-op mode is its own plan: remount so it loads its own saved state.
+  const [years, setYears] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem(`${PROGRAM_KEY}-years`)) ?? {}
+    } catch {
+      return {}
+    }
+  })
+  const year = PROGRAM_YEARS[progId].includes(years[progId]) ? years[progId] : DEFAULT_YEARS[progId]
+
+  useEffect(() => {
+    localStorage.setItem(`${PROGRAM_KEY}-years`, JSON.stringify({ ...years, [progId]: year }))
+  }, [years, progId, year])
+
+  // Each program + year + co-op mode is its own plan: remount so it loads its own saved state.
   return (
     <Planner
-      key={`${progId}-${coop}`}
-      prog={PROGRAMS[progId]}
+      key={`${progId}-${year}-${coop}`}
+      prog={programFor(progId, year)}
       coopOn={coop}
       onCoopChange={setCoop}
       onProgramChange={setProgId}
+      onYearChange={(y) => setYears((v) => ({ ...v, [progId]: y }))}
     />
   )
 }

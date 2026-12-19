@@ -1,0 +1,11192 @@
+{
+ "acse": {
+  "name": "ARCHITECTURAL CONSERVATION & SUSTAINABILITY ENGINEERING",
+  "years": {
+   "202330": {
+    "source": "ACSE-202330.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ARCH 1000"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ACSE 2001"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ARCC 2202"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CDNS 2400"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "ACSE 3207"
+      },
+      {
+       "code": "ACSE 3105"
+      },
+      {
+       "code": "ACSE 3209"
+      },
+      {
+       "code": "ARCC 2203"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "ACSE 3201"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 4202"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4918"
+      },
+      {
+       "code": "ARCH 4200"
+      },
+      {
+       "code": "ACSE 4107"
+      },
+      {
+       "code": "ACSE 4101"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4106"
+      },
+      {
+       "code": "ACSE 4601"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "ACSE-202430.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ARCH 1000"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ACSE 2001"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ARCC 2202"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CDNS 2400"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "ACSE 3209"
+      },
+      {
+       "code": "ACSE 3207"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "ACSE 3105"
+      },
+      {
+       "code": "ARCC 2203"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "ACSE 3201"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 4202"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4918"
+      },
+      {
+       "code": "ARCH 4200"
+      },
+      {
+       "code": "ACSE 4107"
+      },
+      {
+       "code": "ACSE 4101"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4106"
+      },
+      {
+       "code": "ACSE 4601"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202530": {
+    "source": "ACSE-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "ARCH 1000"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "ACSE 2001"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ARCC 2202"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CDNS 2400"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "ACSE 3209"
+      },
+      {
+       "code": "ACSE 3207"
+      },
+      {
+       "code": "ACSE 3105"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "ARCC 2203"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "ACSE 3201"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 4202"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4918"
+      },
+      {
+       "code": "ARCH 4200"
+      },
+      {
+       "code": "ACSE 4107"
+      },
+      {
+       "code": "ACSE 4101"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4106"
+      },
+      {
+       "code": "ACSE 4601"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "ACSE-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ARCH 1331"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "ACSE 2001"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ARCH 2221"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CDNS 2400"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "ACSE 3209"
+      },
+      {
+       "code": "ACSE 3207"
+      },
+      {
+       "code": "ACSE 3105"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "ARCH 3221"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "ACSE 3201"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 4202"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4918"
+      },
+      {
+       "code": "ARCH 3331"
+      },
+      {
+       "code": "ACSE 4107"
+      },
+      {
+       "code": "ACSE 4101"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ACSE 4106"
+      },
+      {
+       "code": "ACSE 4601"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "aero-a": {
+  "name": "AEROSPACE ENGINEERING: AERODYNAMICS, PROPULSION, & VEHICLE PERFORMANCE",
+  "years": {
+   "202530": {
+    "source": "AERO-A-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "AERO 4302"
+      },
+      {
+       "code": "AERO 4306"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4308"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "AERO-A-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 3605"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "MAAE 2101"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "AERO 4302"
+      },
+      {
+       "code": "AERO 4306"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4308"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "AERO-A-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "AERO 4302"
+      },
+      {
+       "code": "AERO 4306"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4308"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "AERO-A-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "AERO 4302"
+      },
+      {
+       "code": "AERO 4306"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4308"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "aero-b": {
+  "name": "AEROSPACE ENGINEERING: STRUCTURES, SYSTEMS, & VEHICLE DESIGN",
+  "years": {
+   "202530": {
+    "source": "AERO-B-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3101"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "code": "AERO 4608"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4602"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "AERO-B-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3101"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "code": "AERO 4608"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4602"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "AERO-B-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3101"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "code": "AERO 4608"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4602"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "AERO-B-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "AERO 3700"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "AERO 3101"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "code": "AERO 4608"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4602"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "aero-c": {
+  "name": "AEROSPACE ENGINEERING: ELECTRONICS & SYSTEMS",
+  "years": {
+   "202530": {
+    "source": "AERO-C-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4504"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "AERO-C-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "AERO 3504"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4504"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "AERO-C-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4504"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "AERO-C-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4003"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "AERO 4504"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "aero-d": {
+  "name": "AEROSPACE ENGINEERING: SPACE SYSTEMS DESIGN",
+  "years": {
+   "202530": {
+    "source": "AERO-D-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "SYSC 3600"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "AERO 3240"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "AERO 3841"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4842"
+      },
+      {
+       "code": "AERO 4446"
+      },
+      {
+       "code": "AERO 4540"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4509"
+      },
+      {
+       "code": "AERO 4442"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "AERO-D-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "SYSC 3600"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "AERO 3240"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "AERO 3841"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4842"
+      },
+      {
+       "code": "AERO 4446"
+      },
+      {
+       "code": "AERO 4540"
+      },
+      {
+       "code": "AERO 3303"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4509"
+      },
+      {
+       "code": "AERO 4442"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "AERO-D-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "AERO 3240"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "AERO 3841"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4842"
+      },
+      {
+       "code": "AERO 4446"
+      },
+      {
+       "code": "AERO 4540"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4509"
+      },
+      {
+       "code": "AERO 4442"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "AERO-D-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "AERO 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "AERO 3240"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "AERO 3002"
+      },
+      {
+       "code": "AERO 3841"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "AERO 4842"
+      },
+      {
+       "code": "AERO 4446"
+      },
+      {
+       "code": "AERO 4540"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4509"
+      },
+      {
+       "code": "AERO 4442"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "bio-elec": {
+  "name": "BIOMEDICAL & ELECTRICAL ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "BIO-ELEC-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "BIOL 1103"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3203"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "elective": "Science"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4203"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "elective": "Science"
+      },
+      {
+       "code": "ECOR 2995"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "BIO-ELEC-202630-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "BIOL 1103"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "MECH 2600"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3203"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "elective": "Science"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "code": "SYSC 2010"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4203"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "elective": "Science"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "BIO-ELEC-23-24-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "BIOL 1103"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "SYSC 3203"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "elective": "Science"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4203"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "elective": "Science"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "BIO-ELEC-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "BIOL 1103"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3203"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4203"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "bio-mech": {
+  "name": "BIOMEDICAL & MECHANICAL ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "BIO-MECH-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "BIOL 1103"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MECH 3310"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MECH 3710"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "ELEC 3605"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4210"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4013"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "BIO-MECH-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "BIOL 1103"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MECH 2600"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MECH 3310"
+      },
+      {
+       "code": "SYSC 3610"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MECH 3710"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "ELEC 3605"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4210"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4013"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "BIO-MECH-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "BIOL 1103"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MECH 3310"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MECH 3710"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "ELEC 3605"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4210"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4013"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "BIO-MECH-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "BIOL 1103"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MECH 3310"
+      },
+      {
+       "code": "SYSC 3610"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MECH 3710"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "ELEC 3605"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4210"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4013"
+      },
+      {
+       "code": "SYSC 4201"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "cive": {
+  "name": "CIVIL ENGINEERING",
+  "years": {
+   "202430": {
+    "source": "CIVE-202430.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "CIVE 2004"
+      },
+      {
+       "code": "CIVE 2101"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "CIVE 3202"
+      },
+      {
+       "code": "CIVE 3304"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CIVE 3210"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 3305"
+      },
+      {
+       "code": "CIVE 3407"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 4918"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202530": {
+    "source": "CIVE-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "CIVE 2004"
+      },
+      {
+       "code": "CIVE 2101"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "CIVE 3202"
+      },
+      {
+       "code": "CIVE 3304"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CIVE 3210"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 3305"
+      },
+      {
+       "code": "CIVE 3407"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 4918"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "CIVE-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "CIVE 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CIVE 2101"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "CIVE 3202"
+      },
+      {
+       "code": "CIVE 3304"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CIVE 3210"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 3305"
+      },
+      {
+       "code": "CIVE 3307"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 4918"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "CIVE-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "CIVE 2004"
+      },
+      {
+       "code": "CIVE 2700"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "CIVE 2101"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 3203"
+      },
+      {
+       "code": "CIVE 3204"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "CIVE 3202"
+      },
+      {
+       "code": "CIVE 3304"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CIVE 4208"
+      },
+      {
+       "code": "CIVE 3205"
+      },
+      {
+       "code": "CIVE 3206"
+      },
+      {
+       "code": "CIVE 4209"
+      },
+      {
+       "code": "CIVE 4407"
+      }
+     ],
+     [
+      {
+       "code": "CIVE 4918"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "comm": {
+  "name": "COMMUNICATIONS ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "COMM-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 2010"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 3512"
+      },
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "SYSC 3522"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4511"
+      },
+      {
+       "code": "SYSC 4700"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "COMM-202630-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "SYSC 2010"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 3512"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "SYSC 3522"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4511"
+      },
+      {
+       "code": "SYSC 4700"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "COMM-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "SYSC 2010"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "ELEC 2507"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3500"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3503"
+      },
+      {
+       "code": "SYSC 4502"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "code": "SYSC 4604"
+      },
+      {
+       "code": "SYSC 4701"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4607"
+      },
+      {
+       "code": "SYSC 4700"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "COMM-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "SYSC 2010"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "ELEC 2507"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3500"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3503"
+      },
+      {
+       "code": "SYSC 4502"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4405"
+      },
+      {
+       "code": "SYSC 4604"
+      },
+      {
+       "code": "SYSC 4701"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4607"
+      },
+      {
+       "code": "SYSC 4700"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "cse": {
+  "name": "COMPUTER SYSTEMS ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "CSE-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "elective": "Science"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3020"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3010"
+      },
+      {
+       "code": "SYSC 3313"
+      },
+      {
+       "code": "SYSC 3320"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4310"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SYSC 4805"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "CSE-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "SYSC 2510"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "elective": "Science"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3020"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3010"
+      },
+      {
+       "code": "SYSC 3313"
+      },
+      {
+       "code": "SYSC 3320"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4310"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SYSC 4805"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "CSE-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 2510"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3020"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3010"
+      },
+      {
+       "code": "SYSC 3303"
+      },
+      {
+       "code": "SYSC 3320"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4310"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SYSC 4805"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "CSE-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "SYSC 2510"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3020"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3010"
+      },
+      {
+       "code": "SYSC 3303"
+      },
+      {
+       "code": "SYSC 3320"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4310"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SYSC 4805"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "elec": {
+  "name": "ELECTRICAL ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "ELEC-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2006"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "ELEC-202630-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "ELEC-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2006"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "ELEC-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2006"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "SYSC 3501"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "eng-phys": {
+  "name": "ENGINEERING PHYSICS",
+  "years": {
+   "202330": {
+    "source": "23-24-ENG-PHYS.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "PHYS 1001"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1002"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "PHYS 2604"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "PHYS 2202"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "PHYS 3701"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "PHYS 3606"
+      },
+      {
+       "code": "PHYS 3807"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4908"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "PHYS 4707"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 4007"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202530": {
+    "source": "ENG-PHYS-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "PHYS 1001"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1002"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "PHYS 2007"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "PHYS 2605"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "PHYS 3701"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "PHYS 3606"
+      },
+      {
+       "code": "PHYS 3807"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4908"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "PHYS 4707"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 4007"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "ENG-PHYS-202630-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1001"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 1002"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "PHYS 2007"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "PHYS 2605"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "PHYS 3701"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "PHYS 3606"
+      },
+      {
+       "code": "PHYS 3807"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4908"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "PHYS 4707"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "PHYS 4007"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "ENG-PHYS-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "PHYS 1001"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1002"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "PHYS 2604"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "PHYS 2202"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ELEC 3908"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "PHYS 3701"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3907"
+      },
+      {
+       "code": "ELEC 3909"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "PHYS 3606"
+      },
+      {
+       "code": "PHYS 3807"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4908"
+      },
+      {
+       "code": "ELEC 3509"
+      },
+      {
+       "code": "PHYS 4707"
+      },
+      {
+       "code": "ELEC 3500"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 4007"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "enve": {
+  "name": "ENVIRONMENTAL ENGINEERING",
+  "years": {
+   "202330": {
+    "source": "ENVE-202330.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "BIOL 1103"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "BIOL 1104"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "CHEM 2800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3002"
+      },
+      {
+       "code": "ENVE 3003"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CHEM 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3001"
+      },
+      {
+       "code": "ENVE 3004"
+      },
+      {
+       "code": "CIVE 4307"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4918"
+      },
+      {
+       "code": "ENVE 4101"
+      },
+      {
+       "code": "ENVE 4005"
+      },
+      {
+       "code": "ENVE 4006"
+      },
+      {
+       "code": "ENVE 4003"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4104"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "ENVE-202430.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "BIOL 1103"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "BIOL 1104"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "CHEM 2800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3002"
+      },
+      {
+       "code": "ENVE 3003"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CHEM 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3001"
+      },
+      {
+       "code": "ENVE 3004"
+      },
+      {
+       "code": "CIVE 4307"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4918"
+      },
+      {
+       "code": "ENVE 4005"
+      },
+      {
+       "code": "ENVE 4101"
+      },
+      {
+       "code": "ENVE 4006"
+      },
+      {
+       "code": "ENVE 4003"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4104"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202530": {
+    "source": "ENVE-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1001"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1002"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "BIOL 1103"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "BIOL 1104"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "CHEM 2800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3002"
+      },
+      {
+       "code": "ENVE 3003"
+      },
+      {
+       "code": "CIVE 3208"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CHEM 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3001"
+      },
+      {
+       "code": "ENVE 3004"
+      },
+      {
+       "code": "CIVE 4307"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4918"
+      },
+      {
+       "code": "ENVE 4005"
+      },
+      {
+       "code": "ENVE 4101"
+      },
+      {
+       "code": "ENVE 4006"
+      },
+      {
+       "code": "ENVE 4003"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4104"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "ENVE-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ERTH 2404"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "BIOL 1103"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "CIVE 2200"
+      },
+      {
+       "code": "CIVE 2004"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ENVE 2300"
+      },
+      {
+       "code": "ENVE 2100"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "CHEM 2800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3003"
+      },
+      {
+       "code": "ENVE 3002"
+      },
+      {
+       "code": "ENVE 3100"
+      },
+      {
+       "code": "ENVE 3105"
+      },
+      {
+       "code": "CIVE 3208"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 3104"
+      },
+      {
+       "code": "ENVE 3001"
+      },
+      {
+       "code": "CIVE 2700"
+      },
+      {
+       "code": "CIVE 3307"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4918"
+      },
+      {
+       "code": "ENVE 4005"
+      },
+      {
+       "code": "ENVE 4006"
+      },
+      {
+       "code": "ENVE 4101"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ENVE 4200"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "mech": {
+  "name": "MECHANICAL ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "MECH-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "MECH 3700"
+      },
+      {
+       "code": "MAAE 3400"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4003"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "MECH-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MECH 3700"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4003"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "MECH-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "MECH 3700"
+      },
+      {
+       "code": "MAAE 3400"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4003"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "MECH-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ELEC 3605"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3202"
+      },
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "MECH 3700"
+      },
+      {
+       "code": "MAAE 3400"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4003"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "code": "MAAE 4102"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "mect": {
+  "name": "MECHATRONICS ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "MECT-202530-May-2026.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "MAAE 2203"
+      },
+      {
+       "code": "MAAE 2001"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3508"
+      },
+      {
+       "code": "ELEC 4709"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 3505"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "MAAE 2401"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MECT 4907"
+      },
+      {
+       "code": "MAAE 4706"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4503"
+      },
+      {
+       "code": "SYSC 3320"
+      },
+      {
+       "code": "SYSC 4709"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "MECT-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "MAAE 2001"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MECT 3300"
+      },
+      {
+       "code": "MECT 3201"
+      },
+      {
+       "code": "MECT 3200"
+      },
+      {
+       "code": "ELEC 3508"
+      },
+      {
+       "code": "SYSC 3310"
+      }
+     ],
+     [
+      {
+       "code": "MECT 3510"
+      },
+      {
+       "code": "MECT 3500"
+      },
+      {
+       "code": "MECH 3002"
+      },
+      {
+       "code": "MAAE 3004"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "MECT 4907"
+      },
+      {
+       "code": "MECT 4510"
+      },
+      {
+       "code": "MECT 4500"
+      },
+      {
+       "code": "MECT 4400"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "soft": {
+  "name": "SOFTWARE ENGINEERING",
+  "years": {
+   "202530": {
+    "source": "SOFT-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "COMP 1805"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SYSC 3110"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "COMP 2804"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3101"
+      },
+      {
+       "code": "SYSC 3120"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "COMP 3005"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4120"
+      },
+      {
+       "code": "SYSC 3303"
+      },
+      {
+       "code": "SYSC 4106"
+      },
+      {
+       "code": "SYSC 4130"
+      },
+      {
+       "code": "SYSC 4806"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4101"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "SOFT-202630-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "SYSC 1006"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "COMP 1805"
+      }
+     ],
+     [
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SYSC 3110"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "COMP 2804"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3101"
+      },
+      {
+       "code": "SYSC 3120"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "COMP 3005"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4120"
+      },
+      {
+       "code": "SYSC 4130"
+      },
+      {
+       "code": "SYSC 4806"
+      },
+      {
+       "code": "SYSC 3303"
+      },
+      {
+       "code": "SYSC 4106"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4101"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "SOFT-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "COMP 1805"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "COMP 2804"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3110"
+      },
+      {
+       "code": "SYSC 3120"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3101"
+      },
+      {
+       "code": "SYSC 3303"
+      },
+      {
+       "code": "SYSC 4106"
+      },
+      {
+       "code": "SYSC 4120"
+      },
+      {
+       "code": "COMP 3005"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4101"
+      },
+      {
+       "code": "SYSC 4806"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "SOFT-24-25v2.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1056"
+      },
+      {
+       "elective": "Science"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "SYSC 2310"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "COMP 1805"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 2004"
+      },
+      {
+       "code": "SYSC 2100"
+      },
+      {
+       "code": "SYSC 2320"
+      },
+      {
+       "code": "COMP 2804"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3110"
+      },
+      {
+       "code": "SYSC 3120"
+      },
+      {
+       "code": "SYSC 3310"
+      },
+      {
+       "code": "SYSC 4001"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "elective": "Basic Science"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 3101"
+      },
+      {
+       "code": "SYSC 3303"
+      },
+      {
+       "code": "SYSC 4106"
+      },
+      {
+       "code": "SYSC 4120"
+      },
+      {
+       "code": "COMP 3005"
+      },
+      {
+       "code": "SYSC 4130"
+      }
+     ],
+     [
+      {
+       "code": "SYSC 4907"
+      },
+      {
+       "code": "SYSC 4101"
+      },
+      {
+       "code": "SYSC 4806"
+      },
+      {
+       "code": "SYSC 4810"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "sree-a": {
+  "name": "SUSTAINABLE & RENEWABLE ENERGY ENGINEERING - STREAM A",
+  "years": {
+   "202530": {
+    "source": "SREE-A-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "MAAE 2400"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3508"
+      },
+      {
+       "code": "ELEC 3602"
+      },
+      {
+       "code": "ECOR 3800"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "SREE 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4703"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "SREE-A-202630-1.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "MAAE 2400"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3508"
+      },
+      {
+       "code": "ELEC 3602"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "ECOR 2050"
+      }
+     ],
+     [
+      {
+       "code": "SREE 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4703"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "SREE-A-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "MAAE 2400"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3508"
+      },
+      {
+       "code": "ELEC 3602"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      }
+     ],
+     [
+      {
+       "code": "SREE 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4703"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "SREE-A-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "ELEC 2501"
+      },
+      {
+       "code": "ELEC 2607"
+      },
+      {
+       "code": "SYSC 2006"
+      },
+      {
+       "code": "MAAE 2400"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "ELEC 2507"
+      },
+      {
+       "code": "ELEC 2602"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "MAAE 2300"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3508"
+      },
+      {
+       "code": "ELEC 3602"
+      },
+      {
+       "code": "SYSC 3006"
+      },
+      {
+       "code": "CCDP 2100"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 3105"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      }
+     ],
+     [
+      {
+       "code": "SREE 4907"
+      },
+      {
+       "code": "ELEC 4601"
+      },
+      {
+       "code": "SYSC 4505"
+      },
+      {
+       "code": "SYSC 4602"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "ELEC 4703"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Complementary Studies"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "sree-b": {
+  "name": "SUSTAINABLE & RENEWABLE ENERGY ENGINEERING - STREAM B",
+  "years": {
+   "202530": {
+    "source": "SREE-B-202530.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2501"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "ELEC 2602"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4408"
+      },
+      {
+       "code": "SYSC 3200"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202630": {
+    "source": "SREE-B-202630.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1033"
+      },
+      {
+       "code": "ECOR 1034"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "ECOR 1031"
+      },
+      {
+       "code": "ECOR 1032"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "ELEC 2501"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "SREE 2100"
+      },
+      {
+       "code": "ELEC 2602"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SREE 3100"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "SREE 3300"
+      },
+      {
+       "code": "SREE 3200"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "code": "SREE 4100"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Engineering"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202330": {
+    "source": "SREE-B-23-24.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2501"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "ELEC 2602"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4408"
+      },
+      {
+       "code": "SYSC 3200"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   },
+   "202430": {
+    "source": "SREE-B-24-25.pdf",
+    "columns": [
+     [
+      {
+       "code": "MATH 1004"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "elective": "Basic Science"
+      },
+      {
+       "code": "ECOR 1041"
+      },
+      {
+       "code": "ECOR 1043"
+      },
+      {
+       "code": "ECOR 1042"
+      },
+      {
+       "code": "ECOR 1044"
+      },
+      {
+       "code": "ECOR 1055"
+      },
+      {
+       "code": "ECOR 1057"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1104"
+      },
+      {
+       "code": "PHYS 1004"
+      },
+      {
+       "code": "CHEM 1101"
+      },
+      {
+       "code": "ECOR 1045"
+      },
+      {
+       "code": "ECOR 1047"
+      },
+      {
+       "code": "ECOR 1046"
+      },
+      {
+       "code": "ECOR 1048"
+      },
+      {
+       "code": "ECOR 1056"
+      }
+     ],
+     [
+      {
+       "code": "MATH 1005"
+      },
+      {
+       "code": "MAAE 2001"
+      },
+      {
+       "code": "MAAE 2101"
+      },
+      {
+       "code": "MAAE 2400"
+      },
+      {
+       "code": "ELEC 2501"
+      }
+     ],
+     [
+      {
+       "code": "MATH 2004"
+      },
+      {
+       "code": "MAAE 2202"
+      },
+      {
+       "code": "MAAE 2300"
+      },
+      {
+       "code": "ENVE 2001"
+      },
+      {
+       "code": "ELEC 2602"
+      }
+     ],
+     [
+      {
+       "code": "MATH 3705"
+      },
+      {
+       "code": "MAAE 2700"
+      },
+      {
+       "code": "ECOR 2050"
+      },
+      {
+       "code": "SYSC 3600"
+      },
+      {
+       "code": "SREE 3001"
+      },
+      {
+       "code": "ECOR 3800"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 3300"
+      },
+      {
+       "code": "MAAE 3400"
+      },
+      {
+       "code": "MAAE 3500"
+      },
+      {
+       "code": "SREE 3002"
+      },
+      {
+       "code": "SREE 3003"
+      },
+      {
+       "code": "CCDP 2100"
+      }
+     ],
+     [
+      {
+       "code": "MAAE 4907"
+      },
+      {
+       "code": "MECH 4406"
+      },
+      {
+       "elective": "Complementary Studies"
+      },
+      {
+       "code": "SREE 4001"
+      },
+      {
+       "code": "ECOR 4995"
+      },
+      {
+       "code": "ECOR 2995"
+      }
+     ],
+     [
+      {
+       "code": "MECH 4408"
+      },
+      {
+       "code": "SYSC 3200"
+      },
+      {
+       "code": "SREE 4002"
+      },
+      {
+       "elective": "Engineering"
+      }
+     ]
+    ]
+   }
+  }
+ }
+}

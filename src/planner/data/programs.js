@@ -1,19 +1,18 @@
-// Carleton B.Eng. program maps (catalog year 202530; Mechatronics 202630).
+// Carleton B.Eng. program maps, one per program per catalog year.
 //
-// CATALOG holds every course that appears on a supported map. Prerequisites are
-// structured from the Undergraduate Calendar text in prerequisites.json and the
-// arrows on the program-map PDFs:
+// The map layout (which course sits in which of the 8 columns, and the elective
+// boxes) comes from the program-map PDFs: data/program-maps.json, written by
+// scripts/extract_program_maps.py. CATALOG holds the course metadata and the
+// prerequisite arrows that the checks use; prerequisites.json has the calendar text.
 //   pre      required prerequisites: a list of groups, any one code in a group satisfies it
 //   co       prerequisites that may also be taken in the same term
 //   standing year standing shown above the box (2nd / 3rd / 4th)
 // Codes that are not on the selected program's map are ignored when checking.
-//
-// Each program's `columns` lists the 8 map columns (1st-year Fall … 4th-year Winter).
-// An entry is a course id, [id, overrides], or an elective token from E.* below.
 
 import calendar from './prerequisites.json'
 import offerings from './offerings.json'
 import lists from './elective-lists.json'
+import maps from './program-maps.json'
 
 export const DEPTS = {
   MATH: { color: '#2f9e44' },
@@ -24,6 +23,11 @@ export const DEPTS = {
   MAE: { color: '#e8262b' },
   MECT: { color: '#3fd43f' },
   CSE: { color: '#7a1010' },
+  // Outline colours from the progression-map PDFs.
+  ACSE: { color: '#003CEE' },
+  CIVE: { color: '#003CEE' },
+  ENVE: { color: '#2058FF' },
+  SREE: { color: '#00FFFF' },
   ENG: { color: '#a8a8a8' },
 }
 
@@ -46,7 +50,7 @@ const CATALOG = {
 
   // ---- math
   'MATH 1005': { title: 'Differential Equations & Infinite Series', dept: 'MATH', pre: [['MATH 1004']], co: [['MATH 1104']] },
-  'MATH 2004': { title: 'Multivariable Calculus for Eng. Students', dept: 'MATH', pre: [['MATH 1005'], ['MATH 1104']] },
+  'MATH 2004': { title: 'Multivariable Calculus for Eng. Students', dept: 'MATH', pre: [['MATH 1104']], co: [['MATH 1005']] },
   'MATH 3705': { title: 'Mathematical Methods I', dept: 'MATH', pre: [['MATH 1005'], ['MATH 2004']] },
 
   // ---- engineering core
@@ -167,6 +171,7 @@ const ELECTIVE_RULES = {
     extra: ['AERO 3101', 'AERO 3700', 'ELEC 4503', 'ELEC 4600', 'ELEC 4709'], hint: 'MAAE / AERO / MECH 4000-level, or listed courses',
   },
   MECT_ENG: { title: 'Engineering Elective', subjects: ['MECH', 'SYSC', 'ELEC'], min: 3000, hint: 'MECH / SYSC / ELEC 3000-4000 level' },
+  ENG_GEN: { title: 'Engineering Elective', subjects: ['SYSC', 'ELEC', 'MECH', 'MAAE', 'AERO', 'MECT', 'CIVE', 'ENVE', 'SREE', 'ACSE'], min: 3000, hint: 'Engineering electives at the 3000 level and above' },
 }
 
 const listInfo = Object.fromEntries(
@@ -179,6 +184,7 @@ export const courseSeasons = (code) => offerings.courses[code]?.seasons ?? listI
 // Elective tokens used in the layouts below.
 const E = {
   CS: { el: 'CS' },
+  ENG_GEN: { el: 'ENG_GEN' },
   BSE: { el: 'BSE' },
   CSE_SCI: { el: 'CSE_SCI', note: 'Note (b): science elective list' },
   CSE_ENG: { el: 'CSE_ENG', note: 'Note (c): 3000/4000-level ELEC or SYSC, or MECH 4503' },
@@ -201,112 +207,79 @@ const COOP_MAE = {
   C: { label: 'Admitted Fall of 3rd year', work: ['3-S', '4-F', '4-W', '4-S'] },
 }
 
-const note = (n) => ({ note: n })
-const NOTE_A_C = note('Note (a): C- in SYSC 1006')
+// Each program's map for each catalog year is read from the PDFs (see
+// scripts/extract_program_maps.py -> data/program-maps.json). Courses on a map
+// get their prerequisites from CATALOG above; anything else gets its calendar title.
+// Every program in program-maps.json. The six listed here keep their names and rules;
+// the rest get the generic engineering elective and the Mechanical co-op patterns.
+const KNOWN = {
+  cse: { coop: COOP_SCE, engineering: 'CSE_ENG', science: 'CSE_SCI' },
+  soft: { coop: COOP_SCE, engineering: 'SOFT_C', science: 'BSE' },
+  mech: { coop: COOP_MAE, engineering: 'MAE4', science: 'BSE' },
+  'aero-a': { coop: COOP_MAE, engineering: 'MAE4', science: 'BSE' },
+  'aero-d': { coop: COOP_MAE, engineering: 'AERO_D', science: 'BSE' },
+  mect: { coop: COOP_MAE, engineering: 'MECT_ENG', science: 'BSE' },
+}
+const PROGRAM_NAMES = {
+  cse: 'Computer Systems Engineering',
+  soft: 'Software Engineering',
+  mech: 'Mechanical Engineering',
+  'aero-a': 'Aerospace Eng.: Aerodynamics, Propulsion & Vehicle Performance',
+  'aero-d': 'Aerospace Eng.: Space Systems Design',
+  mect: 'Mechatronics Engineering',
+}
+const titleCase = (t) => t.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase())
+const DEFS = Object.entries(maps).map(([id, m]) => ({
+  id,
+  name: KNOWN[id] ? (PROGRAM_NAMES[id] ?? titleCase(m.name)) : titleCase(m.name),
+  coop: KNOWN[id]?.coop ?? COOP_MAE,
+  engineering: KNOWN[id]?.engineering ?? 'ENG_GEN',
+  science: KNOWN[id]?.science ?? 'BSE',
+}))
 
-const PROGRAM_DEFS = [
-  {
-    id: 'cse',
-    name: 'Computer Systems Engineering',
-    catalog: '202530',
-    coop: COOP_SCE,
-    columns: [
-      ['MATH 1004', 'CHEM 1101', E.CS, 'ECOR 1031', 'ECOR 1032', 'ECOR 1055', 'ECOR 1057'],
-      ['MATH 1104', 'PHYS 1004', 'SYSC 1006', 'ECOR 1033', 'ECOR 1034', 'ECOR 1056'],
-      ['MATH 1005', 'SYSC 2004', ['SYSC 2100', NOTE_A_C], 'SYSC 2310', 'ELEC 2501'],
-      ['MATH 2004', 'CCDP 2100', 'SYSC 2510', 'SYSC 2320', 'ELEC 2507', E.CSE_SCI],
-      ['SYSC 3020', ['SYSC 3310', NOTE_A_C], 'SYSC 3600', ['SYSC 4001', NOTE_A_C], 'ECOR 2050', E.CS],
-      ['SYSC 3010', 'SYSC 3313', 'SYSC 3320', 'SYSC 3501', 'ECOR 3800'],
-      [['SYSC 4907', { pre: [['ECOR 3800']], gradient: true, note: 'Note (e): SYSC 4907 if supervisor is in SCE, ELEC 4907 if in DOE' }], 'SYSC 4310', 'SYSC 4602', 'SYSC 4805', 'SYSC 4810', 'ECOR 2995'],
-      [E.CSE_ENG, E.CSE_ENG, E.CSE_ENG, ['ECOR 4995', note('Note (d): may be taken in Winter if needed')]],
-    ],
-  },
-  {
-    id: 'soft',
-    name: 'Software Engineering',
-    catalog: '202530',
-    coop: COOP_SCE,
-    columns: [
-      ['MATH 1004', 'CHEM 1101', E.CS, 'ECOR 1031', 'ECOR 1032', 'ECOR 1055', 'ECOR 1057'],
-      ['MATH 1104', 'PHYS 1004', 'SYSC 1006', 'ECOR 1033', 'ECOR 1034', 'ECOR 1056'],
-      ['MATH 1005', 'SYSC 2004', 'SYSC 2310', ['SYSC 2100', NOTE_A_C], 'COMP 1805'],
-      ['ECOR 2050', 'SYSC 3110', 'SYSC 2320', 'COMP 2804', 'CCDP 2100', E.BSE],
-      ['SYSC 3101', 'SYSC 3120', ['SYSC 3310', NOTE_A_C], ['SYSC 4001', NOTE_A_C], E.BSE, 'COMP 3005'],
-      ['SYSC 4120', 'SYSC 3303', 'SYSC 4106', 'SYSC 4130', 'SYSC 4806'],
-      [['SYSC 4907', { code: 'SYSC 4907 / ECOR 4907' }], 'SYSC 4101', 'SYSC 4810', E.SOFT_C, ['ECOR 4995', note('Note (e): may be taken in Winter if needed')], 'ECOR 2995'],
-      [E.CS, E.SOFT_C, E.SOFT_D, E.SOFT_D],
-    ],
-  },
-  {
-    id: 'mech',
-    name: 'Mechanical Engineering',
-    catalog: '202530',
-    coop: COOP_MAE,
-    columns: [
-      ['MATH 1004', 'MATH 1104', E.BSE, 'ECOR 1031', 'ECOR 1032', 'ECOR 1055', 'ECOR 1057'],
-      [E.CS, 'CHEM 1101', 'PHYS 1004', 'ECOR 1033', 'ECOR 1034', 'ECOR 1056'],
-      ['MATH 1005', 'MAAE 2101', 'MAAE 2400', 'MAAE 2700', 'ECOR 2050'],
-      ['MATH 2004', 'MAAE 2001', 'MAAE 2202', 'MAAE 2300', 'ELEC 3605'],
-      ['MATH 3705', 'MAAE 3202', 'MAAE 3300', 'SYSC 3600', 'ECOR 3800', 'CCDP 2100'],
-      ['MECH 3002', 'MAAE 3004', 'MAAE 3500', 'MECH 3700', 'MAAE 3400'],
-      ['MAAE 4907', 'MECH 4003', 'MECH 4406', 'MAAE 4102', E.MAE4, 'ECOR 2995'],
-      [E.CS, E.MAE4, E.MAE4, E.MAE4, ['ECOR 4995', note('Note (c): may be taken in Fall if needed')]],
-    ],
-  },
-  {
-    id: 'aero-a',
-    name: 'Aerospace Eng.: Aerodynamics, Propulsion & Vehicle Performance',
-    catalog: '202530',
-    coop: COOP_MAE,
-    columns: [
-      ['MATH 1004', 'MATH 1104', E.BSE, 'ECOR 1033', 'ECOR 1034', 'ECOR 1055', 'ECOR 1057'],
-      [E.CS, 'CHEM 1101', 'PHYS 1004', 'ECOR 1031', 'ECOR 1032', 'ECOR 1056'],
-      ['MATH 1005', 'AERO 2001', 'MAAE 2202', 'MAAE 2300', 'ECOR 2050'],
-      ['MATH 2004', 'MAAE 2101', 'MAAE 2400', 'MAAE 2700', 'ELEC 3605'],
-      ['MATH 3705', 'MAAE 3004', 'MAAE 3300', 'AERO 3700', 'SYSC 3600', 'ECOR 3800'],
-      ['AERO 3002', 'MAAE 3202', 'MAAE 3400', 'MAAE 3500', 'CCDP 2100'],
-      ['MAAE 4907', 'AERO 4003', 'AERO 4302', 'AERO 4306', E.AERO_A_REQ, ['ECOR 4995', note('Note (c): may be taken in Winter if needed')], 'ECOR 2995'],
-      ['AERO 4308', E.CS, E.MAE4, E.MAE4],
-    ],
-  },
-  {
-    id: 'aero-d',
-    name: 'Aerospace Eng.: Space Systems Design',
-    catalog: '202530',
-    coop: COOP_MAE,
-    columns: [
-      ['MATH 1004', 'MATH 1104', E.BSE, 'ECOR 1033', 'ECOR 1034', 'ECOR 1055', 'ECOR 1057'],
-      [E.CS, 'CHEM 1101', 'PHYS 1004', 'ECOR 1031', 'ECOR 1032', 'ECOR 1056'],
-      ['MATH 1005', 'MAAE 2202', 'MAAE 2300', 'ECOR 2050', E.CS],
-      ['MATH 2004', 'AERO 2001', 'MAAE 2101', 'MAAE 2400', 'SYSC 3600'],
-      ['MATH 3705', 'AERO 3240', 'MAAE 3004', 'ELEC 3909', 'MAAE 2700', 'ECOR 3800'],
-      ['AERO 3002', 'AERO 3841', 'MAAE 3300', 'MAAE 3500', 'CCDP 2100'],
-      ['MAAE 4907', 'AERO 4842', 'AERO 4446', 'AERO 4540', E.AERO_D, ['ECOR 4995', note('Note (c): may be taken in Winter if needed')], 'ECOR 2995'],
-      ['ELEC 4509', 'AERO 4442', E.AERO_D, E.AERO_D],
-    ],
-  },
-  {
-    id: 'mect',
-    name: 'Mechatronics Engineering',
-    catalog: '202630',
-    coop: COOP_MAE,
-    columns: [
-      ['MATH 1004', 'MATH 1104', E.BSE, 'ECOR 1033', 'ECOR 1034', 'ECOR 1055', 'ECOR 1057'],
-      ['CHEM 1101', 'PHYS 1004', E.CS, ['ECOR 1031', note('Note (a): C- or better required')], 'ECOR 1032', 'ECOR 1056'],
-      ['MATH 1005', ['MATH 2004', { pre: [['MATH 1104']], co: [['MATH 1005']] }], ['ELEC 2501', { standing: 0 }], ['SYSC 2310', { standing: 0 }], 'SYSC 1006', ['MAAE 2001', { standing: 0 }]],
-      ['MATH 3705', ['ELEC 2507', { standing: 0 }], 'ELEC 2602', ['SYSC 2320', { standing: 0 }], ['MAAE 2101', { standing: 0 }], 'CCDP 2100'],
-      ['MECT 3300', 'MECT 3201', 'MECT 3200', 'ELEC 3508', ['SYSC 3310', note('Note (b): C- in SYSC 1006')], ['ECOR 2050', { standing: 0 }]],
-      ['MECT 3510', 'MECT 3500', 'MECH 3002', 'MAAE 3004', ['ECOR 3800', note('Note (c): requires all first-year ECOR courses')]],
-      ['MECT 4907', 'MECT 4510', 'MECT 4500', 'MECT 4400', E.MECT_ENG, 'ECOR 2995'],
-      [E.CS, ['ECOR 4995', note('Note (e): may be taken in Fall or Winter')], E.MECT_ENG],
-    ],
-  },
-]
+const DEPT_OF_PREFIX = {
+  MATH: 'MATH', CHEM: 'SCI', PHYS: 'SCI', BIOL: 'SCI', COMP: 'SCI', ERTH: 'SCI',
+  SYSC: 'SYSC', ELEC: 'ELEC', ECOR: 'ECOR', CCDP: 'ECOR', MAAE: 'MAE', AERO: 'MAE', MECH: 'MAE',
+  MECT: 'MECT', CSE: 'CSE',
+  ACSE: 'ACSE', CIVE: 'CIVE', ENVE: 'ENVE', SREE: 'SREE',
+}
+const deptOf = (id) => DEPT_OF_PREFIX[id.split(' ')[0]] ?? 'ENG'
 
-function buildProgram(def) {
+// Electives on the PDF maps are labelled by kind; each label maps to a planner rule.
+const electiveToken = (def) => ({
+  'Complementary Studies': 'CS',
+  'Basic Science': 'BSE',
+  Science: def.science,
+  Engineering: def.engineering,
+})
+
+// Per-program exceptions the PDF text cannot express (taken from the earlier hand-coded maps).
+const COURSE_OVERRIDES = {
+  mect: {
+    'ELEC 2501': { standing: 0 },
+    'SYSC 2310': { standing: 0 },
+    'MAAE 2001': { standing: 0 },
+    'ELEC 2507': { standing: 0 },
+    'SYSC 2320': { standing: 0 },
+    'MAAE 2101': { standing: 0 },
+    'ECOR 2050': { standing: 0 },
+  },
+}
+
+// Courses the PDF maps place in a term the scraped schedule says they are not offered in.
+// They keep their map position and are not flagged.
+const OFFERING_EXCEPTIONS = {
+  soft: ['SYSC 3101', 'SYSC 4806'],
+}
+
+function buildProgram(def, year) {
+  const map = maps[def.id]?.years[year]
+  if (!map) throw new Error(`No ${year} map for ${def.id}`)
+  const token = electiveToken(def)
+  const columns = map.columns.map((col) => col.map((e) => e.code ?? E[token[e.elective] ?? 'CS']))
   const courses = []
   const counts = {}
-  def.columns.forEach((col, ci) => {
+  columns.forEach((col, ci) => {
     for (const entry of col) {
       if (entry.el) {
         counts[entry.el] = (counts[entry.el] ?? 0) + 1
@@ -324,19 +297,33 @@ function buildProgram(def) {
         })
         continue
       }
-      const [id, over] = Array.isArray(entry) ? entry : [entry, {}]
-      const base = CATALOG[id]
-      if (!base) throw new Error(`Unknown course ${id} in ${def.id}`)
-      courses.push({ id, ...base, ...over, col: ci })
+      const base = CATALOG[entry] ?? { title: calendar[entry]?.title ?? entry, dept: deptOf(entry) }
+      courses.push({ id: entry, ...base, ...COURSE_OVERRIDES[def.id]?.[entry], offerExempt: !!OFFERING_EXCEPTIONS[def.id]?.includes(entry), col: ci })
     }
   })
   const byId = Object.fromEntries(courses.map((c) => [c.id, c]))
   const required = new Set(courses.map((c) => c.id))
   if (byId['SYSC 4907'] || byId['MAAE 4907'] || byId['MECT 4907']) ['ELEC 4907', 'ECOR 4907'].forEach((c) => required.add(c))
-  return { ...def, courses, byId, required }
+  return { ...def, year, catalog: year, columns: map.columns, courses, byId, required }
 }
 
-export const PROGRAMS = Object.fromEntries(PROGRAM_DEFS.map((d) => [d.id, buildProgram(d)]))
+// Catalog years available for each program, newest first.
+export const PROGRAM_YEARS = Object.fromEntries(DEFS.map((d) => [d.id, Object.keys(maps[d.id].years).sort().reverse()]))
+// 202530 is the catalog the planner has always opened on; a program without it opens on its newest map.
+export const DEFAULT_YEARS = Object.fromEntries(
+  DEFS.map((d) => [d.id, PROGRAM_YEARS[d.id].includes('202530') ? '202530' : PROGRAM_YEARS[d.id][0]]),
+)
+
+const cache = new Map()
+export function programFor(id, year = DEFAULT_YEARS[id]) {
+  const key = `${id}/${year}`
+  if (!cache.has(key)) cache.set(key, buildProgram(DEFS.find((d) => d.id === id), year))
+  return cache.get(key)
+}
+
+export const PROGRAMS = Object.fromEntries(DEFS.map((d) => [d.id, programFor(d.id)]))
+// Every program in every catalog year, for tests and anything that needs the full set.
+export const ALL_PROGRAMS = DEFS.flatMap((d) => PROGRAM_YEARS[d.id].map((y) => programFor(d.id, y)))
 export const DEFAULT_PROGRAM = 'cse'
 
 // The real course code for a slot: an elective uses whatever was picked for it.
