@@ -12,7 +12,7 @@ import time
 
 import requests
 
-SUBJECTS = ["SYSC", "ELEC", "ECOR", "MATH", "PHYS", "CHEM", "CCDP", "BIOL", "MECH"]
+SUBJECTS = ["SYSC", "ELEC", "ECOR", "MATH", "PHYS", "CHEM", "CCDP", "BIOL", "MECH", "MAAE", "AERO", "MECT", "COMP", "STAT", "ERTH"]
 URL = "https://calendar.carleton.ca/undergrad/courses/{}/"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "src" / "planner" / "data" / "prerequisites.json"
 CODE = re.compile(r"\b([A-Z]{4}) (\d{4})\b")

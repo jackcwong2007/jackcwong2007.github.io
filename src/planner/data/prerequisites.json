@@ -1,4 +1,235 @@
 {
+ "AERO 2001": {
+  "title": "Aerospace Engineering Graphical Design",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "AERO 3002": {
+  "title": "Aerospace Design and Practice",
+  "credits": 0.5,
+  "prerequisites": "AERO 2001.",
+  "mentions": [
+   "AERO 2001"
+  ]
+ },
+ "AERO 3101": {
+  "title": "Lightweight Structures",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3202.",
+  "mentions": [
+   "MAAE 3202"
+  ]
+ },
+ "AERO 3240": {
+  "title": "Orbital Mechanics",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2101.",
+  "mentions": [
+   "MAAE 2101"
+  ]
+ },
+ "AERO 3303": {
+  "title": "High-Speed Flight Aerodynamics",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3300 or MECH 3310.",
+  "mentions": [
+   "MAAE 3300",
+   "MECH 3310"
+  ]
+ },
+ "AERO 3504": {
+  "title": "Avionics I",
+  "credits": 0.5,
+  "prerequisites": "AERO 2001 and (ELEC 2501 or ELEC 3605).",
+  "mentions": [
+   "AERO 2001",
+   "ELEC 2501",
+   "ELEC 3605"
+  ]
+ },
+ "AERO 3700": {
+  "title": "Aerospace Materials",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2700.",
+  "mentions": [
+   "MAAE 2700"
+  ]
+ },
+ "AERO 3841": {
+  "title": "Spacecraft Design I",
+  "credits": 0.5,
+  "prerequisites": "AERO 3240 and ECOR 1032.",
+  "mentions": [
+   "AERO 3240",
+   "ECOR 1032"
+  ]
+ },
+ "AERO 4003": {
+  "title": "Aerospace Systems Design",
+  "credits": 0.5,
+  "prerequisites": "AERO 3002 and MATH 3705.",
+  "mentions": [
+   "AERO 3002",
+   "MATH 3705"
+  ]
+ },
+ "AERO 4009": {
+  "title": "Aviation Management and Certification",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "AERO 4300": {
+  "title": "Acoustics and Noise Control",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3004 and (MAAE 3300 or MECH 3310) and MATH 3705.",
+  "mentions": [
+   "MAAE 3004",
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "AERO 4302": {
+  "title": "Aircraft Aerodynamics",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3300.",
+  "mentions": [
+   "MAAE 3300"
+  ]
+ },
+ "AERO 4304": {
+  "title": "Computational Fluid Dynamics",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3300 or MECH 3310) and MATH 3705. AERO 4302 recommended.",
+  "mentions": [
+   "AERO 4302",
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "AERO 4306": {
+  "title": "Aerospace Vehicle Performance",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3300 or MECH 3310) and MATH 3705.",
+  "mentions": [
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "AERO 4308": {
+  "title": "Aircraft Stability and Control",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "AERO 4402": {
+  "title": "Aircraft Propulsion",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2400, MAAE 3300 and MATH 3705.",
+  "mentions": [
+   "MAAE 2400",
+   "MAAE 3300",
+   "MATH 3705"
+  ]
+ },
+ "AERO 4442": {
+  "title": "Transatmospheric and Spacecraft Propulsion",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2400, (MAAE 3300 OR MECH 3310) and MATH 3705.",
+  "mentions": [
+   "MAAE 2400",
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "AERO 4446": {
+  "title": "Heat Transfer for Aerospace Applications",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2400 and (MAAE 3300 or MECH 3310) and MATH 3705.",
+  "mentions": [
+   "MAAE 2400",
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "AERO 4504": {
+  "title": "Avionics II",
+  "credits": 0.5,
+  "prerequisites": "AERO 3504 and MATH 3705. Not open to students in Electrical Engineering, Computer Systems Engineering, Engineering Physics or Communications Engineering.",
+  "mentions": [
+   "AERO 3504",
+   "MATH 3705"
+  ]
+ },
+ "AERO 4540": {
+  "title": "Spacecraft Attitude Dynamics and Control",
+  "credits": 0.5,
+  "prerequisites": "AERO 3240, MAAE 3500 and MATH 3705.",
+  "mentions": [
+   "AERO 3240",
+   "MAAE 3500",
+   "MATH 3705"
+  ]
+ },
+ "AERO 4602": {
+  "title": "Introductory Aeroelasticity",
+  "credits": 0.5,
+  "prerequisites": "(MAAE 3300 or MECH 3310), MATH 3705 and SYSC 3600.",
+  "mentions": [
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310",
+   "SYSC 3600"
+  ]
+ },
+ "AERO 4607": {
+  "title": "Rotorcraft Aerodynamics and Performance",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3004, (MAAE 3300 or MECH 3310) and MATH 3705.",
+  "mentions": [
+   "MAAE 3004",
+   "MAAE 3300",
+   "MATH 3705",
+   "MECH 3310"
+  ]
+ },
+ "AERO 4608": {
+  "title": "Composite Materials",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2202 and MATH 3705.",
+  "mentions": [
+   "MAAE 2202",
+   "MATH 3705"
+  ]
+ },
+ "AERO 4609": {
+  "title": "Joining of Materials",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2700 and MATH 3705.",
+  "mentions": [
+   "MAAE 2700",
+   "MATH 3705"
+  ]
+ },
+ "AERO 4842": {
+  "title": "Spacecraft Design II",
+  "credits": 0.5,
+  "prerequisites": "AERO 3841 and MATH 3705.",
+  "mentions": [
+   "AERO 3841",
+   "MATH 3705"
+  ]
+ },
  "BIOL 1010": {
   "title": "Biotechnology and Society",
   "credits": 0.5,
@@ -1351,6 +1582,729 @@
    "CHEM 3504"
   ]
  },
+ "COMP 1001": {
+  "title": "Introduction to Computational Thinking for Arts and Social Science Students",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "COMP 1005": {
+  "title": "Introduction to Computer Science I",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "COMP 1006": {
+  "title": "Introduction to Computer Science II",
+  "credits": 0.5,
+  "prerequisites": "COMP 1005 or COMP 1405.",
+  "mentions": [
+   "COMP 1005",
+   "COMP 1405"
+  ]
+ },
+ "COMP 1008": {
+  "title": "Math for Game Programmers",
+  "credits": 0.5,
+  "prerequisites": "one Grade 12 university preparation mathematics course.",
+  "mentions": []
+ },
+ "COMP 1405": {
+  "title": "Introduction to Computer Science I",
+  "credits": 0.5,
+  "prerequisites": "restricted to students registered in the B.C.S. program, B.Cyber. program, B.D.S. program, combined Honours in Computer Science and Mathematics, Honours Computer Mathematics, and Honours Computer Statistics.",
+  "mentions": []
+ },
+ "COMP 1406": {
+  "title": "Introduction to Computer Science II",
+  "credits": 0.5,
+  "prerequisites": "COMP 1005 or COMP 1405. Restricted to students registered in the B.C.S. program, B.Cyber. program, B.D.S. program, combined Honours in Computer Science and Mathematics, Honours Computer Mathematics, and Honours Computer Statistics.",
+  "mentions": [
+   "COMP 1005",
+   "COMP 1405"
+  ]
+ },
+ "COMP 1501": {
+  "title": "Introduction to Computer Game Design",
+  "credits": 0.5,
+  "prerequisites": "COMP 1005 or COMP 1405.",
+  "mentions": [
+   "COMP 1005",
+   "COMP 1405"
+  ]
+ },
+ "COMP 1601": {
+  "title": "Introduction to Mobile Application Development",
+  "credits": 0.5,
+  "prerequisites": "COMP 1005 or COMP 1405.",
+  "mentions": [
+   "COMP 1005",
+   "COMP 1405"
+  ]
+ },
+ "COMP 1805": {
+  "title": "Discrete Structures I",
+  "credits": 0.5,
+  "prerequisites": "one Grade 12 university preparation mathematics course.",
+  "mentions": []
+ },
+ "COMP 1910": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "Permission of the School and registration in internship option.",
+  "mentions": []
+ },
+ "COMP 1911": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 1910 and registration in internship option.",
+  "mentions": [
+   "COMP 1910"
+  ]
+ },
+ "COMP 2008": {
+  "title": "User Interaction Design and Prototyping",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406"
+  ]
+ },
+ "COMP 2108": {
+  "title": "Applied Cryptography and Authentication",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-, and COMP 2804.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406",
+   "COMP 2804"
+  ]
+ },
+ "COMP 2109": {
+  "title": "Introduction to Security and Privacy",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-, and COMP 2401 with a minimum grade of C-.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406",
+   "COMP 2401"
+  ]
+ },
+ "COMP 2401": {
+  "title": "Introduction to Systems Programming",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406"
+  ]
+ },
+ "COMP 2402": {
+  "title": "Abstract Data Types and Algorithms",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406"
+  ]
+ },
+ "COMP 2404": {
+  "title": "Introduction to Software Engineering",
+  "credits": 0.5,
+  "prerequisites": "COMP 2401 with a minimum grade of C-.",
+  "mentions": [
+   "COMP 2401"
+  ]
+ },
+ "COMP 2406": {
+  "title": "Fundamentals of Web Applications",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406"
+  ]
+ },
+ "COMP 2501": {
+  "title": "Computer Game Design and Development",
+  "credits": 0.5,
+  "prerequisites": "COMP 2401 with a minimum grade of C-, and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "COMP 2401",
+   "MATH 1104",
+   "MATH 1107"
+  ]
+ },
+ "COMP 2601": {
+  "title": "Mobile Applications",
+  "credits": 0.5,
+  "prerequisites": "COMP 1601.",
+  "mentions": [
+   "COMP 1601"
+  ]
+ },
+ "COMP 2801": {
+  "title": "Introduction to Robotics",
+  "credits": 0.5,
+  "prerequisites": "(COMP 1006 or COMP 1406) with a minimum grade of C-.",
+  "mentions": [
+   "COMP 1006",
+   "COMP 1406"
+  ]
+ },
+ "COMP 2804": {
+  "title": "Discrete Structures II",
+  "credits": 0.5,
+  "prerequisites": "COMP 1805 with a minimum grade of C-, or permission of the School of Computer Science for those in Combined Honours in Computer Science and Mathematics.",
+  "mentions": [
+   "COMP 1805"
+  ]
+ },
+ "COMP 2910": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 1911 and registration in internship option.",
+  "mentions": [
+   "COMP 1911"
+  ]
+ },
+ "COMP 2911": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 2910 and registration in internship option.",
+  "mentions": [
+   "COMP 2910"
+  ]
+ },
+ "COMP 3000": {
+  "title": "Operating Systems",
+  "credits": 0.5,
+  "prerequisites": "COMP 2401 with a minimum grade of C- and COMP 2402.",
+  "mentions": [
+   "COMP 2401",
+   "COMP 2402"
+  ]
+ },
+ "COMP 3002": {
+  "title": "Compiler Construction",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402.",
+  "mentions": [
+   "COMP 2402"
+  ]
+ },
+ "COMP 3004": {
+  "title": "Object-Oriented Software Engineering",
+  "credits": 0.5,
+  "prerequisites": "COMP 2401 with a minimum grade of C-, (COMP 2404 or SYSC 3010 or SYSC 3110) with a minimum grade of C-, and (COMP 2406 or SYSC 4504).",
+  "mentions": [
+   "COMP 2401",
+   "COMP 2404",
+   "COMP 2406",
+   "SYSC 3010",
+   "SYSC 3110",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 3005": {
+  "title": "Database Management Systems",
+  "credits": 0.5,
+  "prerequisites": "COMP 1805 with a minimum grade of C-, and either COMP 2402 or (SYSC 2004 and SYSC 2100).",
+  "mentions": [
+   "COMP 1805",
+   "COMP 2402",
+   "SYSC 2004",
+   "SYSC 2100"
+  ]
+ },
+ "COMP 3007": {
+  "title": "Programming Paradigms",
+  "credits": 0.5,
+  "prerequisites": "COMP 1805 with a minimum grade of C-, COMP 2401 with a minimum grade of C-, COMP 2402, (COMP 2404 or SYSC 3010 or SYSC 3110) and (COMP 2406 or SYSC 4504).",
+  "mentions": [
+   "COMP 1805",
+   "COMP 2401",
+   "COMP 2402",
+   "COMP 2404",
+   "COMP 2406",
+   "SYSC 3010",
+   "SYSC 3110",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 3008": {
+  "title": "Software Structures for User Interfaces",
+  "credits": 0.5,
+  "prerequisites": "(COMP 2404 or SYSC 3010 or SYSC 3110) and (COMP 2406 or SYSC 4504).",
+  "mentions": [
+   "COMP 2404",
+   "COMP 2406",
+   "SYSC 3010",
+   "SYSC 3110",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 3105": {
+  "title": "Introduction to Machine Learning",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402 and (COMP 2404 or SYSC 3010 or SYSC 3110) and COMP 2804 and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2404",
+   "COMP 2804",
+   "MATH 1104",
+   "MATH 1107",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 3106": {
+  "title": "Introduction to Artificial Intelligence",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402 and (COMP 2404 or SYSC 3010 or SYSC 3110) and COMP 2804.",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2404",
+   "COMP 2804",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 3203": {
+  "title": "Principles of Computer Networks",
+  "credits": 0.5,
+  "prerequisites": "COMP 2401 with a minimum grade of C-, and COMP 2402.",
+  "mentions": [
+   "COMP 2401",
+   "COMP 2402"
+  ]
+ },
+ "COMP 3301": {
+  "title": "Technical Writing for Computer Science",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402 and (COMP 2404 or SYSC 3010 or SYSC 3110).",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2404",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 3400": {
+  "title": "Computational Logic and Automated Reasoning",
+  "credits": 0.5,
+  "prerequisites": "COMP 2804.",
+  "mentions": [
+   "COMP 2804"
+  ]
+ },
+ "COMP 3501": {
+  "title": "Foundations of Game Programming and Computer Graphics",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402 and (COMP 2404 or SYSC 3010 or SYSC 3110).",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2404",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 3803": {
+  "title": "Introduction to Theory of Computation",
+  "credits": 0.5,
+  "prerequisites": "COMP 2804.",
+  "mentions": [
+   "COMP 2804"
+  ]
+ },
+ "COMP 3804": {
+  "title": "Design and Analysis of Algorithms I",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402 and one of (COMP 2804 or COMP 3805 or MATH 3825 or MATH 3855).",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2804",
+   "COMP 3805",
+   "MATH 3825",
+   "MATH 3855"
+  ]
+ },
+ "COMP 3805": {
+  "title": "Discrete Structures and Applications (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 or a grade of B or higher in  MATH 2108 or MATH 3101.",
+  "mentions": [
+   "MATH 2100",
+   "MATH 2108",
+   "MATH 3101"
+  ]
+ },
+ "COMP 3807": {
+  "title": "Mathematical Software",
+  "credits": 0.5,
+  "prerequisites": "A grade of C- or higher in MATH 3806.",
+  "mentions": [
+   "MATH 3806"
+  ]
+ },
+ "COMP 3910": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 2911 and registration in internship option.",
+  "mentions": [
+   "COMP 2911"
+  ]
+ },
+ "COMP 3911": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 3910 and registration in internship option.",
+  "mentions": [
+   "COMP 3910"
+  ]
+ },
+ "COMP 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "COMP 4000": {
+  "title": "Distributed Operating Systems",
+  "credits": 0.5,
+  "prerequisites": "(COMP 3000 or SYSC 4001) and (COMP 3203 or SYSC 4602).",
+  "mentions": [
+   "COMP 3000",
+   "COMP 3203",
+   "SYSC 4001",
+   "SYSC 4602"
+  ]
+ },
+ "COMP 4001": {
+  "title": "Distributed Computing",
+  "credits": 0.5,
+  "prerequisites": "COMP 1805 with a minimum grade of C-, COMP 2401 with a minimum grade of C-, and (COMP 2406 or SYSC 4504).",
+  "mentions": [
+   "COMP 1805",
+   "COMP 2401",
+   "COMP 2406",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 4002": {
+  "title": "Real-Time 3D Game Engines",
+  "credits": 0.5,
+  "prerequisites": "COMP 2404 or SYSC 3010 or SYSC 3110.",
+  "mentions": [
+   "COMP 2404",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 4003": {
+  "title": "Transaction Processing Systems",
+  "credits": 0.5,
+  "prerequisites": "(COMP 2404 or SYSC 3010 or SYSC 3110) and COMP 3005.",
+  "mentions": [
+   "COMP 2404",
+   "COMP 3005",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 4004": {
+  "title": "Software Quality Assurance",
+  "credits": 0.5,
+  "prerequisites": "COMP 3004.",
+  "mentions": [
+   "COMP 3004"
+  ]
+ },
+ "COMP 4008": {
+  "title": "Evaluation and Research Methods for Human-Computer Interaction",
+  "credits": 0.5,
+  "prerequisites": "COMP 2008, COMP 3008, and STAT 2509 with a minimum grade of C- in each.",
+  "mentions": [
+   "COMP 2008",
+   "COMP 3008",
+   "STAT 2509"
+  ]
+ },
+ "COMP 4009": {
+  "title": "Programming for Clusters and Multi-Core Processors",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402 and (COMP 2404 or SYSC 3010 or SYSC 3110) and COMP 2804.",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2404",
+   "COMP 2804",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 4010": {
+  "title": "Introduction to Reinforcement Learning",
+  "credits": 0.5,
+  "prerequisites": "COMP 2402, (COMP 2404 or SYSC 3010 or SYSC 3110), (MATH 1004 or MATH  1007), (MATH 1104 or MATH 1107), and (DATA 1517 or STAT 2507).",
+  "mentions": [
+   "COMP 2402",
+   "COMP 2404",
+   "DATA 1517",
+   "MATH 1004",
+   "MATH 1104",
+   "MATH 1107",
+   "STAT 2507",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 4102": {
+  "title": "Computer Vision",
+  "credits": 0.5,
+  "prerequisites": "(COMP 2404 or SYSC 3010 or SYSC 3110) and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "COMP 2404",
+   "MATH 1104",
+   "MATH 1107",
+   "SYSC 3010",
+   "SYSC 3110"
+  ]
+ },
+ "COMP 4107": {
+  "title": "Neural Networks",
+  "credits": 0.5,
+  "prerequisites": "(COMP 3105 or SYSC 4415) and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "COMP 3105",
+   "MATH 1104",
+   "MATH 1107",
+   "SYSC 4415"
+  ]
+ },
+ "COMP 4108": {
+  "title": "Computer Systems Security",
+  "credits": 0.5,
+  "prerequisites": "COMP 2108 and (COMP 3000 or SYSC 4001).",
+  "mentions": [
+   "COMP 2108",
+   "COMP 3000",
+   "SYSC 4001"
+  ]
+ },
+ "COMP 4111": {
+  "title": "Data Management for Business Intelligence",
+  "credits": 0.5,
+  "prerequisites": "COMP 3005.",
+  "mentions": [
+   "COMP 3005"
+  ]
+ },
+ "COMP 4114": {
+  "title": "Quantum Computing and Information",
+  "credits": 0.5,
+  "prerequisites": "COMP 2804.",
+  "mentions": [
+   "COMP 2804"
+  ]
+ },
+ "COMP 4115": {
+  "title": "Introduction to Natural Language Processing",
+  "credits": 0.5,
+  "prerequisites": "(COMP 3105 or SYSC 4415) and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "COMP 3105",
+   "MATH 1104",
+   "MATH 1107",
+   "SYSC 4415"
+  ]
+ },
+ "COMP 4116": {
+  "title": "Multiagent Systems",
+  "credits": 0.5,
+  "prerequisites": "COMP 3106.",
+  "mentions": [
+   "COMP 3106"
+  ]
+ },
+ "COMP 4202": {
+  "title": "Computational Aspects of Geographic Information Systems",
+  "credits": 0.5,
+  "prerequisites": "COMP 3804 or MATH 3804.",
+  "mentions": [
+   "COMP 3804",
+   "MATH 3804"
+  ]
+ },
+ "COMP 4203": {
+  "title": "Wireless Networks and Security",
+  "credits": 0.5,
+  "prerequisites": "COMP 3203 or SYSC 4602.",
+  "mentions": [
+   "COMP 3203",
+   "SYSC 4602"
+  ]
+ },
+ "COMP 4206": {
+  "title": "Evolving Information Networks",
+  "credits": 0.5,
+  "prerequisites": "COMP 1805, (COMP 2401 with a minimum grade of C-) and (COMP 2406 or SYSC 4504).",
+  "mentions": [
+   "COMP 1805",
+   "COMP 2401",
+   "COMP 2406",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 4501": {
+  "title": "Advanced Facilities for Real-Time Games",
+  "credits": 0.5,
+  "prerequisites": "COMP 3501.",
+  "mentions": [
+   "COMP 3501"
+  ]
+ },
+ "COMP 4509": {
+  "title": "Computer Graphics",
+  "credits": 0.5,
+  "prerequisites": "COMP 2401 with a minimum grade of C-, COMP 2402, (MATH 1004 or MATH 1007), and (MATH 1104 or MATH 1107).",
+  "mentions": [
+   "COMP 2401",
+   "COMP 2402",
+   "MATH 1004",
+   "MATH 1007",
+   "MATH 1104",
+   "MATH 1107"
+  ]
+ },
+ "COMP 4601": {
+  "title": "Intelligent Web-based Information Systems",
+  "credits": 0.5,
+  "prerequisites": "(COMP 2404 or SYSC 3010 or SYSC 3110) and (COMP 2406 or COMP 2601 or SYSC 4504).",
+  "mentions": [
+   "COMP 2404",
+   "COMP 2406",
+   "COMP 2601",
+   "SYSC 3010",
+   "SYSC 3110",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 4602": {
+  "title": "Social Networking",
+  "credits": 0.5,
+  "prerequisites": "((COMP 2404 or SYSC 3010 or SYSC 3110) and (COMP 2406 or SYSC 4504)) or COMP 2601.",
+  "mentions": [
+   "COMP 2404",
+   "COMP 2406",
+   "COMP 2601",
+   "SYSC 3010",
+   "SYSC 3110",
+   "SYSC 4504"
+  ]
+ },
+ "COMP 4701": {
+  "title": "Computing, Society, and Ethics",
+  "credits": 0.5,
+  "prerequisites": "Any two of COMP 2108, COMP 3004, COMP 3005, COMP 3008, (COMP 3105 or SYSC 4415), COMP 3106, COMP 3804.",
+  "mentions": [
+   "COMP 2108",
+   "COMP 3004",
+   "COMP 3005",
+   "COMP 3008",
+   "COMP 3105",
+   "COMP 3106",
+   "COMP 3804",
+   "SYSC 4415"
+  ]
+ },
+ "COMP 4801": {
+  "title": "Algorithms for Data Mining, Web, and Social Networks",
+  "credits": 0.5,
+  "prerequisites": "COMP 2804 with a minimum grade of B+.",
+  "mentions": [
+   "COMP 2804"
+  ]
+ },
+ "COMP 4803": {
+  "title": "Computable Functions",
+  "credits": 0.5,
+  "prerequisites": "MATH 2100 or COMP 3805 or permission of the School.",
+  "mentions": [
+   "COMP 3805",
+   "MATH 2100"
+  ]
+ },
+ "COMP 4804": {
+  "title": "Design and Analysis of Algorithms II",
+  "credits": 0.5,
+  "prerequisites": "COMP 3804 or MATH 3804.",
+  "mentions": [
+   "COMP 3804",
+   "MATH 3804"
+  ]
+ },
+ "COMP 4805": {
+  "title": "Theory of Automata",
+  "credits": 0.5,
+  "prerequisites": "COMP 3805 or MATH 3106 or MATH 3158 (or MATH 3100) or permission of the School.",
+  "mentions": [
+   "COMP 3805",
+   "MATH 3100",
+   "MATH 3106",
+   "MATH 3158"
+  ]
+ },
+ "COMP 4806": {
+  "title": "Scientific Computing II (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 3806; and ii) MATH 2152 or MATH 2107 with a grade of C- or higher, or permission of the school.",
+  "mentions": [
+   "MATH 2107",
+   "MATH 2152",
+   "MATH 3806"
+  ]
+ },
+ "COMP 4900": {
+  "title": "Special Topics in Computer Science",
+  "credits": 0.5,
+  "prerequisites": "permission of the School of Computer Science.",
+  "mentions": []
+ },
+ "COMP 4901": {
+  "title": "Directed Studies",
+  "credits": 0.5,
+  "prerequisites": "permission of the School of Computer Science.",
+  "mentions": []
+ },
+ "COMP 4905": {
+  "title": "Honours Project",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in an Honours program and permission of the School of Computer Science.",
+  "mentions": []
+ },
+ "COMP 4906": {
+  "title": "Honours Thesis",
+  "credits": 1.0,
+  "prerequisites": "fourth-year standing in an Honours program with a minimum CGPA of 9.0 in the major and permission of the School of Computer Science.",
+  "mentions": []
+ },
+ "COMP 4910": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 3911 and registration in internship option.",
+  "mentions": [
+   "COMP 3911"
+  ]
+ },
+ "COMP 4911": {
+  "title": "Internship",
+  "credits": 0.5,
+  "prerequisites": "COMP 4910 and registration in internship option.",
+  "mentions": [
+   "COMP 4910"
+  ]
+ },
  "ECOR 1031": {
   "title": "Programming and Data Management",
   "credits": 0.5,
@@ -1759,6 +2713,573 @@
   "prerequisites": "ECOR 3800. Certain projects may have additional prerequisites or corequisites.",
   "mentions": [
    "ECOR 3800"
+  ]
+ },
+ "ERTH 1002": {
+  "title": "The Earth and Life Odyssey: A Journey Through Billions of Years",
+  "credits": 0.5,
+  "prerequisites": "a 4U/M level in Advanced Functions and at least one of Biology, Chemistry, Earth and Space Sciences or Physics are recommended.  This course is for students who are enrolled in the Faculty of Science.",
+  "mentions": []
+ },
+ "ERTH 1004": {
+  "title": "Earth's Epic Tale: A Story Across Billions of Years",
+  "credits": 0.5,
+  "prerequisites": "a 4U/M level in Advanced Functions and at least one of Biology, Chemistry, Earth and Space Sciences or Physics are recommended. This course is for students who are not enrolled in the Faculty of Science except the Bachelor of Computer Science.",
+  "mentions": []
+ },
+ "ERTH 2004": {
+  "title": "Maps, Satellites and the Geospatial Revolution",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2012": {
+  "title": "Planet Hollywood",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2102": {
+  "title": "Mineralogy to Petrology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002, CHEM 1001, and CHEM 1002.",
+  "mentions": [
+   "CHEM 1001",
+   "CHEM 1002",
+   "ERTH 1002"
+  ]
+ },
+ "ERTH 2105": {
+  "title": "Geodynamics",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 or GEOG 2013.",
+  "mentions": [
+   "ERTH 1002",
+   "GEOG 2013"
+  ]
+ },
+ "ERTH 2106": {
+  "title": "Geochemistry",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002, CHEM 1001 and CHEM 1002.",
+  "mentions": [
+   "CHEM 1001",
+   "CHEM 1002",
+   "ERTH 1002"
+  ]
+ },
+ "ERTH 2312": {
+  "title": "Paleontology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 or GEOG 2013.",
+  "mentions": [
+   "ERTH 1002",
+   "GEOG 2013"
+  ]
+ },
+ "ERTH 2314": {
+  "title": "Sedimentation and Stratigraphy",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 or GEOG 2013.",
+  "mentions": [
+   "ERTH 1002",
+   "GEOG 2013"
+  ]
+ },
+ "ERTH 2316": {
+  "title": "Paleoecology",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2401": {
+  "title": "Dinosaurs",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2402": {
+  "title": "Climate Change: An Earth Sciences Perspective",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2403": {
+  "title": "Introduction to Oceanography",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2404": {
+  "title": "Engineering Geoscience",
+  "credits": 0.5,
+  "prerequisites": "This course is restricted to students in the B.Eng program.",
+  "mentions": []
+ },
+ "ERTH 2407": {
+  "title": "Structural Geology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 and ERTH 2102.",
+  "mentions": [
+   "ERTH 1002",
+   "ERTH 2102"
+  ]
+ },
+ "ERTH 2415": {
+  "title": "Natural Disasters",
+  "credits": 0.5,
+  "prerequisites": "second-year standing in any degree program. With the exception of the Minor in Earth Sciences, available as a free elective only in any B.Sc. program, including Earth Sciences.",
+  "mentions": []
+ },
+ "ERTH 2419": {
+  "title": "On the Origin of Planets",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2420": {
+  "title": "UNESCO World Geoparks and Geoheritage",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2421": {
+  "title": "A Geologic Tour of the National Parks of North America",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2422": {
+  "title": "Drivers of Climate Change through Geological Time",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 2802": {
+  "title": "Field Geology I",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2314 and ERTH 2407 and permission of the department.",
+  "mentions": [
+   "ERTH 2314",
+   "ERTH 2407"
+  ]
+ },
+ "ERTH 3004": {
+  "title": "Igneous Petrology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2102.",
+  "mentions": [
+   "ERTH 2102"
+  ]
+ },
+ "ERTH 3111": {
+  "title": "Vertebrate Evolution: Mammals, Reptiles, and Birds",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 or BIOL 2001.",
+  "mentions": [
+   "BIOL 2001",
+   "ERTH 1002"
+  ]
+ },
+ "ERTH 3112": {
+  "title": "Vertebrate Evolution: Fish and Amphibians",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 or BIOL 2001.",
+  "mentions": [
+   "BIOL 2001",
+   "ERTH 1002"
+  ]
+ },
+ "ERTH 3113": {
+  "title": "Geology of Human Origins",
+  "credits": 0.5,
+  "prerequisites": "any 1000 or 2000 level Earth Sciences or Biology course.",
+  "mentions": []
+ },
+ "ERTH 3114": {
+  "title": "Evolution of Mammals, Reptiles and Birds",
+  "credits": 0.5,
+  "prerequisites": "any 1000- or 2000-level Earth Sciences or Biology course.",
+  "mentions": []
+ },
+ "ERTH 3115": {
+  "title": "Evolution of Fish and Amphibians",
+  "credits": 0.5,
+  "prerequisites": "any 1000- or 2000-level Earth Sciences or Biology course.",
+  "mentions": []
+ },
+ "ERTH 3204": {
+  "title": "Mineral Deposits",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2102 and ERTH 2106.",
+  "mentions": [
+   "ERTH 2102",
+   "ERTH 2106"
+  ]
+ },
+ "ERTH 3205": {
+  "title": "Physical Hydrogeology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 1002 or GEOG 2013.",
+  "mentions": [
+   "ERTH 1002",
+   "GEOG 2013"
+  ]
+ },
+ "ERTH 3207": {
+  "title": "Metamorphic Petrology and Processes",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2102.",
+  "mentions": [
+   "ERTH 2102"
+  ]
+ },
+ "ERTH 3405": {
+  "title": "Geophysical Methods",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2105.",
+  "mentions": [
+   "ERTH 2105"
+  ]
+ },
+ "ERTH 3703": {
+  "title": "Isotope Geochemistry and Geochronology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2106.",
+  "mentions": [
+   "ERTH 2106"
+  ]
+ },
+ "ERTH 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "ERTH 4003": {
+  "title": "Directed Studies in Earth Sciences",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in any B.Sc. Hons. or Combined Hons. program in Earth Sciences.",
+  "mentions": []
+ },
+ "ERTH 4004": {
+  "title": "Special Topics in Earth Sciences",
+  "credits": 0.5,
+  "prerequisites": "fourth-year standing in any B.Sc. Hons. or Combined Hons. program in Earth Sciences. Major CGPA 8.5 or higher at time of registration for the course.",
+  "mentions": []
+ },
+ "ERTH 4006": {
+  "title": "Field Environmental Geobiology",
+  "credits": 0.5,
+  "prerequisites": "2nd year standing in a Faculty of Science program and permission of the Department.",
+  "mentions": []
+ },
+ "ERTH 4007": {
+  "title": "Evolutionary Developmental Paleobiology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2312 or BIOL 2001, and BIOL 2104.",
+  "mentions": [
+   "BIOL 2001",
+   "BIOL 2104",
+   "ERTH 2312"
+  ]
+ },
+ "ERTH 4008": {
+  "title": "Topics in Paleobiology and Evolution",
+  "credits": 0.5,
+  "prerequisites": "3rd year standing in any Faculty of Science program.",
+  "mentions": []
+ },
+ "ERTH 4107": {
+  "title": "Geotechnical Mechanics",
+  "credits": 0.5,
+  "prerequisites": "ERTH 3405.",
+  "mentions": [
+   "ERTH 3405"
+  ]
+ },
+ "ERTH 4206": {
+  "title": "Contaminant and Remediation Hydrogeology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2106 and ERTH 3205.",
+  "mentions": [
+   "ERTH 2106",
+   "ERTH 3205"
+  ]
+ },
+ "ERTH 4207": {
+  "title": "Environmental Isotopes",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1001 and CHEM 1002, and fourth-year standing or permission of the department.",
+  "mentions": [
+   "CHEM 1001",
+   "CHEM 1002"
+  ]
+ },
+ "ERTH 4209": {
+  "title": "Mineral Exploration Field Geology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2407 or ERTH 3004 and ERTH 3207.",
+  "mentions": [
+   "ERTH 2407",
+   "ERTH 3004",
+   "ERTH 3207"
+  ]
+ },
+ "ERTH 4302": {
+  "title": "Frozen Earth: Unveiling the Snowball Earth Catastrophe",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2314 or permission of the department.",
+  "mentions": [
+   "ERTH 2314"
+  ]
+ },
+ "ERTH 4305": {
+  "title": "Advanced Sedimentary Geology and Earth History",
+  "credits": 0.5,
+  "prerequisites": "ERTH 2314.",
+  "mentions": [
+   "ERTH 2314"
+  ]
+ },
+ "ERTH 4507": {
+  "title": "Advanced Petrology",
+  "credits": 0.5,
+  "prerequisites": "ERTH 3207.",
+  "mentions": [
+   "ERTH 3207"
+  ]
+ },
+ "ERTH 4801": {
+  "title": "Physics of the Earth",
+  "credits": 0.5,
+  "prerequisites": "ERTH 3405.",
+  "mentions": [
+   "ERTH 3405"
+  ]
+ },
+ "ERTH 4807": {
+  "title": "Field Geology II",
+  "credits": 0.5,
+  "prerequisites": "completion of the third-year Earth Sciences course requirements and permission of the Department. A supplementary fee will apply.",
+  "mentions": []
+ },
+ "ERTH 4808": {
+  "title": "Vertebrate Paleontology Field Camp",
+  "credits": 0.5,
+  "prerequisites": "ERTH 3111 or ERTH 3112, and ERTH 3113. A Major CGPA of 8.5 or higher and permission of the department. This course is only available to Undergraduate students enrolled in the BSc Earth Sciences with concentration in Vertebrate Paleontology and Paleoecology Honours program.",
+  "mentions": [
+   "ERTH 3111",
+   "ERTH 3112",
+   "ERTH 3113"
+  ]
+ },
+ "ERTH 4815": {
+  "title": "Natural Hazards in Canada",
+  "credits": 0.5,
+  "prerequisites": "third-year standing in earth science programs or permission of the department.",
+  "mentions": []
+ },
+ "ERTH 4908": {
+  "title": "Honours Thesis",
+  "credits": 1.0,
+  "prerequisites": "restricted to B.Sc. Honours and Combined Honours ERTH programs. Major CGPA 8.5 or higher at time of registration for the course.",
+  "mentions": []
+ },
+ "ERTH 4909": {
+  "title": "Research in Earth Sciences",
+  "credits": 0.5,
+  "prerequisites": "restricted to B.Sc. Honours and Combined Honours Earth Sciences programs.",
+  "mentions": []
+ },
+ "MAAE 2001": {
+  "title": "Engineering Graphical Design",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "MAAE 2101": {
+  "title": "Engineering Dynamics",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1034.",
+  "mentions": [
+   "ECOR 1034"
+  ]
+ },
+ "MAAE 2202": {
+  "title": "Mechanics of Solids I",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1033.",
+  "mentions": [
+   "ECOR 1033"
+  ]
+ },
+ "MAAE 2203": {
+  "title": "Mechanics of Solids",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1033.",
+  "mentions": [
+   "ECOR 1033"
+  ]
+ },
+ "MAAE 2300": {
+  "title": "Fluid Mechanics I",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1033 and ECOR 1034.",
+  "mentions": [
+   "ECOR 1033",
+   "ECOR 1034"
+  ]
+ },
+ "MAAE 2400": {
+  "title": "Thermodynamics and Heat Transfer",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1002 or PHYS 1004.",
+  "mentions": [
+   "PHYS 1002",
+   "PHYS 1004"
+  ]
+ },
+ "MAAE 2401": {
+  "title": "Mechatronics Thermodynamics and Heat Transfer",
+  "credits": 0.5,
+  "prerequisites": "PHYS 1004.",
+  "mentions": [
+   "PHYS 1004"
+  ]
+ },
+ "MAAE 2700": {
+  "title": "Engineering Materials",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1101.",
+  "mentions": [
+   "CHEM 1101"
+  ]
+ },
+ "MAAE 3004": {
+  "title": "Dynamics of Machinery",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2101 and MATH 1005.",
+  "mentions": [
+   "MAAE 2101",
+   "MATH 1005"
+  ]
+ },
+ "MAAE 3202": {
+  "title": "Mechanics of Solids II",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2202 and MATH 1005 (co-req).",
+  "mentions": [
+   "MAAE 2202",
+   "MATH 1005"
+  ]
+ },
+ "MAAE 3300": {
+  "title": "Fluid Mechanics II",
+  "credits": 0.5,
+  "prerequisites": "MATH 2004 and MAAE 2300.",
+  "mentions": [
+   "MAAE 2300",
+   "MATH 2004"
+  ]
+ },
+ "MAAE 3400": {
+  "title": "Applied Thermodynamics",
+  "credits": 0.5,
+  "prerequisites": "MATH 1005 and MAAE 2400.",
+  "mentions": [
+   "MAAE 2400",
+   "MATH 1005"
+  ]
+ },
+ "MAAE 3500": {
+  "title": "Feedback Control Systems",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705 and (SYSC 3600 or SYSC 3610).",
+  "mentions": [
+   "MATH 3705",
+   "SYSC 3600",
+   "SYSC 3610"
+  ]
+ },
+ "MAAE 3505": {
+  "title": "Mechatronics I",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3508, ELEC 4709, MAAE 3002.",
+  "mentions": [
+   "ELEC 3508",
+   "ELEC 4709",
+   "MAAE 3002"
+  ]
+ },
+ "MAAE 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "MAAE 4102": {
+  "title": "Materials: Strength and Fracture",
+  "credits": 0.5,
+  "prerequisites": "MAAE 2202, MAAE 2700 and MATH 3705.",
+  "mentions": [
+   "MAAE 2202",
+   "MAAE 2700",
+   "MATH 3705"
+  ]
+ },
+ "MAAE 4706": {
+  "title": "Mechatronics II",
+  "credits": 0.5,
+  "prerequisites": "MAAE 3505.",
+  "mentions": [
+   "MAAE 3505"
+  ]
+ },
+ "MAAE 4902": {
+  "title": "Special Topics: Mechanical and Aerospace Engineering",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department.",
+  "mentions": []
+ },
+ "MAAE 4903": {
+  "title": "Special Topics: Mech & Aero Eng.",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department.",
+  "mentions": []
+ },
+ "MAAE 4904": {
+  "title": "Special Topics: Mechanical and Aerospace Engineering",
+  "credits": 0.5,
+  "prerequisites": "permission of department.",
+  "mentions": []
+ },
+ "MAAE 4906": {
+  "title": "Special Topics: Mech and Aero Eng.",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department.",
+  "mentions": []
+ },
+ "MAAE 4907": {
+  "title": "Engineering Design Project",
+  "credits": 1.0,
+  "prerequisites": "ECOR 3800, MATH 3705, and (completion of or concurrent registration in AERO 4003, AERO 4842, MECH 4003, MECH 4013, or SREE 4001, or permission of Department). Certain projects may have additional prerequisites.",
+  "mentions": [
+   "AERO 4003",
+   "AERO 4842",
+   "ECOR 3800",
+   "MATH 3705",
+   "MECH 4003",
+   "MECH 4013",
+   "SREE 4001"
+  ]
+ },
+ "MAAE 4917": {
+  "title": "Undergraduate Directed Study",
+  "credits": 0.5,
+  "prerequisites": "permission of the Department and completion of,  or concurrent registration in, MAAE 4907.",
+  "mentions": [
+   "MAAE 4907"
   ]
  },
  "MATH 0005": {
@@ -2951,6 +4472,90 @@
    "SYSC 4505"
   ]
  },
+ "MECT 3200": {
+  "title": "Sensors & Actuator Hardware Control",
+  "credits": 0.5,
+  "prerequisites": "ELEC 2507 and SYSC 2320.",
+  "mentions": [
+   "ELEC 2507",
+   "SYSC 2320"
+  ]
+ },
+ "MECT 3201": {
+  "title": "Solid Mechanics",
+  "credits": 0.5,
+  "prerequisites": "ECOR 1033 and MATH 1004.",
+  "mentions": [
+   "ECOR 1033",
+   "MATH 1004"
+  ]
+ },
+ "MECT 3300": {
+  "title": "Signal Processing",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECT 3500": {
+  "title": "Dynamic Systems & Control",
+  "credits": 0.5,
+  "prerequisites": "MATH 3705.",
+  "mentions": [
+   "MATH 3705"
+  ]
+ },
+ "MECT 3510": {
+  "title": "Mechatronics Design I",
+  "credits": 0.5,
+  "prerequisites": "ELEC 3508 and MECT 3200 and SYSC 3310.",
+  "mentions": [
+   "ELEC 3508",
+   "MECT 3200",
+   "SYSC 3310"
+  ]
+ },
+ "MECT 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "Registration in the Co-operative Education Option, and permission of the the Faculty of Engineering and Design.",
+  "mentions": []
+ },
+ "MECT 4400": {
+  "title": "Thermo-Fluid",
+  "credits": 0.5,
+  "prerequisites": "CHEM 1101 and MATH 1005.",
+  "mentions": [
+   "CHEM 1101",
+   "MATH 1005"
+  ]
+ },
+ "MECT 4500": {
+  "title": "Robotics",
+  "credits": 0.5,
+  "prerequisites": "MECT 3500.",
+  "mentions": [
+   "MECT 3500"
+  ]
+ },
+ "MECT 4510": {
+  "title": "Mechatronics Design II",
+  "credits": 0.5,
+  "prerequisites": "MECT 3510 and MECT 3500.",
+  "mentions": [
+   "MECT 3500",
+   "MECT 3510"
+  ]
+ },
+ "MECT 4907": {
+  "title": "Engineering Project",
+  "credits": 1.0,
+  "prerequisites": "ECOR 3800 and fourth year standing in Mechatronics Engineering. Certain projects may have additional prerequisites or corequisites.",
+  "mentions": [
+   "ECOR 3800"
+  ]
+ },
  "PHYS 1001": {
   "title": "Foundations of Physics I",
   "credits": 0.5,
@@ -3575,6 +5180,430 @@
   "title": "Fourth-Year Project",
   "credits": 1.0,
   "prerequisites": "fourth-year standing in an Honours Physics program or equivalent, and permission of the Department.",
+  "mentions": []
+ },
+ "STAT 1500": {
+  "title": "Introduction to Statistical Computing",
+  "credits": 0.5,
+  "prerequisites": "Ontario Grade 12 Mathematics: Advanced Functions, or MATH 0005, or equivalent.",
+  "mentions": [
+   "MATH 0005"
+  ]
+ },
+ "STAT 2210": {
+  "title": "Inferential Data Science Foundations I",
+  "credits": 0.5,
+  "prerequisites": "MATH 2007 (or MATH 1005 or MATH 2052); and DATA 2500; and DATA 1519 (or STAT 2509 or STAT 2559).",
+  "mentions": [
+   "DATA 1519",
+   "DATA 2500",
+   "MATH 1005",
+   "MATH 2007",
+   "MATH 2052",
+   "STAT 2509",
+   "STAT 2559"
+  ]
+ },
+ "STAT 2507": {
+  "title": "Introduction to Statistical Modeling I",
+  "credits": 0.5,
+  "prerequisites": "an Ontario Grade 12 university-preparation Mathematics or equivalent, or permission of the School of Mathematics and Statistics.",
+  "mentions": []
+ },
+ "STAT 2509": {
+  "title": "Introduction to Statistical Modeling II",
+  "credits": 0.5,
+  "prerequisites": "STAT 2507 or STAT 2601 or STAT 2606 or STAT 3502; or permission of the School.",
+  "mentions": [
+   "STAT 2507",
+   "STAT 2601",
+   "STAT 2606",
+   "STAT 3502"
+  ]
+ },
+ "STAT 2559": {
+  "title": "Basics of Statistical Modeling (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 2655 or permission of the School.",
+  "mentions": [
+   "STAT 2655"
+  ]
+ },
+ "STAT 2601": {
+  "title": "Business Statistics",
+  "credits": 0.5,
+  "prerequisites": "MATH 1009. Restricted to B.Com. and B.I.B students.",
+  "mentions": [
+   "MATH 1009"
+  ]
+ },
+ "STAT 2602": {
+  "title": "Statistical Models for Business Analytics and Finance",
+  "credits": 0.5,
+  "prerequisites": "STAT 2601.",
+  "mentions": [
+   "STAT 2601"
+  ]
+ },
+ "STAT 2605": {
+  "title": "Probability Models",
+  "credits": 0.5,
+  "prerequisites": "MATH 1007 or MATH 1004 or MATH 1002 (no longer offered) or MATH 1052, and MATH 1104 or MATH 1107 or MATH 1102 (no longer offered) or MATH 1152. Restricted to students in Bachelor of Computer Science and Bachelor of Mathematics in Computer Mathematics.",
+  "mentions": [
+   "MATH 1002",
+   "MATH 1004",
+   "MATH 1007",
+   "MATH 1052",
+   "MATH 1102",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1152"
+  ]
+ },
+ "STAT 2655": {
+  "title": "Introduction to Probability with Applications (Honours)",
+  "credits": 0.5,
+  "prerequisites": "MATH 2052 with a grade of C+ or higher or MATH 2007 or MATH 1005 with a grade of B+ or higher; and MATH 2152 with a grade of C+ or higher or MATH 2107 with a grade of B+ or higher; or permission of the School.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 2007",
+   "MATH 2052",
+   "MATH 2107",
+   "MATH 2152"
+  ]
+ },
+ "STAT 2660": {
+  "title": "Mathematics for Finance (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) one of MATH 2052 or MATH 2007 or MATH 1005, grade of C+ or higher; and ii) one of MATH 1152 or MATH 1107 or MATH 1104, grade of C+ or higher; or permission of the School.",
+  "mentions": [
+   "MATH 1005",
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1152",
+   "MATH 2007",
+   "MATH 2052"
+  ]
+ },
+ "STAT 2907": {
+  "title": "Directed Studies (Honours)",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "STAT 3502": {
+  "title": "Probability and Statistics",
+  "credits": 0.5,
+  "prerequisites": "MATH 2004 and enrolment in the Faculty of Engineering or B.Sc. programs of the Department of Physics [except Double Honours Mathematics and Physics].",
+  "mentions": [
+   "MATH 2004"
+  ]
+ },
+ "STAT 3503": {
+  "title": "Regression Analysis",
+  "credits": 0.5,
+  "prerequisites": "i) DATA 1519 or STAT 2509 or STAT 2602 or STAT 2607 or ECON 2202 or ECON 2220 or equivalent; and ii) MATH 1152 or MATH 1107 or MATH 1119 or equivalent; or permission of the School.",
+  "mentions": [
+   "DATA 1519",
+   "ECON 2202",
+   "ECON 2220",
+   "MATH 1107",
+   "MATH 1119",
+   "MATH 1152",
+   "STAT 2509",
+   "STAT 2602",
+   "STAT 2607"
+  ]
+ },
+ "STAT 3504": {
+  "title": "Analysis of Variance and Experimental Design",
+  "credits": 0.5,
+  "prerequisites": "STAT 3503 or permission of the School.",
+  "mentions": [
+   "STAT 3503"
+  ]
+ },
+ "STAT 3506": {
+  "title": "Stochastic Processes and Applications (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 2655 with a grade of C- or higher; or permission of the School.",
+  "mentions": [
+   "STAT 2655"
+  ]
+ },
+ "STAT 3507": {
+  "title": "Sampling Methodology",
+  "credits": 0.5,
+  "prerequisites": "one of: STAT 2507, STAT 2509, STAT 2601, STAT 2602, STAT 2606, STAT 2607, ECON 2201, ECON 2202, ECON 2210, or equivalent; or permission of the School.",
+  "mentions": [
+   "ECON 2201",
+   "ECON 2202",
+   "ECON 2210",
+   "STAT 2507",
+   "STAT 2509",
+   "STAT 2601",
+   "STAT 2602",
+   "STAT 2606",
+   "STAT 2607"
+  ]
+ },
+ "STAT 3508": {
+  "title": "Elements of Probability Theory",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 2008 (or MATH 2004 or MATH 2009); and ii) one of STAT 2507, STAT2601, STAT 2606, ECON 2200, or ECON 2201 or permission of the School.",
+  "mentions": [
+   "ECON 2200",
+   "ECON 2201",
+   "MATH 2004",
+   "MATH 2008",
+   "MATH 2009",
+   "STAT 2507",
+   "STAT 2606"
+  ]
+ },
+ "STAT 3509": {
+  "title": "Mathematical Statistics",
+  "credits": 0.5,
+  "prerequisites": "STAT 3508 or permission of the School.",
+  "mentions": [
+   "STAT 3508"
+  ]
+ },
+ "STAT 3553": {
+  "title": "Regression Modeling (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) STAT 2559 with a grade of C- or higher, or STAT 2210 with a grade of C or higher; and ii) a grade of C- or higher in MATH 1152 or MATH 1107 or MATH 1104; or permission from the School of Mathematics and Statistics.",
+  "mentions": [
+   "MATH 1104",
+   "MATH 1107",
+   "MATH 1152",
+   "STAT 2210",
+   "STAT 2559"
+  ]
+ },
+ "STAT 3558": {
+  "title": "Elements of Probability Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) STAT 2655 with a grade of C- or higher; and ii) (MATH 2001 and MATH 2002 with a grade of C- or higher), or (a grade of C+ or higher in MATH 2008 or MATH 2004, and permission of the instructor); or permission of the School.",
+  "mentions": [
+   "MATH 2001",
+   "MATH 2002",
+   "MATH 2004",
+   "MATH 2008",
+   "STAT 2655"
+  ]
+ },
+ "STAT 3559": {
+  "title": "Mathematical Statistics (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3558 with a grade of C- or higher; or (STAT 3508 with a grade of B or higher, and permission of the instructor); or permission of the School.",
+  "mentions": [
+   "STAT 3508",
+   "STAT 3558"
+  ]
+ },
+ "STAT 3660": {
+  "title": "Actuarial Mathematics I",
+  "credits": 0.5,
+  "prerequisites": "STAT 2655, or permission from the school.",
+  "mentions": [
+   "STAT 2655"
+  ]
+ },
+ "STAT 3661": {
+  "title": "Life Contingent Risk Modelling I",
+  "credits": 0.5,
+  "prerequisites": "STAT 2660 and STAT 3660, or permission of the School.",
+  "mentions": [
+   "STAT 2660",
+   "STAT 3660"
+  ]
+ },
+ "STAT 3907": {
+  "title": "Directed Studies",
+  "credits": 0.5,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "STAT 3999": {
+  "title": "Co-operative Work Term",
+  "credits": 0.0,
+  "prerequisites": "",
+  "mentions": []
+ },
+ "STAT 4321": {
+  "title": "Inferential Data Science Foundations II",
+  "credits": 0.5,
+  "prerequisites": "STAT 2210.",
+  "mentions": [
+   "STAT 2210"
+  ]
+ },
+ "STAT 4322": {
+  "title": "Learning from Big Data",
+  "credits": 0.5,
+  "prerequisites": "DATA 3500 and STAT 2210.",
+  "mentions": [
+   "DATA 3500",
+   "STAT 2210"
+  ]
+ },
+ "STAT 4500": {
+  "title": "Parametric Estimation (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3559 or permission of the School.",
+  "mentions": [
+   "STAT 3559"
+  ]
+ },
+ "STAT 4501": {
+  "title": "Probability Theory (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3506 and STAT 3558 or permission of the School.",
+  "mentions": [
+   "STAT 3506",
+   "STAT 3558"
+  ]
+ },
+ "STAT 4502": {
+  "title": "Survey Sampling (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) STAT 2559 or STAT 2509 or DATA 1519; and ii) either STAT 3559, or a grade of C +  or better in STAT 3509 or STAT 2210; or permission of the School.",
+  "mentions": [
+   "DATA 1519",
+   "STAT 2210",
+   "STAT 2509",
+   "STAT 2559",
+   "STAT 3509",
+   "STAT 3559"
+  ]
+ },
+ "STAT 4503": {
+  "title": "Applied Multivariate Analysis (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3553 or (STAT 3509 and STAT 3503) or permission of the School.",
+  "mentions": [
+   "STAT 3503",
+   "STAT 3509",
+   "STAT 3553"
+  ]
+ },
+ "STAT 4504": {
+  "title": "Statistical Design and Analysis of Experiments (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3553 or STAT 3503; or permission of the School of Mathematics and Statistics.",
+  "mentions": [
+   "STAT 3503",
+   "STAT 3553"
+  ]
+ },
+ "STAT 4506": {
+  "title": "Nonparametric Statistics (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3559 or permission of the School.",
+  "mentions": [
+   "STAT 3559"
+  ]
+ },
+ "STAT 4507": {
+  "title": "Statistical Inference (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 4500 or permission of the School.",
+  "mentions": [
+   "STAT 4500"
+  ]
+ },
+ "STAT 4508": {
+  "title": "Stochastic Models (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3506 or permission of the School.",
+  "mentions": [
+   "STAT 3506"
+  ]
+ },
+ "STAT 4509": {
+  "title": "Advanced Mathematical Modeling (Honours)",
+  "credits": 0.5,
+  "prerequisites": "i) MATH 2454 and STAT 2655 (or MATH 2404 and STAT 2605) and ii) STAT 3506; or permission of the School.",
+  "mentions": [
+   "MATH 2404",
+   "MATH 2454",
+   "STAT 2605",
+   "STAT 2655",
+   "STAT 3506"
+  ]
+ },
+ "STAT 4555": {
+  "title": "Monte Carlo Simulation (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3558, or a grade of B or higher in STAT 3508, or  permission of the School.",
+  "mentions": [
+   "STAT 3508",
+   "STAT 3558"
+  ]
+ },
+ "STAT 4601": {
+  "title": "Data Mining I (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3553 or STAT 3503 or MATH 3806, or permission of the School.",
+  "mentions": [
+   "MATH 3806",
+   "STAT 3503",
+   "STAT 3553"
+  ]
+ },
+ "STAT 4603": {
+  "title": "Time Series and Forecasting (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3553 or STAT 3503, or permission of the School.",
+  "mentions": [
+   "STAT 3503",
+   "STAT 3553"
+  ]
+ },
+ "STAT 4604": {
+  "title": "Statistical Computing (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3553 or STAT 3503 or permission of the School.",
+  "mentions": [
+   "STAT 3503",
+   "STAT 3553"
+  ]
+ },
+ "STAT 4607": {
+  "title": "Bayesian Statistical Analysis (Honours)",
+  "credits": 0.5,
+  "prerequisites": "STAT 3553 or permission of the School.",
+  "mentions": [
+   "STAT 3553"
+  ]
+ },
+ "STAT 4660": {
+  "title": "Actuarial Mathematics II",
+  "credits": 0.5,
+  "prerequisites": "STAT 3660 with C+ or higher, or permission of the school.",
+  "mentions": [
+   "STAT 3660"
+  ]
+ },
+ "STAT 4661": {
+  "title": "Life Contingent Risk Modelling II",
+  "credits": 0.5,
+  "prerequisites": "STAT 3661 with a grade of C+ or higher; or permission of the School.",
+  "mentions": [
+   "STAT 3661"
+  ]
+ },
+ "STAT 4905": {
+  "title": "Honours Project (Honours)",
+  "credits": 0.5,
+  "prerequisites": "B.Math.(Honours) or B.Data Science (Honours) students only.",
+  "mentions": []
+ },
+ "STAT 4907": {
+  "title": "Directed Studies (Honours)",
+  "credits": 0.5,
+  "prerequisites": "B.Math.(Honours) students only.",
   "mentions": []
  },
  "SYSC 1006": {

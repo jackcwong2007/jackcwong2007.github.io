@@ -20,7 +20,7 @@ import time
 import requests
 
 BASE = "https://central.carleton.ca/prod/"
-SUBJECTS = ["SYSC", "ELEC", "ECOR", "MATH", "PHYS", "CHEM", "CCDP", "BIOL", "COMP", "MECH"]
+SUBJECTS = ["SYSC", "ELEC", "ECOR", "MATH", "PHYS", "CHEM", "CCDP", "BIOL", "COMP", "MECH", "MAAE", "AERO", "MECT", "ERTH"]
 OUT = pathlib.Path(__file__).resolve().parent.parent / "src" / "planner" / "data" / "offerings.json"
 
 DUMMIES = [

@@ -4,7 +4,7 @@
   "202620": {
    "label": "Summer 2026 (May-August)",
    "season": "S",
-   "scraped": "2026-12-18",
+   "scraped": "2026-12-19",
    "courses": [
     "BIOL 1010",
     "BIOL 3605",
@@ -49,6 +49,10 @@
     "ELEC 2507",
     "ELEC 3509",
     "ELEC 3909",
+    "ERTH 2401",
+    "MAAE 2300",
+    "MAAE 3400",
+    "MAAE 4917",
     "MATH 1005",
     "MATH 1007",
     "MATH 1104",
@@ -84,8 +88,18 @@
   "202630": {
    "label": "Fall 2026 (September-December)",
    "season": "F",
-   "scraped": "2026-12-18",
+   "scraped": "2026-12-19",
    "courses": [
+    "AERO 2001",
+    "AERO 3240",
+    "AERO 3700",
+    "AERO 4003",
+    "AERO 4302",
+    "AERO 4306",
+    "AERO 4446",
+    "AERO 4540",
+    "AERO 4608",
+    "AERO 4842",
     "BIOL 1010",
     "BIOL 1103",
     "BIOL 1105",
@@ -223,6 +237,35 @@
     "ELEC 4709",
     "ELEC 4907",
     "ELEC 4908",
+    "ERTH 1002",
+    "ERTH 2004",
+    "ERTH 2102",
+    "ERTH 2105",
+    "ERTH 2314",
+    "ERTH 3112",
+    "ERTH 3113",
+    "ERTH 3115",
+    "ERTH 3205",
+    "ERTH 3207",
+    "ERTH 3405",
+    "ERTH 4003",
+    "ERTH 4107",
+    "ERTH 4807",
+    "ERTH 4908",
+    "ERTH 4909",
+    "MAAE 2001",
+    "MAAE 2101",
+    "MAAE 2202",
+    "MAAE 2300",
+    "MAAE 2400",
+    "MAAE 2700",
+    "MAAE 3004",
+    "MAAE 3202",
+    "MAAE 3300",
+    "MAAE 4102",
+    "MAAE 4906",
+    "MAAE 4907",
+    "MAAE 4917",
     "MATH 0005",
     "MATH 1004",
     "MATH 1005",
@@ -320,8 +363,21 @@
   "202710": {
    "label": "Winter 2027 (January-April)",
    "season": "W",
-   "scraped": "2026-12-18",
+   "scraped": "2026-12-19",
    "courses": [
+    "AERO 2001",
+    "AERO 3002",
+    "AERO 3101",
+    "AERO 3841",
+    "AERO 4009",
+    "AERO 4300",
+    "AERO 4304",
+    "AERO 4308",
+    "AERO 4402",
+    "AERO 4442",
+    "AERO 4504",
+    "AERO 4602",
+    "AERO 4609",
     "BIOL 1104",
     "BIOL 1902",
     "BIOL 2001",
@@ -451,6 +507,38 @@
     "ELEC 4906",
     "ELEC 4907",
     "ELEC 4908",
+    "ERTH 2106",
+    "ERTH 2312",
+    "ERTH 2316",
+    "ERTH 2404",
+    "ERTH 2407",
+    "ERTH 2415",
+    "ERTH 2421",
+    "ERTH 2802",
+    "ERTH 3004",
+    "ERTH 3111",
+    "ERTH 3114",
+    "ERTH 3204",
+    "ERTH 4003",
+    "ERTH 4006",
+    "ERTH 4206",
+    "ERTH 4207",
+    "ERTH 4302",
+    "ERTH 4815",
+    "ERTH 4908",
+    "MAAE 2001",
+    "MAAE 2101",
+    "MAAE 2202",
+    "MAAE 2300",
+    "MAAE 2400",
+    "MAAE 2700",
+    "MAAE 3004",
+    "MAAE 3202",
+    "MAAE 3300",
+    "MAAE 3400",
+    "MAAE 3500",
+    "MAAE 4907",
+    "MAAE 4917",
     "MATH 0006",
     "MATH 1004",
     "MATH 1005",
@@ -551,6 +639,161 @@
   }
  },
  "courses": {
+  "AERO 2001": {
+   "title": "Aerospace Graphical Design",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "AERO 3002": {
+   "title": "Aerospace Design and Practice",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 3101": {
+   "title": "Lightweight Structures",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 3240": {
+   "title": "Orbital Mechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 3700": {
+   "title": "Aerospace Materials",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 3841": {
+   "title": "Spacecraft Design I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4003": {
+   "title": "Aerospace Systems Design",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 4009": {
+   "title": "Aviation Managemt & Certific.",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4300": {
+   "title": "Acoustics and Noise Control",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4302": {
+   "title": "Aircraft Aerodynamics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 4304": {
+   "title": "Computational Fluid Dynamics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4306": {
+   "title": "Aerospace Vehicle Performance",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 4308": {
+   "title": "Aircraft Stability & Control",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4402": {
+   "title": "Aircraft Propulsion",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4442": {
+   "title": "Transatmosp Spacecrft Propulsn",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4446": {
+   "title": "Heat Transfer for Aerosp Appli",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 4504": {
+   "title": "Avionics II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4540": {
+   "title": "Spacecraft Dynamics & Control",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 4602": {
+   "title": "Introductory Aeroelasticity",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4608": {
+   "title": "Composite Materials",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "AERO 4609": {
+   "title": "Joining of Materials",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "AERO 4842": {
+   "title": "Spacecraft Design II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
   "BIOL 1010": {
    "title": "Biotechnology and Society",
    "credits": ".5",
@@ -2082,6 +2325,365 @@
    "seasons": [
     "F",
     "W"
+   ]
+  },
+  "ERTH 1002": {
+   "title": "Introduction to Earth History",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 2004": {
+   "title": "Maps, Satellites & Geo Rev",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 2102": {
+   "title": "Mineralogy to Petrology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 2105": {
+   "title": "Geodynamics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 2106": {
+   "title": "Geochemistry",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2312": {
+   "title": "Paleontology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2314": {
+   "title": "Sedimentation and Stratigraphy",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 2316": {
+   "title": "Paleoecology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2401": {
+   "title": "Dinosaurs",
+   "credits": ".5",
+   "seasons": [
+    "S"
+   ]
+  },
+  "ERTH 2404": {
+   "title": "Engineering Geoscience",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2407": {
+   "title": "Structural Geology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2415": {
+   "title": "Natural Disasters",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2421": {
+   "title": "National Parks North America",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 2802": {
+   "title": "Field Geology I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 3004": {
+   "title": "Igneous Petrology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 3111": {
+   "title": "Mammalian Paleo. & Evolution",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 3112": {
+   "title": "Paleo. & Evol. of Lower Verteb",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 3113": {
+   "title": "Geology of Human Origins",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 3114": {
+   "title": "Evol. Mammals, Reptiles, Birds",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 3115": {
+   "title": "Evol. Fish and Amphibians",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 3204": {
+   "title": "Mineral Deposits",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 3205": {
+   "title": "Physical Hydrogeology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 3207": {
+   "title": "Metamorphic Petrology & Proces",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 3405": {
+   "title": "Geophysical Methods",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 4003": {
+   "title": "Directed Studies Earth Science",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ERTH 4006": {
+   "title": "Environmental Geobiology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 4107": {
+   "title": "Geotechnical Mechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 4206": {
+   "title": "Contaminant Remediation Hydro",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 4207": {
+   "title": "Environmental Isotopes",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 4302": {
+   "title": "Advanced Topics in Sediments",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 4807": {
+   "title": "Field Geology II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ERTH 4815": {
+   "title": "Natural Hazards in Canada",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ERTH 4908": {
+   "title": "Honours Thesis",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ERTH 4909": {
+   "title": "Research in Earth Sciences",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MAAE 2001": {
+   "title": "Engineering Graphical Design",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 2101": {
+   "title": "Engineering Dynamics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 2202": {
+   "title": "Mechanics of Solids I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 2300": {
+   "title": "Fluid Mechanics I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MAAE 2400": {
+   "title": "Thermodynamics & Heat Transfer",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 2700": {
+   "title": "Engineering Materials",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 3004": {
+   "title": "Dynamics of Machinery",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 3202": {
+   "title": "Mechanics of Solids II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 3300": {
+   "title": "Fluid Mechanics II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 3400": {
+   "title": "Applied Thermodynamics",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "MAAE 3500": {
+   "title": "Feedback Control Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MAAE 4102": {
+   "title": "Materials: Strength & Fracture",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MAAE 4906": {
+   "title": "Intro to Marine Dynamics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MAAE 4907": {
+   "title": "Engineering Design Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MAAE 4917": {
+   "title": "Undergraduate Directed Study",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
    ]
   },
   "MATH 0005": {

@@ -1,0 +1,322 @@
+{
+ "BSE": {
+  "label": "Basic Science Electives (Fall 2026 – Winter 2027)",
+  "source": "https://carleton.ca/engineering-design/current-students/undergrad-academic-support/science-electives/",
+  "courses": [
+   {
+    "code": "BIOL 1010",
+    "title": "Biotechnology and Society",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "BIOL 1103",
+    "title": "Foundations of Biology I",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "BIOL 1104",
+    "title": "Foundations of Biology II",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "BIOL 1902",
+    "title": "Natural History",
+    "seasons": [
+     "F",
+     "W"
+    ]
+   },
+   {
+    "code": "BIOL 2005",
+    "title": "Human Biology",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "BIOL 2107",
+    "title": "Fundamentals of Genetics",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "BIOL 2201",
+    "title": "Cell Biology and Biochemistry",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "BIOL 2303",
+    "title": "Microbiology",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "CHEM 1003",
+    "title": "The Chemistry of Food, Health and Drugs",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "CHEM 2207",
+    "title": "Introduction to Organic Chemistry I",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "CHEM 2208",
+    "title": "Introduction to Organic Chemistry II",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "CHEM 2302",
+    "title": "Analytical Chemistry I",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "CHEM 2501",
+    "title": "Introduction to Inorganic and Bioinorganic Chemistry",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "CHEM 2800",
+    "title": "Foundations for Environmental Chemistry",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "ENSC 2001",
+    "title": "Earth Resources and Natural Hazards: Environmental Impacts",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "ERTH 1002",
+    "title": "The Earth and Life Odyssey: A Journey Through Billions of Years",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "ERTH 2105",
+    "title": "Geodynamics",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "ERTH 2314",
+    "title": "Sedimentation and Stratigraphy",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "ERTH 2407",
+    "title": "Structural Geology",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "ERTH 2415",
+    "title": "Natural Disasters",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "ERTH 2419",
+    "title": "On the Origin of Planets",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "ERTH 2421",
+    "title": "A Geologic Tour of the National Parks of North America",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "FOOD 1001",
+    "title": "Introduction to Food Science",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "GEOG 1010",
+    "title": "Global Environmental Systems",
+    "seasons": [
+     "F",
+     "W"
+    ]
+   },
+   {
+    "code": "GEOG 2013",
+    "title": "Weather and Water",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "GEOG 2014",
+    "title": "The Earth's Surface",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "GEOG 2020",
+    "title": "Ecosystems of Canada",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "NEUR 1202",
+    "title": "Neuroscience of Mental Health and Psychiatric Conditions",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "NEUR 2201",
+    "title": "Cellular and Molecular Neuroscience",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "PHYS 1001",
+    "title": "Foundations of Physics I",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "PHYS 1003",
+    "title": "Introductory Mechanics and Thermodynamics",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "PHYS 2004",
+    "title": "Modern Physics for Engineers",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "PHYS 2305",
+    "title": "Electricity and Magnetism",
+    "seasons": [
+     "W"
+    ]
+   }
+  ]
+ },
+ "CSE_SCI": {
+  "label": "Science Electives for Computer Systems Engineering",
+  "source": "https://carleton.ca/engineering-design/current-students/undergrad-academic-support/computer-systems-science-electives/",
+  "courses": [
+   {
+    "code": "BIOL 1103"
+   },
+   {
+    "code": "BIOL 1104"
+   },
+   {
+    "code": "CHEM 2302"
+   },
+   {
+    "code": "CHEM 2800"
+   },
+   {
+    "code": "PHYS 1001"
+   },
+   {
+    "code": "PHYS 1003"
+   }
+  ]
+ },
+ "COMP_SE": {
+  "label": "COMP Electives for Software Engineering (2026-27)",
+  "source": "https://carleton.ca/engineering-design/current-students/undergrad-academic-support/comp-electives-for-software-engineering/",
+  "courses": [
+   {
+    "code": "COMP 2108",
+    "title": "Applied Cryptography and Authentication",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "COMP 3008",
+    "title": "Software Structures for User Interfaces",
+    "seasons": [
+     "F",
+     "W"
+    ]
+   },
+   {
+    "code": "COMP 3803",
+    "title": "Introduction to Theory of Computation",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "COMP 4000",
+    "title": "Distributed Operating Systems",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "COMP 4102",
+    "title": "Computer Vision",
+    "seasons": [
+     "F"
+    ]
+   },
+   {
+    "code": "COMP 4203",
+    "title": "Wireless Networks and Security",
+    "seasons": [
+     "W"
+    ]
+   },
+   {
+    "code": "COMP 4900",
+    "title": "Special Topics in Computer Science",
+    "seasons": [
+     "F",
+     "W"
+    ]
+   }
+  ]
+ }
+}

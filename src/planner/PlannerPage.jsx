@@ -4,133 +4,12 @@ import '../App.css'
 import './planner.css'
 import offerings from './data/offerings.json'
 import calendar from './data/prerequisites.json'
-import { COURSES, COURSE_BY_ID, COOP_PATTERNS, DEPTS, electiveOptions, scheduleCode } from './data/program.js'
+import { DEFAULT_PROGRAM, DEPTS, PROGRAMS, courseTitle, electiveHint, electiveOptions, scheduleCode } from './data/programs.js'
+import {
+  PROGRAM_KEY, SEASONS, SEASON_NAME, YEAR_NAME, buildTerms, creditsOf, defaultColumns, fmtCredits,
+  initialState, moveInColumns, offeredSeasons, placementProblem, prereqProblems, remapColumns, storageKey,
+} from './plannerLogic.js'
 
-const STORAGE_KEY = 'cse-planner-v1'
-const SEASONS = ['F', 'W', 'S']
-const SEASON_NAME = { F: 'Fall', W: 'Winter', S: 'Summer' }
-const YEAR_NAME = ['FIRST', 'SECOND', 'THIRD', 'FOURTH', 'FIFTH', 'SIXTH', 'SEVENTH', 'EIGHTH']
-const ALL_IDS = COURSES.map((c) => c.id)
-
-const creditsOf = (c) => (c.credits ?? 0.5)
-const fmtCredits = (n) => (Math.round(n * 10) / 10).toFixed(1)
-
-// ---------- term model ----------
-function buildTerms({ coop, pattern, extraYears }) {
-  const years = (coop ? 5 : 4) + extraYears
-  const p = coop ? COOP_PATTERNS[pattern] : null
-  const terms = []
-  for (let y = 1; y <= years; y++) {
-    for (const s of SEASONS) {
-      const id = `${y}-${s}`
-      terms.push({
-        id,
-        year: y,
-        season: s,
-        work: !!p && p.work.includes(id),
-      })
-    }
-  }
-  return terms
-}
-
-// Non-summer study terms, in order: these are where the 8 program-map columns go.
-const mapSlots = (terms) => terms.filter((t) => !t.work && t.season !== 'S')
-
-function defaultColumns(terms) {
-  const cols = Object.fromEntries(terms.map((t) => [t.id, []]))
-  const slots = mapSlots(terms)
-  for (const c of COURSES) {
-    const slot = slots[c.col] ?? slots[slots.length - 1]
-    cols[slot.id].push(c.id)
-  }
-  return cols
-}
-
-// Move courses from one term layout to another, keeping each course in the
-// same "nth study term" so toggling co-op doesn't scramble the plan.
-function remapColumns(columns, oldTerms, newTerms) {
-  const oldSlots = mapSlots(oldTerms).map((t) => t.id)
-  const newSlots = mapSlots(newTerms).map((t) => t.id)
-  const newIds = new Set(newTerms.map((t) => t.id))
-  const last = newTerms[newTerms.length - 1].id
-  const out = Object.fromEntries(newTerms.map((t) => [t.id, []]))
-  for (const t of oldTerms) {
-    const ids = columns[t.id] ?? []
-    const k = oldSlots.indexOf(t.id)
-    const target = k >= 0 && newSlots[k] ? newSlots[k] : newIds.has(t.id) ? t.id : last
-    out[target].push(...ids)
-  }
-  return out
-}
-
-function loadState() {
-  try {
-    const s = JSON.parse(localStorage.getItem(STORAGE_KEY))
-    if (!s || !s.columns) return null
-    // Make sure every course is somewhere exactly once.
-    const terms = buildTerms(s)
-    const seen = new Set()
-    const cols = Object.fromEntries(terms.map((t) => [t.id, []]))
-    for (const t of terms) {
-      for (const id of s.columns[t.id] ?? []) {
-        if (COURSE_BY_ID[id] && !seen.has(id)) {
-          cols[t.id].push(id)
-          seen.add(id)
-        }
-      }
-    }
-    const fallback = defaultColumns(terms)
-    for (const id of ALL_IDS) {
-      if (!seen.has(id)) {
-        const home = Object.keys(fallback).find((k) => fallback[k].includes(id))
-        cols[home].push(id)
-      }
-    }
-    return { ...s, columns: cols, finished: s.finished ?? [], expanded: s.expanded ?? [], picks: s.picks ?? {} }
-  } catch {
-    return null
-  }
-}
-
-function initialState() {
-  const saved = loadState()
-  if (saved) return saved
-  const base = { coop: false, pattern: 'A', extraYears: 0 }
-  return { ...base, columns: defaultColumns(buildTerms(base)), finished: [], expanded: [], picks: {}, arrows: true }
-}
-
-// ---------- checks ----------
-function offeredSeasons(c, picks) {
-  const code = scheduleCode(c, picks)
-  if (!code) return null
-  return offerings.courses[code]?.seasons ?? null
-}
-
-function placementProblem(c, term, picks) {
-  const seasons = offeredSeasons(c, picks)
-  if (seasons && !seasons.includes(term.season)) {
-    return `Not offered in ${SEASON_NAME[term.season]} (offered: ${seasons.map((s) => SEASON_NAME[s]).join(', ')})`
-  }
-  return null
-}
-
-function prereqProblems(c, idx, termIndexOf) {
-  const out = []
-  const check = (groups, concurrent) => {
-    for (const group of groups ?? []) {
-      const present = group.filter((g) => termIndexOf[g] !== undefined)
-      if (!present.length) continue
-      // A Fall+Winter course (the capstone) also counts as concurrent with the next term.
-      const end = c.wide ? idx + 1 : idx
-      const ok = present.some((g) => (concurrent ? termIndexOf[g] <= end : termIndexOf[g] < idx))
-      if (!ok) out.push(`${present.join(' or ')} must be ${concurrent ? 'taken before or with' : 'taken before'} this`)
-    }
-  }
-  check(c.pre, false)
-  check(c.co, true)
-  return out
-}
 
 // ---------- course card ----------
 function CourseCard({ course, picked, finished, problem, prereqIssues, dragging, highlight, spanning, onPointerDown, onHover, onPick }) {
@@ -139,13 +18,14 @@ function CourseCard({ course, picked, finished, problem, prereqIssues, dragging,
   if (course.dashed) classes.push('is-dashed')
   if (course.portfolio) classes.push('is-portfolio')
   if (course.wide) classes.push('is-wide')
+  if (course.gradient) classes.push('is-gradient')
   if (spanning) classes.push('is-spanning')
   if (finished) classes.push('is-finished')
   if (problem) classes.push('is-unavailable')
   if (dragging) classes.push('is-dragging')
   if (highlight) classes.push('is-highlight')
   const code = picked ?? course.code ?? course.id
-  const title = picked ? calendar[picked]?.title ?? course.title : course.title
+  const title = picked ? courseTitle(picked) : course.title
   const noteRef = course.note?.match(/^Note \((\w)\)/)
   return (
     <div
@@ -196,10 +76,10 @@ function CourseCard({ course, picked, finished, problem, prereqIssues, dragging,
 }
 
 // ---------- elective picker ----------
-function ElectivePicker({ slot, x, y, current, taken, onChoose, onClose }) {
+function ElectivePicker({ prog, slot, x, y, current, taken, onChoose, onClose }) {
   const [query, setQuery] = useState('')
   const ref = useRef(null)
-  const options = useMemo(() => electiveOptions(slot.pick, calendar), [slot.pick])
+  const options = useMemo(() => electiveOptions(slot.pick, prog), [slot.pick, prog])
 
   useEffect(() => {
     const away = (e) => {
@@ -215,15 +95,15 @@ function ElectivePicker({ slot, x, y, current, taken, onChoose, onClose }) {
   }, [onClose])
 
   const q = query.trim().toLowerCase()
-  const shown = options.filter((code) => !q || `${code} ${calendar[code].title}`.toLowerCase().includes(q))
+  const shown = options.filter((o) => !q || `${o.code} ${o.title}`.toLowerCase().includes(q))
 
   return (
     <div className="pl-picker" ref={ref} style={{ left: x, top: y }} role="dialog" aria-label={`Choose ${slot.title}`}>
       <div className="pl-picker-head">
         <strong>{slot.title}</strong>
-        <span>{slot.pick === 'ENG' ? 'SYSC / ELEC 3000+ or MECH 4503' : 'Note (b) options'}</span>
+        <span>{electiveHint(slot.pick)}</span>
       </div>
-      {slot.pick === 'ENG' ? (
+      {options.length > 8 ? (
         <input
           className="pl-picker-search"
           type="search"
@@ -234,8 +114,7 @@ function ElectivePicker({ slot, x, y, current, taken, onChoose, onClose }) {
         />
       ) : null}
       <ul className="pl-picker-list">
-        {shown.map((code) => {
-          const seasons = offerings.courses[code]?.seasons
+        {shown.map(({ code, title, seasons }) => {
           const used = taken.has(code)
           return (
             <li key={code}>
@@ -244,10 +123,10 @@ function ElectivePicker({ slot, x, y, current, taken, onChoose, onClose }) {
                 className={code === current ? 'is-current' : ''}
                 disabled={used}
                 onClick={() => onChoose(code)}
-                title={used ? 'Already chosen for another elective' : calendar[code].prerequisites || undefined}
+                title={used ? 'Already chosen for another elective' : calendar[code]?.prerequisites || undefined}
               >
                 <span className="pl-picker-code">{code}</span>
-                <span className="pl-picker-title">{calendar[code].title}</span>
+                <span className="pl-picker-title">{title}</span>
                 <span className="pl-picker-seasons">
                   {seasons ? seasons.join(' ') : '—'}
                 </span>
@@ -267,8 +146,8 @@ function ElectivePicker({ slot, x, y, current, taken, onChoose, onClose }) {
 }
 
 // ---------- page ----------
-export default function PlannerPage() {
-  const [state, setState] = useState(initialState)
+function Planner({ prog, coopOn, onCoopChange, onProgramChange }) {
+  const [state, setState] = useState(() => initialState(prog, coopOn))
   const [hover, setHover] = useState(null)
   const [drag, setDrag] = useState(null) // { id, x, y, ox, oy, w }
   const [dropAt, setDropAt] = useState(null) // { term, index }
@@ -276,17 +155,18 @@ export default function PlannerPage() {
   const [boardSize, setBoardSize] = useState({ w: 0, h: 0 })
   const boardRef = useRef(null)
   const dragRef = useRef(null)
+  const dropRef = useRef(null) // last drop target shown to the user
 
   const { coop, pattern, extraYears, columns, arrows } = state
   const picks = state.picks
   const finished = useMemo(() => new Set(state.finished), [state.finished])
   const expanded = useMemo(() => new Set(state.expanded), [state.expanded])
-  const terms = useMemo(() => buildTerms({ coop, pattern, extraYears }), [coop, pattern, extraYears])
+  const terms = useMemo(() => buildTerms({ coop, pattern, extraYears }, prog), [coop, pattern, extraYears, prog])
   const termById = useMemo(() => Object.fromEntries(terms.map((t) => [t.id, t])), [terms])
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
-  }, [state])
+    localStorage.setItem(storageKey(prog.id, state.coop), JSON.stringify(state))
+  }, [state, prog.id])
 
   const termIndexOf = useMemo(() => {
     const m = {}
@@ -298,12 +178,12 @@ export default function PlannerPage() {
     const s = {}
     for (const t of terms) {
       for (const id of columns[t.id] ?? []) {
-        const c = COURSE_BY_ID[id]
+        const c = prog.byId[id]
         s[id] = { problem: placementProblem(c, t, picks), prereq: prereqProblems(c, termIndexOf[id], termIndexOf) }
       }
     }
     return s
-  }, [terms, columns, termIndexOf, picks])
+  }, [terms, columns, termIndexOf, picks, prog.byId])
 
   // ---- mutations
   const update = (fn) => setState((s) => ({ ...s, ...fn(s) }))
@@ -338,32 +218,16 @@ export default function PlannerPage() {
     }))
 
   const moveCourse = useCallback((id, toTerm, index) => {
-    setState((s) => {
-      const cols = Object.fromEntries(Object.entries(s.columns).map(([k, v]) => [k, v.slice()]))
-      let from = null
-      let fromIdx = -1
-      for (const [k, v] of Object.entries(cols)) {
-        const i = v.indexOf(id)
-        if (i >= 0) {
-          from = k
-          fromIdx = i
-          v.splice(i, 1)
-        }
-      }
-      let at = index
-      if (from === toTerm && fromIdx < index) at -= 1
-      cols[toTerm].splice(Math.max(0, Math.min(at, cols[toTerm].length)), 0, id)
-      // A two-term course (the capstone) always sits at the top so it can span into the next lane.
-      for (const list of Object.values(cols)) list.sort((a, b) => !!COURSE_BY_ID[b].wide - !!COURSE_BY_ID[a].wide)
-      return { ...s, columns: cols }
-    })
-  }, [])
+    setState((s) => ({ ...s, columns: moveInColumns(s.columns, id, toTerm, index, prog.byId) }))
+  }, [prog.byId])
 
-  const setCoop = (on, pat = pattern) =>
+  // Switching co-op on/off loads a separate saved plan (see PlannerPage); changing the
+  // admission sequence within co-op keeps courses in the same nth study term.
+  const setPattern = (pat) =>
     update((s) => {
-      const next = { coop: on, pattern: pat, extraYears: s.extraYears }
-      const oldTerms = buildTerms(s)
-      const newTerms = buildTerms(next)
+      const next = { coop: s.coop, pattern: pat, extraYears: s.extraYears }
+      const oldTerms = buildTerms(s, prog)
+      const newTerms = buildTerms(next, prog)
       return { ...next, columns: remapColumns(s.columns, oldTerms, newTerms) }
     })
 
@@ -374,7 +238,7 @@ export default function PlannerPage() {
     update((s) => {
       const next = { ...s, extraYears: s.extraYears + 1 }
       const cols = { ...s.columns }
-      for (const t of buildTerms(next)) cols[t.id] ??= []
+      for (const t of buildTerms(next, prog)) cols[t.id] ??= []
       return { extraYears: next.extraYears, columns: cols }
     })
 
@@ -389,12 +253,13 @@ export default function PlannerPage() {
   const reset = () => {
     if (!window.confirm('Reset the planner to the default program map? Finished marks and elective choices will be cleared.')) return
     const base = { coop, pattern, extraYears: 0 }
-    setState({ ...base, columns: defaultColumns(buildTerms(base)), finished: [], expanded: [], picks: {}, arrows })
+    setState({ ...base, columns: defaultColumns(buildTerms(base, prog), prog), finished: [], expanded: [], picks: {}, arrows })
   }
 
   // ---- drag & drop (pointer events: works with mouse, pen and touch)
+  // `dragId` is passed in (not read from dragRef) because pointerup clears dragRef first.
   const computeDrop = useCallback(
-    (x, y) => {
+    (x, y, dragId) => {
       const el = document.elementFromPoint(x, y)
       if (!el) return null
       // A closed summer is not a drop target: open it with ▼ first.
@@ -402,7 +267,7 @@ export default function PlannerPage() {
       const col = el.closest('[data-term]')
       if (!col) return null
       const termId = col.dataset.term
-      const cards = [...col.querySelectorAll('[data-card]')].filter((n) => n.dataset.card !== dragRef.current?.id)
+      const cards = [...col.querySelectorAll('[data-card]')].filter((n) => n.dataset.card !== dragId)
       let index = cards.length
       for (let i = 0; i < cards.length; i++) {
         const r = cards[i].getBoundingClientRect()
@@ -413,7 +278,7 @@ export default function PlannerPage() {
       }
       // index among the non-dragged cards -> index in the real column
       const list = columns[termId] ?? []
-      const others = list.filter((id) => id !== dragRef.current?.id)
+      const others = list.filter((id) => id !== dragId)
       const beforeId = others[index]
       const real = beforeId === undefined ? list.length : list.indexOf(beforeId)
       return { term: termId, index: real, visual: index }
@@ -442,7 +307,8 @@ export default function PlannerPage() {
       }
       e.preventDefault()
       setDrag({ id: d.id, x: e.clientX - d.ox, y: e.clientY - d.oy, w: d.w })
-      setDropAt(computeDrop(e.clientX, e.clientY))
+      dropRef.current = computeDrop(e.clientX, e.clientY, d.id)
+      setDropAt(dropRef.current)
       // edge auto-scroll for the horizontal board
       const b = boardRef.current
       if (b) {
@@ -451,23 +317,28 @@ export default function PlannerPage() {
         else if (e.clientX < r.left + 60) b.scrollLeft -= 14
       }
     }
-    const up = (e) => {
+    const up = () => {
       const d = dragRef.current
       dragRef.current = null
       document.body.classList.remove('pl-no-select')
       if (!d) return
       if (!d.active) {
-        if (COURSE_BY_ID[d.id].pick && !picks[d.id]) openPicker(d.id, document.querySelector(`[data-card="${d.id}"]`))
+        if (prog.byId[d.id].pick && !picks[d.id]) openPicker(d.id, document.querySelector(`[data-card="${d.id}"]`))
         else toggleFinished(d.id)
         return
       }
-      const target = computeDrop(e.clientX, e.clientY)
+      // Land exactly where the drop line was showing: recomputing here would measure a
+      // layout already shifted by the drop line and can be off by one near a card's middle.
+      const target = dropRef.current
+      dropRef.current = null
       if (target) moveCourse(d.id, target.term, target.index)
       setDrag(null)
       setDropAt(null)
     }
     const cancel = () => {
       dragRef.current = null
+      dropRef.current = null
+      document.body.classList.remove('pl-no-select')
       setDrag(null)
       setDropAt(null)
     }
@@ -493,7 +364,7 @@ export default function PlannerPage() {
       rect[n.dataset.card] = { l: r.left - base.left, r: r.right - base.left, t: r.top - base.top, b: r.bottom - base.top, w: r.width, h: r.height }
     })
     const out = []
-    for (const c of COURSES) {
+    for (const c of prog.courses) {
       const to = rect[c.id]
       if (!to) continue
       const add = (groups, concurrent) => {
@@ -510,7 +381,7 @@ export default function PlannerPage() {
     }
     setEdges(out)
     setBoardSize({ w: inner.scrollWidth, h: inner.scrollHeight })
-  }, [])
+  }, [prog.courses])
 
   useLayoutEffect(() => {
     recomputeEdges()
@@ -558,8 +429,8 @@ export default function PlannerPage() {
   }
 
   // ---- totals
-  const totalCredits = COURSES.reduce((n, c) => n + creditsOf(c), 0)
-  const doneCredits = COURSES.filter((c) => finished.has(c.id)).reduce((n, c) => n + creditsOf(c), 0)
+  const totalCredits = prog.courses.reduce((n, c) => n + creditsOf(c), 0)
+  const doneCredits = prog.courses.filter((c) => finished.has(c.id)).reduce((n, c) => n + creditsOf(c), 0)
   const unavailableCount = Object.values(status).filter((s) => s.problem).length
   const prereqCount = Object.values(status).filter((s) => s.prereq.length).length
 
@@ -579,13 +450,13 @@ export default function PlannerPage() {
     const prev = terms[ti - 1]
     const spansNext = isOpen(next)
     const prevWide =
-      isOpen(prev) && (columns[prev.id] ?? []).some((id) => COURSE_BY_ID[id].wide && !(drag && drag.id === id))
-    const credits = ids.reduce((n, id) => n + creditsOf(COURSE_BY_ID[id]), 0)
+      isOpen(prev) && (columns[prev.id] ?? []).some((id) => prog.byId[id].wide && !(drag && drag.id === id))
+    const credits = ids.reduce((n, id) => n + creditsOf(prog.byId[id]), 0)
     const isSummer = t.season === 'S'
     const showDrop = dropAt && dropAt.term === t.id
     const visible = ids.filter((id) => !(drag && drag.id === id))
     const nodes = visible.map((id) => {
-      const c = COURSE_BY_ID[id]
+      const c = prog.byId[id]
       return (
         <CourseCard
           key={id}
@@ -645,14 +516,14 @@ export default function PlannerPage() {
     )
   }
 
-  const hovered = hover ? COURSE_BY_ID[hover] : null
+  const hovered = hover ? prog.byId[hover] : null
   const hoveredInfo = hovered && {
     seasons: offeredSeasons(hovered, picks),
     cal: calendar[scheduleCode(hovered, picks) ?? hovered.id],
     st: status[hovered.id],
   }
 
-  const dragCourse = drag ? COURSE_BY_ID[drag.id] : null
+  const dragCourse = drag ? prog.byId[drag.id] : null
   const scrapedTerms = Object.values(offerings.terms)
 
   return (
@@ -674,8 +545,18 @@ export default function PlannerPage() {
         <div className="pl-wrap">
           <div className="pl-titlebar">
             <div>
-              <p className="pl-eyebrow">Carleton University · Catalog year 2025-26</p>
-              <h1>Computer Systems Engineering Degree Planner</h1>
+              <p className="pl-eyebrow">Carleton University · Catalog year {prog.catalog.slice(0, 4)}-{+prog.catalog.slice(2, 4) + 1}</p>
+              <h1>Engineering Course Planner</h1>
+              <label className="pl-program">
+                <span>Program</span>
+                <select value={prog.id} onChange={(e) => onProgramChange(e.target.value)}>
+                  {Object.values(PROGRAMS).map((p) => (
+                    <option key={p.id} value={p.id}>
+                      {p.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
               <p className="pl-sub">
                 Click a course to mark it finished. Drag to move it between terms. A red box means the course isn't
                 offered that term. Open a summer with the ▼ in the gap after each Winter.
@@ -691,7 +572,7 @@ export default function PlannerPage() {
                 <div style={{ width: `${(doneCredits / totalCredits) * 100}%` }} />
               </div>
               <div className="pl-progress-meta">
-                {finished.size} of {COURSES.length} finished
+                {finished.size} of {prog.courses.length} finished
                 {unavailableCount ? <span className="pl-bad"> · {unavailableCount} not offered</span> : null}
                 {prereqCount ? <span className="pl-warnc"> · {prereqCount} prereq issues</span> : null}
               </div>
@@ -700,15 +581,15 @@ export default function PlannerPage() {
 
           <div className="pl-toolbar">
             <label className="pl-switch">
-              <input type="checkbox" checked={coop} onChange={(e) => setCoop(e.target.checked)} />
+              <input type="checkbox" checked={coop} onChange={(e) => onCoopChange(e.target.checked)} />
               <span className="pl-switch-track" aria-hidden="true" />
               Co-op
             </label>
             {coop ? (
               <label className="pl-select">
                 Sequence
-                <select value={pattern} onChange={(e) => setCoop(true, e.target.value)}>
-                  {Object.entries(COOP_PATTERNS).map(([k, p]) => (
+                <select value={pattern} onChange={(e) => setPattern(e.target.value)}>
+                  {Object.entries(prog.coop).map(([k, p]) => (
                     <option key={k} value={k}>
                       {p.label}
                     </option>
@@ -752,7 +633,7 @@ export default function PlannerPage() {
                   {edges.map((e) => {
                     const on = !!related && (e.from === hover || e.to === hover)
                     if (!arrows && !on) return null
-                    const toEnd = termIndexOf[e.to] + (COURSE_BY_ID[e.to].wide && e.concurrent ? 1 : 0)
+                    const toEnd = termIndexOf[e.to] + (prog.byId[e.to].wide && e.concurrent ? 1 : 0)
                     const bad = termIndexOf[e.from] > toEnd || (!e.concurrent && termIndexOf[e.from] === termIndexOf[e.to])
                     return (
                       <path
@@ -836,7 +717,8 @@ export default function PlannerPage() {
 
       {picker ? (
         <ElectivePicker
-          slot={COURSE_BY_ID[picker.slot]}
+          prog={prog}
+          slot={prog.byId[picker.slot]}
           x={picker.x}
           y={picker.y}
           current={picks[picker.slot]}
@@ -864,5 +746,29 @@ export default function PlannerPage() {
         </div>
       ) : null}
     </div>
+  )
+}
+
+export default function PlannerPage() {
+  const [progId, setProgId] = useState(() => {
+    const saved = localStorage.getItem(PROGRAM_KEY)
+    return PROGRAMS[saved] ? saved : DEFAULT_PROGRAM
+  })
+  const [coop, setCoop] = useState(() => localStorage.getItem(`${PROGRAM_KEY}-coop`) === '1')
+
+  useEffect(() => {
+    localStorage.setItem(PROGRAM_KEY, progId)
+    localStorage.setItem(`${PROGRAM_KEY}-coop`, coop ? '1' : '0')
+  }, [progId, coop])
+
+  // Each program + co-op mode is its own plan: remount so it loads its own saved state.
+  return (
+    <Planner
+      key={`${progId}-${coop}`}
+      prog={PROGRAMS[progId]}
+      coopOn={coop}
+      onCoopChange={setCoop}
+      onProgramChange={setProgId}
+    />
   )
 }
