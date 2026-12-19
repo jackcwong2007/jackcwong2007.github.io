@@ -1,9 +1,11 @@
-import { useEffect, useState } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { lazy, Suspense, useEffect, useState } from 'react'
+import { Routes, Route, Link } from 'react-router-dom'
 import './App.css'
 import Slideshow from './Slideshow.jsx'
 import ResumePage from './ResumePage.jsx'
 import WorkflowPage from './WorkflowPage.jsx'
+
+const PlannerPage = lazy(() => import('./planner/PlannerPage.jsx'))
 
 // One caption per image in public/slideshow/, in the same (filename) order.
 const slideshowCaptions = [
@@ -87,6 +89,11 @@ function Home({ experience, projects }) {
                 >
                   Projects
                 </button>
+              </li>
+              <li>
+                <Link to="/planner" className="nav-item">
+                  Course Planner
+                </Link>
               </li>
               <li>
                 <a
@@ -348,6 +355,14 @@ function App() {
       />
       <Route path="/view-pdf" element={<ResumePage />} />
       <Route path="/workflow" element={<WorkflowPage />} />
+      <Route
+        path="/planner"
+        element={
+          <Suspense fallback={null}>
+            <PlannerPage />
+          </Suspense>
+        }
+      />
     </Routes>
   )
 }

@@ -1,0 +1,3278 @@
+{
+ "source": "https://central.carleton.ca/prod/bwysched.p_select_term?wsea_code=EXT",
+ "terms": {
+  "202620": {
+   "label": "Summer 2026 (May-August)",
+   "season": "S",
+   "scraped": "2026-12-18",
+   "courses": [
+    "BIOL 1010",
+    "BIOL 3605",
+    "BIOL 3606",
+    "BIOL 3901",
+    "BIOL 4901",
+    "BIOL 4907",
+    "BIOL 4908",
+    "CCDP 2100",
+    "CHEM 1001",
+    "CHEM 1002",
+    "CHEM 1101",
+    "CHEM 2203",
+    "CHEM 2207",
+    "CHEM 2400",
+    "CHEM 4907",
+    "CHEM 4908",
+    "COMP 1006",
+    "COMP 1406",
+    "COMP 1910",
+    "COMP 1911",
+    "COMP 2402",
+    "COMP 2910",
+    "COMP 2911",
+    "COMP 3910",
+    "COMP 3911",
+    "COMP 4901",
+    "COMP 4905",
+    "COMP 4910",
+    "COMP 4911",
+    "ECOR 1031",
+    "ECOR 1032",
+    "ECOR 1033",
+    "ECOR 1034",
+    "ECOR 1056",
+    "ECOR 1057",
+    "ECOR 2050",
+    "ECOR 2995",
+    "ECOR 3800",
+    "ECOR 4995",
+    "ELEC 2501",
+    "ELEC 2507",
+    "ELEC 3509",
+    "ELEC 3909",
+    "MATH 1005",
+    "MATH 1007",
+    "MATH 1104",
+    "MATH 1107",
+    "MATH 1800",
+    "MATH 2004",
+    "MATH 2007",
+    "MATH 2008",
+    "MATH 2107",
+    "MATH 2108",
+    "MATH 3101",
+    "MATH 3107",
+    "MATH 3705",
+    "MATH 4905",
+    "PHYS 1004",
+    "PHYS 1007",
+    "PHYS 1008",
+    "PHYS 1107",
+    "PHYS 1108",
+    "PHYS 1901",
+    "PHYS 1902",
+    "PHYS 1905",
+    "PHYS 2903",
+    "SYSC 1006",
+    "SYSC 2004",
+    "SYSC 2100",
+    "SYSC 2320",
+    "SYSC 3006",
+    "SYSC 3501",
+    "SYSC 4918"
+   ]
+  },
+  "202630": {
+   "label": "Fall 2026 (September-December)",
+   "season": "F",
+   "scraped": "2026-12-18",
+   "courses": [
+    "BIOL 1010",
+    "BIOL 1103",
+    "BIOL 1105",
+    "BIOL 1902",
+    "BIOL 2002",
+    "BIOL 2005",
+    "BIOL 2200",
+    "BIOL 2301",
+    "BIOL 2600",
+    "BIOL 3004",
+    "BIOL 3102",
+    "BIOL 3104",
+    "BIOL 3112",
+    "BIOL 3201",
+    "BIOL 3301",
+    "BIOL 3303",
+    "BIOL 3305",
+    "BIOL 3306",
+    "BIOL 3604",
+    "BIOL 3605",
+    "BIOL 3606",
+    "BIOL 3611",
+    "BIOL 3801",
+    "BIOL 3901",
+    "BIOL 4103",
+    "BIOL 4106",
+    "BIOL 4203",
+    "BIOL 4207",
+    "BIOL 4209",
+    "BIOL 4300",
+    "BIOL 4502",
+    "BIOL 4503",
+    "BIOL 4901",
+    "BIOL 4902",
+    "BIOL 4905",
+    "BIOL 4907",
+    "BIOL 4908",
+    "CCDP 2004",
+    "CCDP 2100",
+    "CCDP 3003",
+    "CCDP 3006",
+    "CHEM 1001",
+    "CHEM 1003",
+    "CHEM 1011",
+    "CHEM 1101",
+    "CHEM 2103",
+    "CHEM 2203",
+    "CHEM 2207",
+    "CHEM 2302",
+    "CHEM 2400",
+    "CHEM 3101",
+    "CHEM 3201",
+    "CHEM 3305",
+    "CHEM 3400",
+    "CHEM 3503",
+    "CHEM 3507",
+    "CHEM 3800",
+    "CHEM 4103",
+    "CHEM 4207",
+    "CHEM 4401",
+    "CHEM 4907",
+    "CHEM 4908",
+    "COMP 1005",
+    "COMP 1006",
+    "COMP 1008",
+    "COMP 1405",
+    "COMP 1406",
+    "COMP 1805",
+    "COMP 1910",
+    "COMP 1911",
+    "COMP 2108",
+    "COMP 2109",
+    "COMP 2401",
+    "COMP 2402",
+    "COMP 2404",
+    "COMP 2406",
+    "COMP 2804",
+    "COMP 2910",
+    "COMP 2911",
+    "COMP 3000",
+    "COMP 3004",
+    "COMP 3005",
+    "COMP 3007",
+    "COMP 3008",
+    "COMP 3105",
+    "COMP 3106",
+    "COMP 3203",
+    "COMP 3501",
+    "COMP 3804",
+    "COMP 3805",
+    "COMP 3910",
+    "COMP 3911",
+    "COMP 4001",
+    "COMP 4004",
+    "COMP 4102",
+    "COMP 4108",
+    "COMP 4114",
+    "COMP 4116",
+    "COMP 4701",
+    "COMP 4801",
+    "COMP 4804",
+    "COMP 4805",
+    "COMP 4900",
+    "COMP 4905",
+    "COMP 4906",
+    "COMP 4910",
+    "COMP 4911",
+    "ECOR 1031",
+    "ECOR 1032",
+    "ECOR 1033",
+    "ECOR 1034",
+    "ECOR 1055",
+    "ECOR 1057",
+    "ECOR 2050",
+    "ECOR 2995",
+    "ECOR 3800",
+    "ECOR 4995",
+    "ELEC 2501",
+    "ELEC 2607",
+    "ELEC 3105",
+    "ELEC 3500",
+    "ELEC 3508",
+    "ELEC 3509",
+    "ELEC 3602",
+    "ELEC 3908",
+    "ELEC 3909",
+    "ELEC 4502",
+    "ELEC 4503",
+    "ELEC 4601",
+    "ELEC 4602",
+    "ELEC 4609",
+    "ELEC 4704",
+    "ELEC 4706",
+    "ELEC 4708",
+    "ELEC 4709",
+    "ELEC 4907",
+    "ELEC 4908",
+    "MATH 0005",
+    "MATH 1004",
+    "MATH 1005",
+    "MATH 1007",
+    "MATH 1009",
+    "MATH 1052",
+    "MATH 1104",
+    "MATH 1107",
+    "MATH 1152",
+    "MATH 1800",
+    "MATH 2001",
+    "MATH 2004",
+    "MATH 2007",
+    "MATH 2008",
+    "MATH 2100",
+    "MATH 2107",
+    "MATH 2404",
+    "MATH 2454",
+    "MATH 3001",
+    "MATH 3007",
+    "MATH 3057",
+    "MATH 3106",
+    "MATH 3705",
+    "MATH 3801",
+    "MATH 3804",
+    "MATH 3806",
+    "MATH 3825",
+    "MATH 3855",
+    "MATH 4007",
+    "MATH 4708",
+    "MATH 4805",
+    "MATH 4821",
+    "MATH 4905",
+    "MATH 4907",
+    "MECH 3310",
+    "MECH 4003",
+    "MECH 4006",
+    "MECH 4103",
+    "MECH 4104",
+    "MECH 4210",
+    "MECH 4406",
+    "MECH 4407",
+    "MECH 4503",
+    "MECH 4806",
+    "PHYS 1001",
+    "PHYS 1003",
+    "PHYS 1004",
+    "PHYS 1007",
+    "PHYS 1107",
+    "PHYS 1901",
+    "PHYS 1905",
+    "PHYS 2007",
+    "PHYS 2212",
+    "PHYS 2801",
+    "PHYS 3007",
+    "PHYS 3009",
+    "PHYS 3308",
+    "PHYS 3701",
+    "PHYS 3802",
+    "PHYS 4008",
+    "PHYS 4203",
+    "PHYS 4705",
+    "PHYS 4707",
+    "PHYS 4807",
+    "PHYS 4907",
+    "PHYS 4909",
+    "SYSC 1006",
+    "SYSC 2004",
+    "SYSC 2100",
+    "SYSC 2310",
+    "SYSC 3020",
+    "SYSC 3110",
+    "SYSC 3120",
+    "SYSC 3203",
+    "SYSC 3310",
+    "SYSC 3600",
+    "SYSC 3610",
+    "SYSC 4001",
+    "SYSC 4005",
+    "SYSC 4101",
+    "SYSC 4203",
+    "SYSC 4310",
+    "SYSC 4405",
+    "SYSC 4505",
+    "SYSC 4602",
+    "SYSC 4604",
+    "SYSC 4701",
+    "SYSC 4805",
+    "SYSC 4806",
+    "SYSC 4810",
+    "SYSC 4907",
+    "SYSC 4918"
+   ]
+  },
+  "202710": {
+   "label": "Winter 2027 (January-April)",
+   "season": "W",
+   "scraped": "2026-12-18",
+   "courses": [
+    "BIOL 1104",
+    "BIOL 1902",
+    "BIOL 2001",
+    "BIOL 2104",
+    "BIOL 2107",
+    "BIOL 2200",
+    "BIOL 2201",
+    "BIOL 2303",
+    "BIOL 3008",
+    "BIOL 3110",
+    "BIOL 3111",
+    "BIOL 3202",
+    "BIOL 3205",
+    "BIOL 3307",
+    "BIOL 3605",
+    "BIOL 3606",
+    "BIOL 3802",
+    "BIOL 3804",
+    "BIOL 3901",
+    "BIOL 4109",
+    "BIOL 4201",
+    "BIOL 4206",
+    "BIOL 4301",
+    "BIOL 4304",
+    "BIOL 4309",
+    "BIOL 4602",
+    "BIOL 4604",
+    "BIOL 4901",
+    "BIOL 4902",
+    "BIOL 4905",
+    "BIOL 4907",
+    "BIOL 4908",
+    "CCDP 2100",
+    "CCDP 3008",
+    "CHEM 1002",
+    "CHEM 1004",
+    "CHEM 1012",
+    "CHEM 1101",
+    "CHEM 2104",
+    "CHEM 2204",
+    "CHEM 2208",
+    "CHEM 2303",
+    "CHEM 2400",
+    "CHEM 2501",
+    "CHEM 2800",
+    "CHEM 3102",
+    "CHEM 3107",
+    "CHEM 3205",
+    "CHEM 3305",
+    "CHEM 3400",
+    "CHEM 3701",
+    "CHEM 4304",
+    "CHEM 4305",
+    "CHEM 4502",
+    "CHEM 4907",
+    "CHEM 4908",
+    "COMP 1005",
+    "COMP 1006",
+    "COMP 1405",
+    "COMP 1406",
+    "COMP 1501",
+    "COMP 1805",
+    "COMP 1910",
+    "COMP 1911",
+    "COMP 2108",
+    "COMP 2109",
+    "COMP 2401",
+    "COMP 2402",
+    "COMP 2404",
+    "COMP 2406",
+    "COMP 2501",
+    "COMP 2801",
+    "COMP 2804",
+    "COMP 2910",
+    "COMP 2911",
+    "COMP 3000",
+    "COMP 3002",
+    "COMP 3004",
+    "COMP 3005",
+    "COMP 3007",
+    "COMP 3008",
+    "COMP 3203",
+    "COMP 3803",
+    "COMP 3804",
+    "COMP 3910",
+    "COMP 3911",
+    "COMP 4000",
+    "COMP 4010",
+    "COMP 4107",
+    "COMP 4108",
+    "COMP 4203",
+    "COMP 4501",
+    "COMP 4509",
+    "COMP 4601",
+    "COMP 4602",
+    "COMP 4900",
+    "COMP 4905",
+    "COMP 4906",
+    "COMP 4910",
+    "COMP 4911",
+    "ECOR 1031",
+    "ECOR 1032",
+    "ECOR 1033",
+    "ECOR 1034",
+    "ECOR 1056",
+    "ECOR 2050",
+    "ECOR 2995",
+    "ECOR 3800",
+    "ECOR 4995",
+    "ELEC 2507",
+    "ELEC 2602",
+    "ELEC 2607",
+    "ELEC 3105",
+    "ELEC 3500",
+    "ELEC 3605",
+    "ELEC 3907",
+    "ELEC 3908",
+    "ELEC 3909",
+    "ELEC 4505",
+    "ELEC 4506",
+    "ELEC 4509",
+    "ELEC 4600",
+    "ELEC 4700",
+    "ELEC 4702",
+    "ELEC 4703",
+    "ELEC 4707",
+    "ELEC 4906",
+    "ELEC 4907",
+    "ELEC 4908",
+    "MATH 0006",
+    "MATH 1004",
+    "MATH 1005",
+    "MATH 1007",
+    "MATH 1009",
+    "MATH 1104",
+    "MATH 1107",
+    "MATH 2002",
+    "MATH 2004",
+    "MATH 2007",
+    "MATH 2008",
+    "MATH 2052",
+    "MATH 2100",
+    "MATH 2107",
+    "MATH 2108",
+    "MATH 2152",
+    "MATH 3003",
+    "MATH 3101",
+    "MATH 3107",
+    "MATH 3158",
+    "MATH 3702",
+    "MATH 3705",
+    "MATH 3800",
+    "MATH 3802",
+    "MATH 3804",
+    "MATH 3808",
+    "MATH 4106",
+    "MATH 4206",
+    "MATH 4802",
+    "MATH 4807",
+    "MATH 4905",
+    "MECH 3002",
+    "MECH 3700",
+    "MECH 3710",
+    "MECH 4007",
+    "MECH 4013",
+    "MECH 4105",
+    "MECH 4406",
+    "MECH 4408",
+    "MECH 4503",
+    "MECH 4806",
+    "PHYS 1002",
+    "PHYS 1004",
+    "PHYS 1008",
+    "PHYS 1108",
+    "PHYS 1902",
+    "PHYS 2004",
+    "PHYS 2203",
+    "PHYS 2305",
+    "PHYS 2605",
+    "PHYS 2903",
+    "PHYS 3606",
+    "PHYS 3608",
+    "PHYS 3807",
+    "PHYS 4007",
+    "PHYS 4201",
+    "PHYS 4409",
+    "PHYS 4602",
+    "PHYS 4708",
+    "PHYS 4908",
+    "PHYS 4909",
+    "SYSC 1006",
+    "SYSC 2004",
+    "SYSC 2010",
+    "SYSC 2100",
+    "SYSC 2310",
+    "SYSC 2320",
+    "SYSC 2510",
+    "SYSC 3006",
+    "SYSC 3010",
+    "SYSC 3101",
+    "SYSC 3110",
+    "SYSC 3200",
+    "SYSC 3303",
+    "SYSC 3313",
+    "SYSC 3320",
+    "SYSC 3501",
+    "SYSC 3503",
+    "SYSC 3600",
+    "SYSC 4106",
+    "SYSC 4111",
+    "SYSC 4120",
+    "SYSC 4130",
+    "SYSC 4201",
+    "SYSC 4202",
+    "SYSC 4205",
+    "SYSC 4206",
+    "SYSC 4320",
+    "SYSC 4415",
+    "SYSC 4416",
+    "SYSC 4502",
+    "SYSC 4504",
+    "SYSC 4607",
+    "SYSC 4700",
+    "SYSC 4906",
+    "SYSC 4907"
+   ]
+  }
+ },
+ "courses": {
+  "BIOL 1010": {
+   "title": "Biotechnology and Society",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "BIOL 1103": {
+   "title": "Foundations of Biology I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 1104": {
+   "title": "Foundations of Biology II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 1105": {
+   "title": "Biological Data",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 1902": {
+   "title": "Natural History",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "BIOL 2001": {
+   "title": "Animals: Form and Function",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 2002": {
+   "title": "Plants: Form and Function",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 2005": {
+   "title": "Human Biology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 2104": {
+   "title": "Introductory Genetics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 2107": {
+   "title": "Fundamentals of Genetics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 2200": {
+   "title": "Cellular Biochemistry",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "BIOL 2201": {
+   "title": "Cell Biology and Biochemistry",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 2301": {
+   "title": "Biotechnology I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 2303": {
+   "title": "Microbiology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 2600": {
+   "title": "Ecology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3004": {
+   "title": "Insect Diversity",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3008": {
+   "title": "Bioinformatics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3102": {
+   "title": "Mycology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3104": {
+   "title": "Molecular Genetics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3110": {
+   "title": "Origin of Life",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3111": {
+   "title": "Mammalian Paleo. & Evolution",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3112": {
+   "title": "Paleo. & Evol. of Lower Verteb",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3201": {
+   "title": "Cell Biology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3202": {
+   "title": "Principles of Develop Biology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3205": {
+   "title": "Plant Physiology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3301": {
+   "title": "Biotechnology II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3303": {
+   "title": "Experimental Microbiology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3305": {
+   "title": "Human & Comparative Physiology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3306": {
+   "title": "Human Anatomy and Physiology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3307": {
+   "title": "Adv Human Anatomy & Physiology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3604": {
+   "title": "Statistics for Biologists",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3605": {
+   "title": "Field Course I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "BIOL 3606": {
+   "title": "Field Course II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "BIOL 3611": {
+   "title": "Evolutionary Ecology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3801": {
+   "title": "Plants and Herbivores",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 3802": {
+   "title": "Animal Behaviour",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3804": {
+   "title": "Social Evolution",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 3901": {
+   "title": "Research Proposal",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "BIOL 4103": {
+   "title": "Population Genetics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4106": {
+   "title": "Advances in Molecular Biology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4109": {
+   "title": "Molecular Genetics Lab",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4201": {
+   "title": "Adv Cell Culture & Tissue Eng",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4203": {
+   "title": "Evolution of Sex",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4206": {
+   "title": "Human Genetics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4207": {
+   "title": "Adv Embryology & Developmental",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4209": {
+   "title": "Advanced Plant Physiology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4300": {
+   "title": "Applied Microbiology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4301": {
+   "title": "Biotechnology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4304": {
+   "title": "Forensic Biology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4309": {
+   "title": "Studies in Human Performance",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4502": {
+   "title": "Herpetology",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4503": {
+   "title": "Fish Ecology, Conservation &",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "BIOL 4602": {
+   "title": "Evolutionary applications",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4604": {
+   "title": "Landscape Ecology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "BIOL 4901": {
+   "title": "Directed Studies",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "BIOL 4902": {
+   "title": "Biophysical Techniques",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "BIOL 4905": {
+   "title": "Honours Workshop",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "BIOL 4907": {
+   "title": "Honours Essay",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "BIOL 4908": {
+   "title": "Honours Research Thesis",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CCDP 2004": {
+   "title": "Communication Skills for NET",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CCDP 2100": {
+   "title": "Communication Skills for B.Eng",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CCDP 3003": {
+   "title": "Communication Skills for IMD",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CCDP 3006": {
+   "title": "Communication Skills for IRM",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CCDP 3008": {
+   "title": "Communication Skills for OSS",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 1001": {
+   "title": "General Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "CHEM 1002": {
+   "title": "General Chemistry II",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "CHEM 1003": {
+   "title": "Chem of Food, Health & Drugs",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 1004": {
+   "title": "Drugs and the Human Body",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 1011": {
+   "title": "Enriched General Chemistry 1",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 1012": {
+   "title": "Enriched General Chemistry 2",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 1101": {
+   "title": "Chemistry for Engineers",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CHEM 2103": {
+   "title": "Physical Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 2104": {
+   "title": "Physical Chemistry II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 2203": {
+   "title": "Organic Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "CHEM 2204": {
+   "title": "Organic Chemistry II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 2207": {
+   "title": "Intro: Organic Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "CHEM 2208": {
+   "title": "Intro: Organic Chemistry II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 2302": {
+   "title": "Analytical Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 2303": {
+   "title": "Analytical Chemistry II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 2400": {
+   "title": "Independent Research I",
+   "credits": ".25",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CHEM 2501": {
+   "title": "Intro to Inorganic & Bioinorg",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 2800": {
+   "title": "Foundations Environmental Chem",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 3101": {
+   "title": "Quantum Chemistry",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 3102": {
+   "title": "Methods: Computational Chem",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 3107": {
+   "title": "Experimental Methods in Nanosc",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 3201": {
+   "title": "Structure Elucidation",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 3205": {
+   "title": "Experimental Organic Chemistry",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 3305": {
+   "title": "Adv Analytical Chem Laboratory",
+   "credits": ".25",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "CHEM 3400": {
+   "title": "Independent Research II",
+   "credits": ".25",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "CHEM 3503": {
+   "title": "Inorganic Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 3507": {
+   "title": "General Inorganic Chemistry I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 3701": {
+   "title": "Chemistry in Practice",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 3800": {
+   "title": "Environmental Pollutants",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 4103": {
+   "title": "Surface Chem & Nanostructures",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 4207": {
+   "title": "Bio-Organic Chemistry",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 4304": {
+   "title": "Adv. Applic Mass Spectrometry",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 4305": {
+   "title": "Environ Chem & Toxicology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 4401": {
+   "title": "Physical Biochem",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "CHEM 4502": {
+   "title": "Radiochemistry",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "CHEM 4907": {
+   "title": "Hons Essay Rsrch Proposal",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "CHEM 4908": {
+   "title": "Research Project and Seminar",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 1005": {
+   "title": "Introduc to Computer Science I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 1006": {
+   "title": "Introdu to Computer Science II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 1008": {
+   "title": "Math for Game Programmers",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 1405": {
+   "title": "Intro to Computer Science I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 1406": {
+   "title": "Intro to Computer Science II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 1501": {
+   "title": "Intro to Computer Game Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 1805": {
+   "title": "Discrete Structures I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 1910": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 1911": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 2108": {
+   "title": "Applied Crypto and Authentic",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 2109": {
+   "title": "Intro to Security and Privacy",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 2401": {
+   "title": "Intro to Systems Programming",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 2402": {
+   "title": "Abstract Data Types & Algorithms",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 2404": {
+   "title": "Intro to Software Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 2406": {
+   "title": "Fundamentals Web Applications",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 2501": {
+   "title": "Compter Game Design & Develop",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 2801": {
+   "title": "Introduction to Robotics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 2804": {
+   "title": "Discrete Structures II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 2910": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 2911": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 3000": {
+   "title": "Operating Systems",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3002": {
+   "title": "Compiler Construction",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 3004": {
+   "title": "Object-Oriented Software Engin",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3005": {
+   "title": "Database Management Systems",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3007": {
+   "title": "Programming Paradigms",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3008": {
+   "title": "Software Structures for UI",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3105": {
+   "title": "Intro to Machine Learning",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 3106": {
+   "title": "Intro to AI",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 3203": {
+   "title": "Principles of Computer Network",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3501": {
+   "title": "Foundations of Game Program",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 3803": {
+   "title": "Intro to Theory of Computation",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 3804": {
+   "title": "Design & Analy of Algorithms I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 3805": {
+   "title": "Discrete Struct & Appl (Hon.)",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 3910": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 3911": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 4000": {
+   "title": "Distributed Operating Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4001": {
+   "title": "Distributed Computing",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4004": {
+   "title": "Software Quality Assurance",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4010": {
+   "title": "Intr to Reinforcement Learning",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4102": {
+   "title": "Computer Vision",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4107": {
+   "title": "Neural Networks",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4108": {
+   "title": "Computer Systems Security",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 4114": {
+   "title": "Quantum Computing and Info",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4116": {
+   "title": "Multiagent Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4203": {
+   "title": "Wireless Networks & Security",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4501": {
+   "title": "Real-Time Games",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4509": {
+   "title": "Computer Graphics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4601": {
+   "title": "Mobile Multimedia",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4602": {
+   "title": "Social Networking",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "COMP 4701": {
+   "title": "Computing, Society, and Ethics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4801": {
+   "title": "Algorithms for Data/Web/Social",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4804": {
+   "title": "Design & Analysis of Algor II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4805": {
+   "title": "Theory of Automata",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "COMP 4900": {
+   "title": "Gen AI and Lrg Language Models",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 4901": {
+   "title": "Directed Studies",
+   "credits": ".5",
+   "seasons": [
+    "S"
+   ]
+  },
+  "COMP 4905": {
+   "title": "Honours Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 4906": {
+   "title": "Honours Thesis",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "COMP 4910": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "COMP 4911": {
+   "title": "Internship",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 1031": {
+   "title": "Programming & Data Management",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 1032": {
+   "title": "Circuits and Mechatronics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 1033": {
+   "title": "Statics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 1034": {
+   "title": "Dynamics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 1055": {
+   "title": "Eng. Disciplines I",
+   "credits": "0",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ECOR 1056": {
+   "title": "Eng. Disciplines II",
+   "credits": "0",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 1057": {
+   "title": "Engineering Profession",
+   "credits": "0",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "ECOR 2050": {
+   "title": "Design/Analysis of Experiments",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 2995": {
+   "title": "Engineering Portfolio",
+   "credits": "0",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 3800": {
+   "title": "Engineering Economics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ECOR 4995": {
+   "title": "Professional Practice",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ELEC 2501": {
+   "title": "Circuits and Signals",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "ELEC 2507": {
+   "title": "Electronics I",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "ELEC 2602": {
+   "title": "Electric Machines and Power",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 2607": {
+   "title": "Switching Circuits",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ELEC 3105": {
+   "title": "Electromagnetic Fields",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ELEC 3500": {
+   "title": "Digital Electronics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ELEC 3508": {
+   "title": "Power Electronics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 3509": {
+   "title": "Electronics II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "ELEC 3602": {
+   "title": "Electrical Power Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 3605": {
+   "title": "Electrical Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 3907": {
+   "title": "Engineering Project",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 3908": {
+   "title": "Physical Electronics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ELEC 3909": {
+   "title": "Electromagnetic Waves",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "ELEC 4502": {
+   "title": "Microwave Circuits",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4503": {
+   "title": "Radio Frequency Line & Antenna",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4505": {
+   "title": "Telecommunication Circuits",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4506": {
+   "title": "Computer-Aided Circuit Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4509": {
+   "title": "Communication Links",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4600": {
+   "title": "Radar and Navigation",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4601": {
+   "title": "Microprocessor Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4602": {
+   "title": "Electrical Power Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4609": {
+   "title": "Integr Circuit Design & Fab",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4700": {
+   "title": "Modelling of Integrated Device",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4702": {
+   "title": "Fiber Optic Communications",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4703": {
+   "title": "Solar Cells",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4704": {
+   "title": "Nanoscale Technology & Devices",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4706": {
+   "title": "Digital Integrated Electronics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4707": {
+   "title": "Analog Integrated Electronics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4708": {
+   "title": "Adv Digital Integr Circuit",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4709": {
+   "title": "Integrated Sensors",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "ELEC 4906": {
+   "title": "Spec Top: Elec & Comp Syst",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "ELEC 4907": {
+   "title": "Engineering Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "ELEC 4908": {
+   "title": "Engineering Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MATH 0005": {
+   "title": "Precalculus: Functions & Graph",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 0006": {
+   "title": "Precal: Trigon Func Cmplx Nmbr",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 1004": {
+   "title": "Calculus for Engin. or Physics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MATH 1005": {
+   "title": "Diff. Eqs. & Series Eng. & Phy",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 1007": {
+   "title": "Elementary Calculus I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 1009": {
+   "title": "Mathematics for Business",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MATH 1052": {
+   "title": "Calculus and Analysis I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 1104": {
+   "title": "Linear Algebra (Eng. or Sci.)",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 1107": {
+   "title": "Linear Algebra I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 1152": {
+   "title": "Introductory Algebra I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 1800": {
+   "title": "Intro Mathematical Reasoning",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "MATH 2001": {
+   "title": "Multivariable Calculus I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 2002": {
+   "title": "Multivariable Calculus II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 2004": {
+   "title": "Multivariable Cal. Eng or Phys",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 2007": {
+   "title": "Elementary Calculus II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 2008": {
+   "title": "Intermediate Calculus",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 2052": {
+   "title": "Calculus and Analysis II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 2100": {
+   "title": "Algebra",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MATH 2107": {
+   "title": "Linear Algebra II",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 2108": {
+   "title": "Abstract Algebra I",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "MATH 2152": {
+   "title": "Introductory Algebra II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 2404": {
+   "title": "Ordinary Differential Eqs. I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 2454": {
+   "title": "Ordinary Differential Eqs. I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3001": {
+   "title": "Real Analysis I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3003": {
+   "title": "Advanced Differential Calculus",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 3007": {
+   "title": "Fns. of a Complex Variable",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3057": {
+   "title": "Complex Analysis",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3101": {
+   "title": "Algebraic Structures (C.S.)",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "MATH 3106": {
+   "title": "Introduction to Group Theory",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3107": {
+   "title": "Linear Algebra III",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "MATH 3158": {
+   "title": "Rings and Fields",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 3702": {
+   "title": "Mathematical Modelling",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 3705": {
+   "title": "Mathematical Methods I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 3800": {
+   "title": "Modeling and Comp. Methods",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 3801": {
+   "title": "Linear Programming",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3802": {
+   "title": "Combinatorial Optimization",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 3804": {
+   "title": "Algorithm Design & Analysis I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MATH 3806": {
+   "title": "Scientific Computing I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3808": {
+   "title": "Math Analy of Games of Chance",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 3825": {
+   "title": "Discrete Structures & Applic.",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 3855": {
+   "title": "Discrete Struct. & Appli. (Hon.)",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 4007": {
+   "title": "Measure and Integration Theory",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 4106": {
+   "title": "Group Theory",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 4206": {
+   "title": "Intro. to Algebraic Topology",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 4708": {
+   "title": "Asymptot. Mthds Appld Math Hon",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 4802": {
+   "title": "Intro. to Mathematical Logic",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 4805": {
+   "title": "Theory of Automata",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 4807": {
+   "title": "Game Theory (Honours)",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MATH 4821": {
+   "title": "Quantum Computing (Honours)",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MATH 4905": {
+   "title": "Honours Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "MATH 4907": {
+   "title": "Calculus of Variations",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 3002": {
+   "title": "Machine Design and Practice",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 3310": {
+   "title": "Biofluid Mechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 3700": {
+   "title": "Principles of Manufacturing",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 3710": {
+   "title": "Biomaterials",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 4003": {
+   "title": "Mechanical Systems Design",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 4006": {
+   "title": "Vehicle Engineering I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 4007": {
+   "title": "Vehicle Engineering II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 4013": {
+   "title": "Biomedical Device Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 4103": {
+   "title": "Fatigue and Fracture Analysis",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 4104": {
+   "title": "Vibration Analysis",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 4105": {
+   "title": "Intro to Nuclear Eng",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 4210": {
+   "title": "Biomechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 4406": {
+   "title": "Heat Transfer",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MECH 4407": {
+   "title": "Heating & Air Conditioning",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "MECH 4408": {
+   "title": "Thermofluids & Energy Syst Des",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "MECH 4503": {
+   "title": "An Introduction to Robotics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "MECH 4806": {
+   "title": "Mechatronics",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "PHYS 1001": {
+   "title": "Foundations of Physics I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 1002": {
+   "title": "Foundations of Physics II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 1003": {
+   "title": "Mechanics and Thermodynamics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 1004": {
+   "title": "Electromagnetism & Wave Motion",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "PHYS 1007": {
+   "title": "University Physics I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "PHYS 1008": {
+   "title": "University Physics II",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "PHYS 1107": {
+   "title": "Intro. Physics I",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "PHYS 1108": {
+   "title": "Intro. Physics II",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "PHYS 1901": {
+   "title": "Planetary Astronomy",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "PHYS 1902": {
+   "title": "From Our Star to the Cosmos",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "PHYS 1905": {
+   "title": "Physics Behind Everyday Life",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  },
+  "PHYS 2004": {
+   "title": "Modern Physics for Engineers",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 2007": {
+   "title": "Second-Year Physics Lab I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 2203": {
+   "title": "Astronomy",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 2212": {
+   "title": "Wave Mechanics & Thermo",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 2305": {
+   "title": "Electricity and Magnetism",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 2605": {
+   "title": "Modern Physics I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 2801": {
+   "title": "Comp Phys",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 2903": {
+   "title": "Physics Towards the Future",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "PHYS 3007": {
+   "title": "Third-Year Physics Lab. I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 3009": {
+   "title": "3rd-Year Phys. Lab (AstroPhys)",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 3308": {
+   "title": "Electromagnetism",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 3606": {
+   "title": "Modern Physics II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 3608": {
+   "title": "Modern Applied Physics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 3701": {
+   "title": "Elements of Quantum Mechanics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 3802": {
+   "title": "Advanced Dynamics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 3807": {
+   "title": "Mathematical Physics I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4007": {
+   "title": "Fourth-Year Physics Lab. I",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4008": {
+   "title": "Fourth-Year Physics Lab. II",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 4201": {
+   "title": "Astrophysics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4203": {
+   "title": "Phys App of Fourier Analysis",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 4409": {
+   "title": "Thermodyn & Stat Physics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4602": {
+   "title": "Particle Physics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4705": {
+   "title": "Quantum Phenomena",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 4707": {
+   "title": "Intro. to Quantum Mechanics I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 4708": {
+   "title": "Intro to Quantum Mechanics II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4807": {
+   "title": "Data Analysis for Physics",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 4907": {
+   "title": "Fourth-Year Project",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "PHYS 4908": {
+   "title": "Fourth-Year Project",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "PHYS 4909": {
+   "title": "Fourth-Year Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "SYSC 1006": {
+   "title": "Fndn. Imperative Programming",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "SYSC 2004": {
+   "title": "Object-Oriented Sofware Dvlpmt",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "SYSC 2010": {
+   "title": "Programming Project",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 2100": {
+   "title": "Algorithms and Data Structures",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W",
+    "S"
+   ]
+  },
+  "SYSC 2310": {
+   "title": "Intro to Digital Systems",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "SYSC 2320": {
+   "title": "Intro. Computer Org. and Arch.",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "SYSC 2510": {
+   "title": "Probability & Random Processes",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3006": {
+   "title": "Computer Organization",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "SYSC 3010": {
+   "title": "Comp Syst Development Project",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3020": {
+   "title": "Intro to Software Engineering",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 3101": {
+   "title": "Programming Languages",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3110": {
+   "title": "Software Development Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "SYSC 3120": {
+   "title": "Software Requirement Engineeri",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 3200": {
+   "title": "Industrial Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3203": {
+   "title": "Bioelectrical Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 3303": {
+   "title": "Real-Time Concurrent Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3310": {
+   "title": "Intro to Real-Time Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 3313": {
+   "title": "Real-Time Embedded Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3320": {
+   "title": "Computer Systems Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3501": {
+   "title": "Communication Theory",
+   "credits": ".5",
+   "seasons": [
+    "W",
+    "S"
+   ]
+  },
+  "SYSC 3503": {
+   "title": "Communication Theory II",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 3600": {
+   "title": "Systems and Simulation",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "SYSC 3610": {
+   "title": "Biomedical Systems, Modl & Cntrl",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4001": {
+   "title": "Operating Systems",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4005": {
+   "title": "Discrete Simulation/Modelling",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4101": {
+   "title": "Software Validation",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4106": {
+   "title": "Software Econ. & Project Mgmt.",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4111": {
+   "title": "Formal Methods",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4120": {
+   "title": "Software Architecture & Design",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4130": {
+   "title": "Human Computer Interaction\u200b",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4201": {
+   "title": "Ethic Rsrch Method Biom Engin",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4202": {
+   "title": "Clinical Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4203": {
+   "title": "Bioinstrumentation and Signals",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4205": {
+   "title": "Image Process & Medical Applic",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4206": {
+   "title": "Surgical Robotics",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4310": {
+   "title": "Computer Systems Architecture",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4320": {
+   "title": "Case Studies Comp Systems",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4405": {
+   "title": "Digital Signal Processing",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4415": {
+   "title": "Intro to Machine Learning",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4416": {
+   "title": "AI in Engineering",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4502": {
+   "title": "Communications Software",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4504": {
+   "title": "Web Development",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4505": {
+   "title": "Automatic Control Systems I",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4602": {
+   "title": "Computer Communications",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4604": {
+   "title": "Digital Communication Theory",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4607": {
+   "title": "Wireless Communications",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4700": {
+   "title": "Topics in Comm. Networks",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4701": {
+   "title": "Communications Systems Lab",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4805": {
+   "title": "Computer Systems Design Lab",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4806": {
+   "title": "Software Engineering Lab",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4810": {
+   "title": "Network and Software Security",
+   "credits": ".5",
+   "seasons": [
+    "F"
+   ]
+  },
+  "SYSC 4906": {
+   "title": "Modeling & Simulations Methodo",
+   "credits": ".5",
+   "seasons": [
+    "W"
+   ]
+  },
+  "SYSC 4907": {
+   "title": "Engineering Project",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "W"
+   ]
+  },
+  "SYSC 4918": {
+   "title": "Undergraduate Directed Study",
+   "credits": ".5",
+   "seasons": [
+    "F",
+    "S"
+   ]
+  }
+ }
+}
