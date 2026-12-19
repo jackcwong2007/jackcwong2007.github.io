@@ -1,12 +1,18 @@
 import { useEffect, useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import './App.css'
-import heroImage from './assets/hero.png'
+import Slideshow from './Slideshow.jsx'
 import ResumePage from './ResumePage.jsx'
 import WorkflowPage from './WorkflowPage.jsx'
 
+// One caption per image in public/slideshow/, in the same (filename) order.
+const slideshowCaptions = [
+  'Carleton University, Ottawa',
+]
+
 function Home({ experience, projects }) {
   const [activeSection, setActiveSection] = useState('home')
+  const [slideIndex, setSlideIndex] = useState(0)
   const resumeUrl = `${import.meta.env.BASE_URL}Jack_Wong_Resume.pdf`
 
   useEffect(() => {
@@ -126,13 +132,10 @@ function Home({ experience, projects }) {
 
             <figure className="hero-media">
               <div className="hero-frame">
-                <img
-                  src={heroImage}
-                  alt="Carleton University, Ottawa"
-                />
+                <Slideshow label="Photo slideshow" onIndexChange={setSlideIndex} />
               </div>
-              <figcaption className="hero-caption">
-                Carleton University, Ottawa
+              <figcaption className="hero-caption" aria-live="polite">
+                {slideshowCaptions[slideIndex] ?? ''}
               </figcaption>
             </figure>
           </div>
@@ -250,7 +253,7 @@ function App() {
     {
       title: 'Software Developer Co-Op - Full Stack',
       company: 'Ross Video',
-      period: 'Sept 2026 - Present',
+      period: 'Sept 2026 - Dec 2026',
       description: 'Building diagnostic tools for virtual production switchers & setting up automated build servers to free up laptops.',
       skills: ['C/C++', 'React', "Java"]
     },
